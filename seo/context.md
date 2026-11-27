@@ -116,3 +116,5 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 
 
 > **Confirmé le 27/11 :** **mobilier** : PAS de mobilier événementiel (mange-debout, chaises, salons) ; SEULEMENT **pupitres, podiums et fauteuils de conférence**. **DMC** : non proposé (option retirée des formulaires). **Traduction simultanée** : matériel en propre, pages /simultaneous-translation-equipment/ et /fr/traduction-simultanee/ en ligne. **Société** : Master Key Audiovisual SARL, capital 1 000 000 MAD, RC 133045, ICE 003223999000021 ; pas de déclaration CNDP à ce jour.
+
+> **Confirmé le 27/11 (brief du propriétaire) :** services = sonorisation, éclairage, écrans LED, scène, **structures**, **régie technique**, traduction simultanée, **captation vidéo et streaming**. Clients = entreprises, agences événementielles, organisateurs de conférences, wedding planners et mariages haut de gamme, **agences DMC et MICE (en tant que clientes)**. Zones = **Marrakech en priorité**, puis Casablanca, Rabat, Tanger, Agadir et **Taghazout**. Nom d'usage : « Master Key AV ».
