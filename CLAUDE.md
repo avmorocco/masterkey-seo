@@ -10,7 +10,7 @@ Langue de travail et des rapports : **français**. Propriétaire : Master Key Au
 - Crawl limité : une requête toutes les 2 à 3 secondes, user-agent navigateur.
 
 ## Passage hebdomadaire (lundi)
-1. **Santé du site** : `python3 scripts/verify_launch.py --mode live --report seo/reports/verif-AAAA-MM-JJ.md` (redirections, pages, canonicals, hreflang, sitemap, GTM `GTM-KH28W392`). Vérifier aussi : bannière Complianz présente, bouton WhatsApp `https://wa.me/212661343689`, lien `tel:+212661343689`, archives .zip absentes (404).
+1. **Santé du site** : `python3 migration/verify_launch.py --mode live --report seo/reports/verif-AAAA-MM-JJ.md` (redirections, pages, canonicals, hreflang, sitemap, GTM `GTM-KH28W392`). Vérifier aussi : bannière Complianz présente, bouton WhatsApp `https://wa.me/212661343689`, lien `tel:+212661343689`, archives .zip absentes (404).
 2. **Concurrents** : relire les sitemaps listés dans `seo/competitors/list.md`, comparer aux instantanés de `seo/competitors/`, noter les nouvelles pages.
 3. **Contrôle des faits** : repérer sur le site toute affirmation contraire à `seo/context.md` (DMC, mobilier, chiffres non confirmés).
 4. **Rapport** `seo/reports/AAAA-MM-JJ.md` : ce qui a changé, problèmes trouvés (avec URL), 1 à 3 actions proposées tirées du backlog, données attendues du propriétaire.
