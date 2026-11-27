@@ -1,8 +1,13 @@
 # seo/backlog.md : Master Key (masterkey.ma)
 
-**Mis à jour :** 26/11/2026. **Classement :** demandes de devis attendues par heure de travail. Sans Search Console ni volumes de recherche, le « potentiel » est estimé sur l'**intention commerciale** de la requête, la **couverture des concurrents** et la **position de la page dans le parcours** (proche du devis ou non). Ce n'est pas une mesure. À recalibrer dès réception des exports Search Console.
+**Mis à jour :** 27/11/2026. **Classement :** demandes de devis attendues par heure de travail. Sans Search Console ni volumes de recherche, le « potentiel » est estimé sur l'**intention commerciale** de la requête, la **couverture des concurrents** et la **position de la page dans le parcours** (proche du devis ou non). Ce n'est pas une mesure. À recalibrer dès réception des exports Search Console.
 
 ## Les 3 premières
+
+> **État au 27/11/2026 (passage autopilot, lecture seule) :** faits : n° 0 (téléphone), n° 1 (conflit /fr/ ↔ /fr/location-av/), n° 3 (adresse unique ; LocalBusiness reste à faire), n° 4 (articles de 2020), n° 5 (Traduction simultanée), n° 13 (pages légales, image de partage ; `x-default` à vérifier), n° 14 (archives « Non classé »).
+> **Nouvelle priorité (27/11) : retirer l'option « DMC » des formulaires de devis CF7 876 (EN) et 1044 (FR)**, présente sur 27 pages. Elle contredit « DMC : non proposé ». Accord écrit requis. Voir `seo/reports/2026-11-27.md`.
+> **Question :** « mobilier technique » sur /conference-production/ et /fr/conferences/ (pupitres seulement ?).
+
 
 > **Ajout du 26/11, 21 h 30 (audit technique P1) : priorité absolue, avant les trois actions ci-dessous.**
 > **0. Réparer le lien téléphone du pied de page (58 pages).** Requête : toutes (canal d'appel direct). Page : pied de page de tout le site. Modification : Site Options → « Phone1 Footer Url » = `tel:+212661343689` (au lieu de `+212661343689`, qui mène à une 404). Pourquoi : chaque appel manqué depuis un mobile est une demande de devis perdue ; 2 minutes ; aucun risque.
