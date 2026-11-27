@@ -1,0 +1,23 @@
+# ecransledmaroc.com sitemap snapshot 2026-11-27
+# used: ['https://ecransledmaroc.com/sitemap.xml', 'https://ecransledmaroc.com/post-sitemap.xml', 'https://ecransledmaroc.com/page-sitemap.xml', 'https://ecransledmaroc.com/elementskit_template-sitemap.xml', 'https://ecransledmaroc.com/elementor-hf-sitemap.xml', 'https://ecransledmaroc.com/popupkit-campaigns-sitemap.xml', 'https://ecransledmaroc.com/category-sitemap.xml']
+# tried: ['https://ecransledmaroc.com/sitemap.xml -> 200', 'https://ecransledmaroc.com/post-sitemap.xml -> 200', 'https://ecransledmaroc.com/page-sitemap.xml -> 200', 'https://ecransledmaroc.com/elementskit_template-sitemap.xml -> 200', 'https://ecransledmaroc.com/elementor-hf-sitemap.xml -> 200', 'https://ecransledmaroc.com/popupkit-campaigns-sitemap.xml -> 200', 'https://ecransledmaroc.com/category-sitemap.xml -> 200']
+https://ecransledmaroc.com/ | 2026-06-21
+https://ecransledmaroc.com/?elementskit_template=title-1 | 2026-03-04
+https://ecransledmaroc.com/gallery-ecrans-led-maroc/ | 2026-03-02
+https://ecransledmaroc.com/packs-ecrans-led-maroc/ | 2026-02-25
+https://ecransledmaroc.com/services-ecran-led-maroc/ | 2026-02-25
+https://ecransledmaroc.com/elementor-hf/header/ | 2026-02-24
+https://ecransledmaroc.com/nos-produits/ | 2026-02-21
+https://ecransledmaroc.com/a-propos-ecrans-led-maroc/ | 2026-02-16
+https://ecransledmaroc.com/contact/ | 2025-12-25
+https://ecransledmaroc.com/popupkit-campaigns/2379/ | 2025-12-09
+https://ecransledmaroc.com/faq-ecrans-led-maroc/ | 2025-11-19
+https://ecransledmaroc.com/realisations-ecran-led-maroc/ | 2025-11-18
+https://ecransledmaroc.com/blog/ | 2025-11-16
+https://ecransledmaroc.com/2025/10/27/hello-world/ | 2025-11-16
+https://ecransledmaroc.com/elementor-hf/footer/ | 2025-11-16
+https://ecransledmaroc.com/privacy-policy/ | 2025-11-14
+https://ecransledmaroc.com/header/ | 2025-11-12
+https://ecransledmaroc.com/footer/ | 2025-11-10
+https://ecransledmaroc.com/404-2/ | 2025-11-10
+https://ecransledmaroc.com/category/uncategorized/ | 1970-01-01
