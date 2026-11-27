@@ -1,0 +1,136 @@
+/* ==========================================================================
+   Bloc Réalisations — filters + grid of projects
+   ========================================================================== */
+.bloc-realisations { --mk-dark: #2d2e33; --mk-gap: 28px; padding-bottom: 100px; }
+@media (max-width: 767px) { .bloc-realisations { padding-bottom: 60px; } }
+
+/* ---------- Filters ---------- */
+.mk-real-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 0 44px;
+}
+.mk-real-filter {
+    appearance: none;
+    border: 1px solid var(--mk-dark);
+    background: transparent;
+    color: var(--mk-dark);
+    padding: 9px 20px;
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color .25s, color .25s;
+}
+.mk-real-filter:hover { background: rgba(45, 46, 51, .08); }
+.mk-real-filter.is-active { background: var(--mk-dark); color: #fff; }
+.mk-real-filter:focus-visible { outline: 2px solid var(--mk-dark); outline-offset: 3px; }
+
+/* ---------- Grid ---------- */
+.mk-real-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 44px var(--mk-gap);
+}
+@media (max-width: 1199px) { .mk-real-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px)  { .mk-real-grid { grid-template-columns: 1fr; gap: 36px; } .mk-real-filters { margin-bottom: 30px; } }
+
+.mk-real-card[hidden] { display: none; }
+
+/* ---------- Photos (stacked, cross-fading) ---------- */
+.mk-real-media {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #e9e9eb;
+    text-decoration: none !important;
+}
+.mk-real-slides { position: absolute; inset: 0; display: block; }
+.mk-real-slide {
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none;
+    object-fit: cover;
+    opacity: 0;
+    transform: scale(1.04);
+    transition: opacity 1.2s ease, transform 6s ease-out;
+}
+.mk-real-slide.is-active { opacity: 1; transform: scale(1); }
+
+/* darken slightly + "view" hint on hover */
+.mk-real-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(45, 46, 51, 0);
+    transition: background-color .35s;
+}
+.mk-real-media:hover::after,
+.mk-real-media:focus-visible::after { background: rgba(45, 46, 51, .25); }
+.mk-real-media:focus-visible { outline: 2px solid var(--mk-dark); outline-offset: 3px; }
+
+.mk-real-count {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    z-index: 2;
+    padding: 4px 10px;
+    font-size: 12px;
+    letter-spacing: .06em;
+    color: #fff;
+    background: rgba(45, 46, 51, .7);
+}
+
+/* ---------- Caption ---------- */
+.mk-real-caption { padding-top: 18px; }
+.mk-real-cat {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #6c6d72;
+}
+.mk-real-title {
+    margin: 0 0 6px;
+    font-size: 22px;
+    line-height: 1.3;
+    color: var(--mk-dark);
+}
+.mk-real-meta {
+    margin: 0;
+    font-size: 15px;
+    color: #6c6d72;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mk-real-slide { transition: opacity .01s; transform: none !important; }
+}
+
+
+/* ---------- Folders ---------- */
+.mk-real-folders { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--mk-gap); margin: 0 0 20px; }
+@media (max-width: 991px) { .mk-real-folders { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 575px) { .mk-real-folders { grid-template-columns: 1fr; } }
+.mk-real-folders[hidden], .mk-real-folderbar[hidden], .mk-real-grid[hidden], .mk-real-empty[hidden] { display: none; }
+.mk-real-folder { position: relative; display: block; width: 100%; appearance: none; border: 0; padding: 0; background: none; text-align: left; cursor: pointer; color: #fff; }
+.mk-real-folder-cover { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--mk-dark); }
+.mk-real-folder-cover img { position: absolute; inset: 0; width: 100% !important; height: 100% !important; max-width: none; object-fit: cover; transition: transform .8s ease; }
+.mk-real-folder:hover .mk-real-folder-cover img, .mk-real-folder:focus-visible .mk-real-folder-cover img { transform: scale(1.05); }
+.mk-real-folder-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(20, 20, 24, .8), rgba(20, 20, 24, .1) 65%); }
+.mk-real-folder-label { position: absolute; left: 24px; right: 24px; bottom: 22px; z-index: 2; display: flex; flex-direction: column; gap: 6px; }
+.mk-real-folder-name { font-size: 26px; line-height: 1.15; letter-spacing: .03em; text-transform: uppercase; }
+.mk-real-folder-name::before { content: ""; display: inline-block; width: 22px; height: 18px; margin-right: 10px; vertical-align: -1px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10 4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h6z'/%3E%3C/svg%3E") no-repeat center / contain; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10 4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h6z'/%3E%3C/svg%3E") no-repeat center / contain; }
+.mk-real-folder-count { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.mk-real-folder:focus-visible { outline: 2px solid var(--mk-dark); outline-offset: 4px; }
+.mk-real-folderbar { display: flex; align-items: center; flex-wrap: wrap; gap: 20px; margin: 0 0 36px; }
+.mk-real-back { appearance: none; border: 1px solid var(--mk-dark); background: transparent; color: var(--mk-dark); padding: 9px 18px; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; transition: background-color .25s, color .25s; }
+.mk-real-back:hover { background: var(--mk-dark); color: #fff; }
+.mk-real-folder-title { margin: 0; font-size: 32px; }
+.mk-real-empty { text-align: center; padding: 40px 0; }
