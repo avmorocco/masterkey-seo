@@ -20,12 +20,10 @@ old_path,new_path,action,match,note
 /event-services/,/technical-event-production/,301,partial,Services hub has no equivalent; closest service page
 /event-agency-marrakech/,/about-us/,301,strong,About page
 /,/,200 (no redirect),same,Same URL
-/fr/decouvrir-les-merveilles-enchanteresses-de-marrakech/,/fr/decouvrir-les-merveilles-enchanteresses-de-marrakech/,200 (no redirect),same,Same URL (post slug unchanged)
 /fr/pourquoi-engager-une-entreprise-de-gestion-devenements/,/fr/pourquoi-engager-une-entreprise-de-gestion-devenements/,200 (no redirect),same,Same URL (post slug unchanged)
 /fr/pourquoi-master-key-est-votre-agence-evenementielle-a-marrakech-pour-la-location-dequipements-audiovisuels/,/fr/pourquoi-master-key-est-votre-agence-evenementielle-a-marrakech-pour-la-location-dequipements-audiovisuels/,200 (no redirect),same,Same URL (post slug unchanged)
 /why-master-key-is-your-event-agency-in-marrakech-for-audio-visual-hire-equipment/,/why-master-key-is-your-event-agency-in-marrakech-for-audio-visual-hire-equipment/,200 (no redirect),same,Same URL (post slug unchanged)
 /why-hire-an-event-management-company/,/why-hire-an-event-management-company/,200 (no redirect),same,Same URL (post slug unchanged)
-/discovering-the-enchanting-wonders-of-marrakech/,/discovering-the-enchanting-wonders-of-marrakech/,200 (no redirect),same,Same URL (post slug unchanged)
 /services/,/technical-event-production/,301,legacy,Old 301 /services/ -> /event-services/ collapsed
 /dmc/,/technical-event-production/,301,legacy,DMC not offered: one hop to technical production
 /fr/congres/,/fr/conferences/,301,legacy,Old 301 pointed to EN /congress/; now FR target
@@ -37,3 +35,5 @@ old_path,new_path,action,match,note
 /fr/programmes-dincitation-a-marrakech/,/fr/corporate/,301,owner,2020 third-party article removed (C1) 27/11
 /fr/lieu-pour-un-diner-de-gala-a-marrakech/,/fr/corporate/,301,owner,2020 third-party article removed (C1) 27/11
 /fr/agence-receptive-a-marrakech/,/fr/production-technique/,301,owner,2020 third-party article removed (C1) 27/11
+/discovering-the-enchanting-wonders-of-marrakech/,/about-us/,301,owner,Off-topic tourism post removed 27/11
+/fr/decouvrir-les-merveilles-enchanteresses-de-marrakech/,/fr/a-propos/,301,owner,Off-topic tourism post removed 27/11
