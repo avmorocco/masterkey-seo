@@ -1,0 +1,424 @@
+{
+ "schema_version": "1.1.0",
+ "finding_set_id": "masterkey-audit-2026-11-26",
+ "created_at": "2026-11-26T13:30:00Z",
+ "producer_skill": "seo-audit",
+ "scope": {
+  "objective": "Package the four owner-approved findings (fixes 1-4) from the 2026-11-26 www.masterkey.ma audit for action planning.",
+  "targets": [
+   {
+    "target_id": "site",
+    "target_type": "site",
+    "locale": "not_applicable",
+    "source_url": "https://www.masterkey.ma/"
+   },
+   {
+    "target_id": "fr-homepage",
+    "target_type": "web_page",
+    "locale": "fr-FR",
+    "source_url": "https://www.masterkey.ma/fr/"
+   },
+   {
+    "target_id": "av-hire-page",
+    "target_type": "web_page",
+    "locale": "en-GB",
+    "source_url": "https://www.masterkey.ma/av-hire/"
+   },
+   {
+    "target_id": "contact-page",
+    "target_type": "web_page",
+    "locale": "en-GB",
+    "source_url": "https://www.masterkey.ma/contact/"
+   },
+   {
+    "target_id": "robots-txt",
+    "target_type": "site",
+    "locale": "not_applicable",
+    "source_url": "https://www.masterkey.ma/robots.txt"
+   },
+   {
+    "target_id": "sitemap-index",
+    "target_type": "sitemap",
+    "locale": "not_applicable",
+    "source_url": "https://www.masterkey.ma/sitemap_index.xml"
+   },
+   {
+    "target_id": "page-sitemap",
+    "target_type": "sitemap",
+    "locale": "not_applicable",
+    "source_url": "https://www.masterkey.ma/page-sitemap.xml"
+   },
+   {
+    "target_id": "post-sitemap",
+    "target_type": "sitemap",
+    "locale": "not_applicable",
+    "source_url": "https://www.masterkey.ma/post-sitemap.xml"
+   },
+   {
+    "target_id": "sitemap-root",
+    "target_type": "sitemap",
+    "locale": "not_applicable",
+    "source_url": "https://www.masterkey.ma/sitemap.xml"
+   },
+   {
+    "target_id": "rest-pages",
+    "target_type": "content_set",
+    "locale": "not_applicable",
+    "source_url": "https://www.masterkey.ma/wp-json/wp/v2/pages"
+   },
+   {
+    "target_id": "rest-posts",
+    "target_type": "content_set",
+    "locale": "not_applicable",
+    "source_url": "https://www.masterkey.ma/wp-json/wp/v2/posts"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim_id": "ev-fr-home-canonical",
+   "target_id": "fr-homepage",
+   "claim": "The /fr/ capture declares rel=canonical https://www.masterkey.ma/ while its hreflang marks /fr/ as the fr alternate.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "fr-FR",
+   "source_title": "Raw HTML capture of /fr/",
+   "source_url": "https://www.masterkey.ma/fr/",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/pages/b2eb2faaaf.html",
+   "raw_evidence_sha256": "8d29a9b31ad14e7bd5f7668bfd6475dd822a5733009ab695cc36a32ca9e8649a",
+   "observation_method": "Fetched raw HTML (no JS rendering) and extracted the canonical and hreflang link elements.",
+   "limitations": [
+    "A point-in-time capture does not establish current indexation, ranking or traffic impact."
+   ]
+  },
+  {
+   "claim_id": "ev-crawl-inventory",
+   "target_id": "site",
+   "claim": "Crawl summary for 36 URLs: 32 of 33 inventory URLs self-canonicalise, the exception being /fr/; all 21 pages output Article schema; all 12 posts output BlogPosting.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "Owner-authorized crawl summary (36 URLs)",
+   "source_url": "https://www.masterkey.ma/",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/crawl.json",
+   "raw_evidence_sha256": "81476ee5e8dee5d50c42b3a7e53d52064d599a778b6655b07ab7b9303d9635c3",
+   "observation_method": "Sequential, rate-limited crawl of the REST-API inventory; regex extraction from raw HTML.",
+   "limitations": [
+    "Raw HTML only; content injected by JavaScript was not observed.",
+    "A point-in-time capture does not establish current indexation, ranking or traffic impact."
+   ]
+  },
+  {
+   "claim_id": "ev-robots",
+   "target_id": "robots-txt",
+   "claim": "robots.txt declares Sitemap: https://www.masterkey.ma/sitemap_index.xml.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "Live robots.txt",
+   "source_url": "https://www.masterkey.ma/robots.txt",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/robots.txt",
+   "raw_evidence_sha256": "ebb9d2ce42abc107dd172ab9df15854713eed58bf69cf3ef983d2edfd59dc105",
+   "observation_method": "Fetched the file over HTTPS.",
+   "limitations": []
+  },
+  {
+   "claim_id": "ev-sitemap-index",
+   "target_id": "sitemap-index",
+   "claim": "sitemap_index.xml is generated by Rank Math and lists /page-sitemap.xml (lastmod 2026-04-10) and /post-sitemap.xml.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "Rank Math sitemap index",
+   "source_url": "https://www.masterkey.ma/sitemap_index.xml",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/sitemap_index.xml",
+   "raw_evidence_sha256": "a26237fef62975efaa8c10d6096643e3bed0427ab146d69d57fec96ec626b03f",
+   "observation_method": "Fetched the file over HTTPS.",
+   "limitations": []
+  },
+  {
+   "claim_id": "ev-static-page-sitemap",
+   "target_id": "page-sitemap",
+   "claim": "/page-sitemap.xml returns a static file 'statically generated by All In One SEO Pack 3.7.1 on 15 Dec 2020' with 12 URLs and no FR URLs.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "Served page-sitemap.xml",
+   "source_url": "https://www.masterkey.ma/page-sitemap.xml",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/page-sitemap.xml",
+   "raw_evidence_sha256": "43c087c23c82ea456a98884359b38c0c6cb5567a8944f13d9e8b6c1a3f591cee",
+   "observation_method": "Fetched the file over HTTPS; the response headers showed last-modified 2020-12-15 and accept-ranges (a static file).",
+   "limitations": [
+    "The response headers were observed in the session but not stored as a separate file."
+   ]
+  },
+  {
+   "claim_id": "ev-static-post-sitemap",
+   "target_id": "post-sitemap",
+   "claim": "/post-sitemap.xml returns the same 2020 AIOSEO static output.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "Served post-sitemap.xml",
+   "source_url": "https://www.masterkey.ma/post-sitemap.xml",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/post-sitemap.xml",
+   "raw_evidence_sha256": "7f2dfe84910d5191056d008f996fde7120f6c847e0ea0b08d951122bc0f44b59",
+   "observation_method": "Fetched the file over HTTPS.",
+   "limitations": []
+  },
+  {
+   "claim_id": "ev-static-sitemap-root",
+   "target_id": "sitemap-root",
+   "claim": "/sitemap.xml returns a static 2020 AIOSEO sitemap index.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "Served sitemap.xml",
+   "source_url": "https://www.masterkey.ma/sitemap.xml",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/sitemap.xml",
+   "raw_evidence_sha256": "5f4a70981341fc8560eba40622cfbe6654518be80b681883a4341a25cde5f2b8",
+   "observation_method": "Fetched the file over HTTPS.",
+   "limitations": []
+  },
+  {
+   "claim_id": "ev-rest-inventory",
+   "target_id": "rest-pages",
+   "claim": "The public WP REST API lists 21 published pages (10 FR).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "WP REST pages listing",
+   "source_url": "https://www.masterkey.ma/wp-json/wp/v2/pages",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/pages.json",
+   "raw_evidence_sha256": "454305d9d776033718260cfa09cde420ce57c6c38b41adf004c3ad3b964413a6",
+   "observation_method": "GET per_page=100; X-WP-Total=21.",
+   "limitations": [
+    "Custom post types, archives and attachments are not included."
+   ]
+  },
+  {
+   "claim_id": "ev-rest-posts",
+   "target_id": "rest-posts",
+   "claim": "The public WP REST API lists 12 published posts (6 FR).",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "WP REST posts listing",
+   "source_url": "https://www.masterkey.ma/wp-json/wp/v2/posts",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/posts.json",
+   "raw_evidence_sha256": "76295f485158ad53cfa1061a79a34a2e09d81c7f69a175c7f61127d6e7f1943e",
+   "observation_method": "GET per_page=100; X-WP-Total=12.",
+   "limitations": []
+  },
+  {
+   "claim_id": "ev-challenge-log",
+   "target_id": "site",
+   "claim": "2 of 36 sequential requests, spaced 2.5 s apart, received an HTTP 200 'One moment, please' bot-verification page instead of content; retries 15 s later returned real content.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "Crawl console log (transcribed)",
+   "source_url": "https://www.masterkey.ma/",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/crawl-console-log.txt",
+   "raw_evidence_sha256": "91059e404a6eb959c6148868e8b7e6e12ccc8681c58f31431d6641e9dc5863bb",
+   "observation_method": "Crawler stderr transcribed to a file; detection = presence of the string 'One moment, please' in the body.",
+   "limitations": [
+    "The challenge HTML bodies were not retained.",
+    "The requests came from a non-search-engine client; whether verified Googlebot/Bingbot ever receive this page is unknown."
+   ]
+  },
+  {
+   "claim_id": "ev-home-schema",
+   "target_id": "site",
+   "claim": "The homepage outputs an Article node (#schema-6119) with a Person author 'Master@MG'.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "not_applicable",
+   "source_title": "Raw HTML capture of /",
+   "source_url": "https://www.masterkey.ma/",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/pages/f47bc06e89.html",
+   "raw_evidence_sha256": "32fd18cfbd59236d0ab19498402940ef9455fddd317bde312e861469ff07fc42",
+   "observation_method": "Parsed the JSON-LD graph.",
+   "limitations": []
+  },
+  {
+   "claim_id": "ev-avhire-schema",
+   "target_id": "av-hire-page",
+   "claim": "/av-hire/ outputs Article schema.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "en-GB",
+   "source_title": "Raw HTML capture of /av-hire/",
+   "source_url": "https://www.masterkey.ma/av-hire/",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/pages/621b74e835.html",
+   "raw_evidence_sha256": "41d16b9911c64103c38bb8810beceeb2dc626f46bc2a5fabc19e0e9db61c0ceb",
+   "observation_method": "Extracted the JSON-LD @type values.",
+   "limitations": []
+  },
+  {
+   "claim_id": "ev-contact-schema",
+   "target_id": "contact-page",
+   "claim": "/contact/ outputs Article schema.",
+   "classification": "confirmed",
+   "source_kind": "direct_observation",
+   "engine": "not_applicable",
+   "surface": "raw-html",
+   "locale": "en-GB",
+   "source_title": "Raw HTML capture of /contact/",
+   "source_url": "https://www.masterkey.ma/contact/",
+   "source_published_or_updated_at": null,
+   "accessed_at": "2026-11-26T13:00:00Z",
+   "raw_evidence_ref": "raw/pages/e921110092.html",
+   "raw_evidence_sha256": "17e96e7b7034d52265e0efa436f9b45a6f8b7f17c85161fe10b2d5817725f6cf",
+   "observation_method": "Extracted the JSON-LD @type values.",
+   "limitations": []
+  }
+ ],
+ "findings": [
+  {
+   "finding_id": "fr-home-canonical-to-en",
+   "target_id": "fr-homepage",
+   "title": "The French homepage canonicalises to the English homepage",
+   "observation": "/fr/ declares rel=canonical https://www.masterkey.ma/, which contradicts its own hreflang (fr -> /fr/). All other FR pages self-canonicalise.",
+   "category": "international",
+   "classification": "confirmed",
+   "severity": "critical",
+   "evidence_ids": [
+    "ev-fr-home-canonical",
+    "ev-crawl-inventory"
+   ],
+   "candidate_owner": "seo-technical",
+   "desired_outcome": "/fr/ declares a self-referencing canonical consistent with its hreflang cluster.",
+   "verification_method": "Re-fetch /fr/ and confirm canonical == https://www.masterkey.ma/fr/; then run GSC URL Inspection.",
+   "limitations": [
+    "The current Google indexing state of /fr/ was not observed (no GSC access)."
+   ]
+  },
+  {
+   "finding_id": "stale-static-sitemaps",
+   "target_id": "sitemap-index",
+   "title": "2020 AIOSEO static files override Rank Math's live sitemaps",
+   "observation": "robots.txt and the Rank Math index reference /page-sitemap.xml and /post-sitemap.xml, but the server returns static AIOSEO files from Dec 2020 listing 12 URLs; 24 of the 33 live URLs, including all 16 FR URLs, are absent.",
+   "category": "sitemap",
+   "classification": "confirmed",
+   "severity": "critical",
+   "evidence_ids": [
+    "ev-robots",
+    "ev-sitemap-index",
+    "ev-static-page-sitemap",
+    "ev-static-post-sitemap",
+    "ev-static-sitemap-root",
+    "ev-rest-inventory",
+    "ev-rest-posts"
+   ],
+   "candidate_owner": "seo-sitemap",
+   "desired_outcome": "The sitemap paths serve Rank Math's current output, covering every indexable canonical URL.",
+   "verification_method": "Fetch each sitemap path, confirm the Rank Math generator comment and diff the URL list against the REST inventory.",
+   "limitations": [
+    "Sitemap inclusion does not guarantee crawling or indexing."
+   ]
+  },
+  {
+   "finding_id": "bot-challenge-http-200",
+   "target_id": "site",
+   "title": "The anti-bot challenge page is served intermittently with HTTP 200",
+   "observation": "The hosting anti-bot layer returned a 'One moment, please' JS verification page with status 200 to 2 of 36 rate-limited requests, and once for robots.txt.",
+   "category": "technical",
+   "classification": "confirmed",
+   "severity": "important",
+   "evidence_ids": [
+    "ev-challenge-log"
+   ],
+   "candidate_owner": "seo-technical",
+   "desired_outcome": "Verified search-engine crawlers are never served the challenge, and any challenge response uses a non-200 status.",
+   "verification_method": "Host WAF/server log review of verified Googlebot/Bingbot responses; GSC crawl stats and URL Inspection live tests.",
+   "limitations": [
+    "Impact on verified search-engine crawlers is unobserved; only our own client was challenged."
+   ]
+  },
+  {
+   "finding_id": "pages-article-schema",
+   "target_id": "site",
+   "title": "All 21 pages output Article schema",
+   "observation": "Every WordPress page (home, services, contact, blog index; EN and FR) outputs an Article node with a Person author 'Master@MG'. Posts correctly output BlogPosting.",
+   "category": "structured-data",
+   "classification": "confirmed",
+   "severity": "important",
+   "evidence_ids": [
+    "ev-crawl-inventory",
+    "ev-home-schema",
+    "ev-avhire-schema",
+    "ev-contact-schema"
+   ],
+   "candidate_owner": "seo-schema",
+   "desired_outcome": "Pages output WebPage/WebSite/Organization only, with no Article node; posts keep BlogPosting.",
+   "verification_method": "Re-crawl the 21 pages and confirm no Article @type; check Rich Results Test on 3 samples.",
+   "limitations": [
+    "The schema correction does not guarantee any rich result or ranking change."
+   ]
+  }
+ ],
+ "declined_claims": [
+  {
+   "claim": "Fixing these issues will raise rankings or traffic.",
+   "reason": "The evidence supports delivery defects only; no search-performance data was available."
+  },
+  {
+   "claim": "Googlebot is currently being served the challenge page.",
+   "reason": "Only our own client was challenged; crawler impact is unobserved."
+  }
+ ],
+ "limitations": [
+  "No Search Console, analytics or server-log access.",
+  "Raw HTML only; no JS rendering.",
+  "Inventory limited to REST-exposed pages and posts."
+ ]
+}

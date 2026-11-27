@@ -1,0 +1,13 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+x-robots-tag: noindex
+content-type: text/xml; charset=UTF-8
+pragma: public
+cache-control: no-cache, no-store, must-revalidate, max-age=0
+expires: 0
+date: Thu, 26 Nov 2026 13:46:46 GMT
+server: LiteSpeed
+vary: User-Agent
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000
+

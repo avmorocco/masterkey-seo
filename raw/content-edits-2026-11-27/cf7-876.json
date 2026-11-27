@@ -1,0 +1,253 @@
+{
+ "id": 876,
+ "slug": "formulaire-de-contact-1",
+ "title": "Formulaire de contact",
+ "locale": "en_US",
+ "properties": {
+  "form": {
+   "content": "<div class=\"content-form-contact\"><div class=\"form-group\">\n    [text* nom class:form-control placeholder \"Last Name / First Name\"]\n</div>\n<div class=\"form-group\">\n    [phonetext* tel class:form-control placeholder numberonly \"Phone Number\"]\n</div>\n<div class=\"form-group\">\n    [email* email class:form-control placeholder \"Email Address\"]\n</div>\n<div class=\"form-group\">\n    [select* objet class:form-control first_as_label \"Tell us about your project\" \"Event Production\" \"AV Hire\" \"DMC\" \"Congress\"]\n</div>\n<div class=\"form-group mb-4\">\n    [textarea* message class:form-control placeholder \"Message\"]\n</div>\n<div class=\"form-check\">\n    [acceptance acceptance] I have read and accepted the privacy policy including the treatment of personal information. [/acceptance]\n</div>\n<div class=\"bloc-btn-contact\">\n    [submit class:default-btn \"Send\"]\n</div></div>",
+   "fields": [
+    {
+     "type": "text*",
+     "basetype": "text",
+     "name": "nom",
+     "options": [
+      "class:form-control",
+      "placeholder"
+     ],
+     "raw_values": [
+      "Last Name / First Name"
+     ],
+     "labels": [
+      "Last Name / First Name"
+     ],
+     "values": [
+      "Last Name / First Name"
+     ],
+     "pipes": [
+      [
+       "Last Name / First Name",
+       "Last Name / First Name"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "phonetext*",
+     "basetype": "phonetext",
+     "name": "tel",
+     "options": [
+      "class:form-control",
+      "placeholder",
+      "numberonly"
+     ],
+     "raw_values": [
+      "Phone Number"
+     ],
+     "labels": [
+      "Phone Number"
+     ],
+     "values": [
+      "Phone Number"
+     ],
+     "pipes": [
+      [
+       "Phone Number",
+       "Phone Number"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "email*",
+     "basetype": "email",
+     "name": "email",
+     "options": [
+      "class:form-control",
+      "placeholder"
+     ],
+     "raw_values": [
+      "Email Address"
+     ],
+     "labels": [
+      "Email Address"
+     ],
+     "values": [
+      "Email Address"
+     ],
+     "pipes": [
+      [
+       "Email Address",
+       "Email Address"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "select*",
+     "basetype": "select",
+     "name": "objet",
+     "options": [
+      "class:form-control",
+      "first_as_label"
+     ],
+     "raw_values": [
+      "Tell us about your project",
+      "Event Production",
+      "AV Hire",
+      "DMC",
+      "Congress"
+     ],
+     "labels": [
+      "Tell us about your project",
+      "Event Production",
+      "AV Hire",
+      "DMC",
+      "Congress"
+     ],
+     "values": [
+      "Tell us about your project",
+      "Event Production",
+      "AV Hire",
+      "DMC",
+      "Congress"
+     ],
+     "pipes": [
+      [
+       "Tell us about your project",
+       "Tell us about your project"
+      ],
+      [
+       "Event Production",
+       "Event Production"
+      ],
+      [
+       "AV Hire",
+       "AV Hire"
+      ],
+      [
+       "DMC",
+       "DMC"
+      ],
+      [
+       "Congress",
+       "Congress"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "textarea*",
+     "basetype": "textarea",
+     "name": "message",
+     "options": [
+      "class:form-control",
+      "placeholder"
+     ],
+     "raw_values": [
+      "Message"
+     ],
+     "labels": [
+      "Message"
+     ],
+     "values": [
+      "Message"
+     ],
+     "pipes": [
+      [
+       "Message",
+       "Message"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "acceptance",
+     "basetype": "acceptance",
+     "name": "acceptance",
+     "options": [],
+     "raw_values": [],
+     "labels": [],
+     "values": [],
+     "pipes": [],
+     "content": "I have read and accepted the privacy policy including the treatment of personal information."
+    },
+    {
+     "type": "submit",
+     "basetype": "submit",
+     "name": "",
+     "options": [
+      "class:default-btn"
+     ],
+     "raw_values": [
+      "Send"
+     ],
+     "labels": [
+      "Send"
+     ],
+     "values": [
+      "Send"
+     ],
+     "pipes": [
+      [
+       "Send",
+       "Send"
+      ]
+     ],
+     "content": ""
+    }
+   ]
+  },
+  "mail": {
+   "active": true,
+   "subject": "[_site_title] \"[objet]\"",
+   "sender": "[_site_title] <baqqamohamed@gmail.com>",
+   "recipient": "[_site_admin_email]",
+   "body": "From: [nom] <[email]>\nSubject: [objet]\n\nPhone : [tel]\n\nMessage Body:\n[message]\n\n-- \nThis e-mail was sent from a contact form on [_site_title] ([_site_url])",
+   "additional_headers": "Reply-To: [email]",
+   "attachments": "",
+   "use_html": false,
+   "exclude_blank": false
+  },
+  "mail_2": {
+   "active": false,
+   "subject": "[_site_title] \"[your-subject]\"",
+   "sender": "[_site_title] <baqqamohamed@gmail.com>",
+   "recipient": "[your-email]",
+   "body": "Corps du message :\n[your-message]\n\n-- \nCet e-mail est un accusé de réception du formulaire de contact que vous avez envoyé sur notre site web ([_site_title] [_site_url]) et dans lequel votre adresse e-mail a été utilisée. Si ce n’est pas vous, veuillez ignorer ce message.",
+   "additional_headers": "Reply-To: [_site_admin_email]",
+   "attachments": "",
+   "use_html": false,
+   "exclude_blank": false
+  },
+  "messages": {
+   "mail_sent_ok": "Thank you for your message. It has been sent.",
+   "mail_sent_ng": "There was an error trying to send your message. Please try again later.",
+   "validation_error": "One or more fields have an error. Please check and try again.",
+   "spam": "There was an error trying to send your message. Please try again later.",
+   "accept_terms": "You must accept the terms and conditions before sending your message.",
+   "invalid_required": "Please fill out this field.",
+   "invalid_too_long": "This field has a too long input.",
+   "invalid_too_short": "This field has a too short input.",
+   "upload_failed": "There was an unknown error uploading the file.",
+   "upload_file_type_invalid": "You are not allowed to upload files of this type.",
+   "upload_file_too_large": "The uploaded file is too large.",
+   "upload_failed_php_error": "There was an error uploading the file.",
+   "invalid_date": "Please enter a date in YYYY-MM-DD format.",
+   "date_too_early": "This field has a too early date.",
+   "date_too_late": "This field has a too late date.",
+   "invalid_number": "Please enter a number.",
+   "number_too_small": "This field has a too small number.",
+   "number_too_large": "This field has a too large number.",
+   "quiz_answer_not_correct": "The answer to the quiz is incorrect.",
+   "invalid_email": "Please enter an email address.",
+   "invalid_url": "Please enter a URL.",
+   "invalid_tel": "Please enter a telephone number.",
+   "captcha_not_match": "Your entered code is incorrect."
+  },
+  "additional_settings": {
+   "content": "",
+   "settings": []
+  }
+ }
+}

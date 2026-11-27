@@ -1,0 +1,98 @@
+<?php
+/**
+ * The template for displaying the footer
+ *
+ * Contains the closing of the #content div and all content after.
+ *
+ * @link https://developer.wordpress.org/themes/basics/template-files/#template-partials
+ *
+ * @package masterkey
+ */
+
+$facebook_url = get_field('facebook_url', 'option');
+$instagram_url = get_field('instagram_url', 'option');
+$pinterest_url = get_field('pinterest_url', 'option');
+$linkedin_url = get_field('linkedin_url', 'option');
+$adresse_footer = get_field('adresse_footer', 'option');
+$adresse_footer_fr = get_field('adresse_footer_fr', 'option');
+
+$email_footer = get_field('email_footer', 'option');
+$phone1_footer = get_field('phone1_footer', 'option');
+$phone1_footer_url = get_field('phone1_footer_url', 'option');
+$horaire_footer = get_field('horaire_footer', 'option');
+$pages_footer = get_field('pages_footer', 'option');
+$pages_footer_fr = get_field('pages_footer_fr', 'option');
+$menu_services_footer_en = get_field('menu_services_footer_en', 'option');
+$menu_services_footer_fr = get_field('menu_services_footer_fr', 'option');
+
+// Vérification de la langue actuelle
+if (pll_current_language() === 'fr') {
+    $menu_footer = $pages_footer_fr;
+    $menu_services = $menu_services_footer_fr;
+    $adress = $adresse_footer_fr;
+} else {
+    $menu_footer = $pages_footer;
+    $menu_services = $menu_services_footer_en;
+    $adress = $adresse_footer;
+}
+?>
+
+	<footer>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6">
+                        <p class="title-item-footer"><?php esc_html_e( 'Services', 'masterkey' ); ?></p>
+                        <div class="content-item-footer">
+                            <?php if($menu_services) :  foreach ($menu_services as $item_service ) {  ?>
+                                <span><a href="<?php echo $item_service['url_page']; ?>"><?php echo $item_service['nom_page']; ?></a>
+                                </span>
+                            <?php } endif; ?>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <p class="title-item-footer"><?php esc_html_e( 'Company', 'masterkey' ); ?></p>
+                        <div class="content-item-footer">
+                            <?php if($menu_footer) : foreach ($menu_footer as $item_footer ) {  ?>
+                                <span><a href="<?php echo $item_footer['url_page']; ?>"><?php echo $item_footer['nom_page']; ?></a>
+                                </span>
+                            <?php } endif; ?>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <p class="title-item-footer"><?php esc_html_e( 'Social', 'masterkey' ); ?></p>
+                        <div class="socials-footer">
+                            <ul>
+                                <?php if($instagram_url){ ?>
+                                <li><a href="<?php echo $instagram_url; ?>" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                                <?php } if($facebook_url){ ?>
+                                <li><a href="<?php echo $facebook_url; ?>" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <?php } if($pinterest_url){ ?>
+                                <li><a href="<?php echo $pinterest_url; ?>" target="_blank"><i class="fa-brands fa-pinterest-p"></i></a></li>
+                                <?php } if($linkedin_url){ ?>
+                                <li><a href="<?php echo $linkedin_url; ?>" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+                                <?php } ?>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="row justify-content-center text-center">
+                    <div class="col-md-6">
+                        <p><?= $adress ?><br />
+                            <a href="<?= $phone1_footer_url; ?>"><?= $phone1_footer; ?></a>
+                        </p>
+                        <div class="copyright">© <?php esc_html_e( 'MASTERKEY ALL RIGHTS RESERVED', 'masterkey' ); ?></div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+</div><!-- #page -->
+<div class="sticky-contact">
+    <div class="button-scrol">
+        <div class="bg"></div> 
+        <a class="button down-scrollTo" href="https://wa.me/<?= $phone1_footer_url; ?>?text=<?= rawurlencode('Welcome to Master Key'); ?>" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="icon-whatsapp" aria-hidden="true"></i></a>
+    </div>
+</div>
+<?php wp_footer(); ?>
+
+</body>
+</html>

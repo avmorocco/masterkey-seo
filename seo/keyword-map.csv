@@ -1,0 +1,45 @@
+query,lang,intent,monthly_volume,difficulty,target_url,status,current_position,last_checked,notes
+prestataire audiovisuel Marrakech,fr,commercial,n/d,n/d,/fr/,live,n/d,2026-11-26,"Accueil FR = page « marque/prestataire ». CONFLIT : son titre actuel « Location Matériel Audiovisuel à Marrakech » vise la requête de /fr/location-av/"
+location matériel audiovisuel Marrakech,fr,transactionnel,n/d,n/d,/fr/location-av/,live,n/d,2026-11-26,CONFLIT avec /fr/ (même titre visé) → retitrer /fr/
+audiovisual company Marrakech,en,commercial,n/d,n/d,/,live,n/d,2026-11-26,"Accueil EN. CONFLIT : titre actuel « AV Hire & Event Production in Marrakech » proche de /av-hire/"
+AV hire Marrakech,en,transactionnel,n/d,n/d,/av-hire/,live,n/d,2026-11-26,CONFLIT avec / (accueil) ; aussi article « Why Master Key… audio visual hire equipment »
+AV equipment rental Marrakech,en,transactionnel,n/d,n/d,/av-hire/,live,n/d,2026-11-26,Variante ; concurrents : Asimetrica (guide dédié) et Marrakech Audio Visual
+installation audiovisuelle Marrakech,fr,commercial,n/d,n/d,/fr/installation-audiovisuelle/,live,n/d,2026-11-26,
+audiovisual installation Marrakech,en,commercial,n/d,n/d,/audiovisual/,live,n/d,2026-11-26,
+location sonorisation Marrakech,fr,transactionnel,n/d,n/d,/fr/location-de-systemes-sonores-et-de-micros/,live,n/d,2026-11-26,
+sonorisation conférence Marrakech,fr,transactionnel,n/d,n/d,/fr/conferences/,live,n/d,2026-11-26,Requête du guide ; aussi servie en partie par la page sono → lien sono → conférences à prévoir
+sound system hire Marrakech,en,transactionnel,n/d,n/d,/sound-hire/,live,n/d,2026-11-26,
+location micro sans fil Marrakech,fr,transactionnel,n/d,n/d,/fr/location-de-systemes-sonores-et-de-micros/,live,n/d,2026-11-26,Secondaire de la page sono
+location éclairage événementiel Marrakech,fr,transactionnel,n/d,n/d,/fr/eclairage-evenementiel/,live,n/d,2026-11-26,
+event lighting hire Marrakech,en,transactionnel,n/d,n/d,/lighting-rental/,live,n/d,2026-11-26,
+location écran LED Marrakech,fr,transactionnel,n/d,n/d,/fr/location-decrans-led-muraux/,live,n/d,2026-11-26,"Requête du guide. CONFLIT avec l'article /fr/location-ecran-led-marrakech/ (même requête dans l'URL et le titre). Concurrents avec page dédiée : Intégral Solution, Écrans LED Maroc"
+LED screen hire Marrakech,en,transactionnel,n/d,n/d,/wall-led-screens-rental/,live,n/d,2026-11-26,CONFLIT avec l'article /led-screen-rental-marrakech/
+quel écran LED choisir conférence Marrakech,fr,informationnel,n/d,n/d,/fr/location-ecran-led-marrakech/,live,n/d,2026-11-26,Rôle cible de l'article FR une fois retitré (étape 17 du guide)
+how to choose LED screen event Marrakech,en,informationnel,n/d,n/d,/led-screen-rental-marrakech/,live,n/d,2026-11-26,Rôle cible de l'article EN une fois retitré
+location scène Marrakech,fr,transactionnel,n/d,n/d,/fr/location-de-scene/,live,n/d,2026-11-26,
+stage hire Marrakech,en,transactionnel,n/d,n/d,/stage-rental/,live,n/d,2026-11-26,
+location backline Marrakech,fr,transactionnel,n/d,n/d,/fr/location-de-backline/,live,n/d,2026-11-26,
+backline hire Marrakech,en,transactionnel,n/d,n/d,/back-line-rental/,live,n/d,2026-11-26,
+location groupe électrogène Marrakech,fr,transactionnel,n/d,n/d,/fr/services-de-location-de-distribution-electrique-et-de-generateurs/,live,n/d,2026-11-26,
+generator hire Marrakech event,en,transactionnel,n/d,n/d,/electrical-distribution-and-generators-hire-services/,live,n/d,2026-11-26,
+production technique événementielle Maroc,fr,commercial,n/d,n/d,/fr/production-technique/,live,n/d,2026-11-26,CONFLIT avec l'article /fr/production-technique-evenementielle-maroc/
+technical event production Morocco,en,commercial,n/d,n/d,/technical-event-production/,live,n/d,2026-11-26,CONFLIT avec l'article /event-technical-production-morocco/
+production technique conférence Marrakech,fr,commercial,n/d,n/d,/fr/conferences/,live,n/d,2026-11-26,
+conference AV Marrakech,en,commercial,n/d,n/d,/conference-production/,live,n/d,2026-11-26,Proche de l'article /conference-av-marrakech/ (informationnel) → garder les intentions distinctes
+production technique événement entreprise Maroc,fr,commercial,n/d,n/d,/fr/corporate/,live,n/d,2026-11-26,
+corporate event production Morocco,en,commercial,n/d,n/d,/corporate-event/,live,n/d,2026-11-26,
+sonorisation éclairage mariage Marrakech,fr,transactionnel,n/d,n/d,/fr/mariages/,live,n/d,2026-11-26,
+wedding sound and lighting Marrakech,en,transactionnel,n/d,n/d,/wedding/,live,n/d,2026-11-26,
+DMC Marrakech,en,commercial,n/d,n/d,/dmc-marrakech/,live,n/d,2026-11-26,"Chevauchement avec les articles 2020 (incentives, gala dinner, incoming agency) → décision C1"
+DMC Maroc Marrakech,fr,commercial,n/d,n/d,/fr/dmc-marrakech-maroc/,live,n/d,2026-11-26,Idem (articles FR 2020)
+incentive Marrakech,en,commercial,n/d,n/d,/dmc-marrakech/,planned,n/d,2026-11-26,Aujourd'hui sur l'article 2020 repris d'un tiers (C1)
+traduction simultanée Marrakech,fr,transactionnel,n/d,n/d,,gap,n/d,2026-11-26,"Prestation citée (accueil, à propos) sans page. À confirmer (context §8 Q3)"
+simultaneous interpretation equipment Marrakech,en,transactionnel,n/d,n/d,,gap,n/d,2026-11-26,Idem
+captation vidéo streaming événement Marrakech,fr,transactionnel,n/d,n/d,,gap,n/d,2026-11-26,Citée sans page (context §8 Q9)
+live streaming event Marrakech,en,transactionnel,n/d,n/d,,gap,n/d,2026-11-26,Idem
+location vidéoprojecteur Marrakech,fr,transactionnel,n/d,n/d,,gap,n/d,2026-11-26,Projecteurs cités dans la liste de matériel ; page comparative LED/projecteur prévue (étape 18)
+écran LED ou vidéoprojecteur conférence,fr,informationnel,n/d,n/d,,planned,n/d,2026-11-26,Page comparative (étape 18)
+location écran LED Agadir,fr,transactionnel,n/d,n/d,,gap,n/d,2026-11-26,Agadir = zone principale annoncée ; pages par ville seulement si la zone est confirmée (context §8 Q2)
+sonorisation Agadir,fr,transactionnel,n/d,n/d,,gap,n/d,2026-11-26,Idem
+location matériel événementiel Casablanca,fr,transactionnel,n/d,n/d,,gap,n/d,2026-11-26,Seulement si Casablanca est réellement couverte (context §8 Q2)
+brief technique conférence (outil),fr,informationnel,n/d,n/d,,planned,n/d,2026-11-26,Générateur de brief (étape 19)

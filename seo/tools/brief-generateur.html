@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brief audiovisuel conférence</title>
+<meta name="description" content="Générateur gratuit de brief audiovisuel pour une conférence à Marrakech : lieu, jauge, salles, langues, captation. Un brief prêt à joindre à votre demande de devis.">
+<style>
+:root{--bg:#f6f5f2;--card:#ffffff;--ink:#1d2226;--muted:#5d6670;--line:#dcdfe3;--accent:#142f43;--accent-ink:#ffffff;--chip:#eef1f4;--ok:#1f7a4d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121518;--card:#1b2024;--ink:#e8eaec;--muted:#a3abb3;--line:#2e353b;--accent:#8fb6d3;--accent-ink:#0d1418;--chip:#232a30;--ok:#5fc596}}
+:root[data-theme="dark"]{--bg:#121518;--card:#1b2024;--ink:#e8eaec;--muted:#a3abb3;--line:#2e353b;--accent:#8fb6d3;--accent-ink:#0d1418;--chip:#232a30;--ok:#5fc596}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:1.6rem;margin:0 0 4px}
+.lead{color:var(--muted);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:860px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+label{display:block;font-weight:600;margin:12px 0 6px}
+.hint{font-weight:400;color:var(--muted);font-size:.9rem}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+textarea{min-height:70px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid>*,.row>*{min-width:0}
+input,select,textarea{min-width:0;max-width:100%}
+@media (max-width:560px){.row{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:6px;margin:0;font-weight:500;background:var(--chip);padding:6px 10px;border-radius:999px;cursor:pointer}
+.chips input{width:auto}
+.radios label{display:flex;gap:8px;align-items:flex-start;font-weight:500;margin:6px 0}
+.radios input{width:auto;margin-top:4px}
+button,.btn{display:inline-block;border:0;border-radius:8px;padding:10px 14px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.primary{background:var(--accent);color:var(--accent-ink)}
+.ghost{background:var(--chip);color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+pre{white-space:pre-wrap;word-wrap:break-word;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;min-height:220px;margin:0}
+.ok{color:var(--ok);font-weight:600;min-height:1.5em}
+footer{color:var(--muted);font-size:.9rem;margin-top:24px}
+@media print{body{background:#fff;color:#000}.no-print{display:none}.card{border:0;padding:0}pre{border:0;font-size:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="no-print">
+    <h1>Générateur de brief audiovisuel : conférence à Marrakech</h1>
+    <p class="lead">Renseignez votre événement : vous obtenez gratuitement un brief technique clair à joindre à vos demandes de devis. Rien n'est enregistré, tout reste dans votre navigateur.</p>
+  </header>
+  <div class="grid">
+    <form class="card no-print" id="f" autocomplete="on">
+      <label for="evt">Nom de l'événement <span class="hint">(facultatif)</span></label>
+      <input id="evt" placeholder="Ex. : Congrès annuel 2027">
+      <div class="row">
+        <div><label for="lieu">Lieu</label><input id="lieu" placeholder="Nom de l'hôtel ou du lieu, ou « à définir »"></div>
+        <div><label for="type">Type de lieu</label>
+          <select id="type"><option>Hôtel</option><option>Centre de congrès</option><option>Palais / riad / villa</option><option>Extérieur</option><option>À définir</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="d1">Date de début</label><input id="d1" type="date"></div>
+        <div><label for="d2">Date de fin</label><input id="d2" type="date"></div>
+      </div>
+      <div class="row">
+        <div><label for="jauge">Jauge de la plénière</label><input id="jauge" type="number" min="1" placeholder="Ex. : 250"></div>
+        <div><label for="salles">Nombre de salles <span class="hint">(plénière comprise)</span></label><input id="salles" type="number" min="1" value="1"></div>
+      </div>
+      <label for="jss">Jauge des sous-salles <span class="hint">(facultatif)</span></label>
+      <input id="jss" type="number" min="1" placeholder="Ex. : 40">
+      <label>Langues de l'événement</label>
+      <div class="chips" id="langs">
+        <label><input type="checkbox" value="Français" checked> Français</label>
+        <label><input type="checkbox" value="Anglais"> Anglais</label>
+        <label><input type="checkbox" value="Arabe"> Arabe</label>
+        <label><input type="checkbox" value="Espagnol"> Espagnol</label>
+        <label><input type="checkbox" value="Allemand"> Allemand</label>
+        <label><input type="checkbox" value="Italien"> Italien</label>
+      </div>
+      <label for="autre">Autre langue <span class="hint">(facultatif)</span></label>
+      <input id="autre" placeholder="Ex. : Portugais">
+      <label>Captation</label>
+      <div class="radios" id="cap">
+        <label><input type="radio" name="cap" value="aucune" checked> Aucune</label>
+        <label><input type="radio" name="cap" value="enregistrement"> Enregistrement vidéo (diffusion ultérieure)</label>
+        <label><input type="radio" name="cap" value="streaming"> Diffusion en direct (streaming)</label>
+        <label><input type="radio" name="cap" value="hybride"> Événement hybride (intervenants ou participants à distance)</label>
+      </div>
+      <label for="ctr">Contraintes ou demandes particulières <span class="hint">(facultatif)</span></label>
+      <textarea id="ctr" placeholder="Ex. : salle vitrée, montage de nuit, dîner de gala le 2e soir…"></textarea>
+      <label for="cnt">Vos coordonnées <span class="hint">(facultatif, pour le brief)</span></label>
+      <input id="cnt" placeholder="Nom, agence, e-mail, téléphone">
+    </form>
+    <section class="card">
+      <h2 class="no-print" style="margin-top:0;font-size:1.15rem">Votre brief</h2>
+      <pre id="out" aria-live="polite"></pre>
+      <div class="actions no-print">
+        <button class="primary" id="copy" type="button">Copier le brief</button>
+        <button class="ghost" id="dl" type="button">Télécharger (.txt)</button>
+        <button class="ghost" id="pr" type="button">Imprimer / PDF</button>
+        <a class="btn ghost" id="mail" href="#">Envoyer à Master Key</a>
+      </div>
+      <p class="ok no-print" id="msg"></p>
+    </section>
+  </div>
+  <footer class="no-print">Outil proposé par Master Key Audiovisual, Marrakech. Le brief liste les besoins à valider. Il ne remplace pas une visite technique et n'engage aucun tarif. <a href="https://www.masterkey.ma/fr/contact/">Demander un devis</a> · <a href="https://www.masterkey.ma/fr/location-ecran-led-marrakech/">Bien choisir son écran LED</a></footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=d=>d?new Date(d+'T00:00:00').toLocaleDateString('fr-FR',{day:'2-digit',month:'long',year:'numeric'}):'';
+function langs(){const l=[...document.querySelectorAll('#langs input:checked')].map(i=>i.value);const a=$('autre').value.trim();if(a)l.push(a);return l}
+function build(){
+  const evt=$('evt').value.trim()||'Conférence';
+  const lieu=$('lieu').value.trim()||'à définir';
+  const type=$('type').value, j=parseInt($('jauge').value)||0, s=Math.max(1,parseInt($('salles').value)||1);
+  const jss=parseInt($('jss').value)||0, L=langs(), cap=(document.querySelector('input[name=cap]:checked')||{}).value||'aucune';
+  const d1=fmt($('d1').value), d2=fmt($('d2').value);
+  const dates=d1?(d2&&d2!==d1?`du ${d1} au ${d2}`:`le ${d1}`):'à définir';
+  const t=[];
+  t.push(`BRIEF AUDIOVISUEL : ${evt.toUpperCase()}`,'');
+  t.push('1. CONTEXTE');
+  t.push(`- Lieu : ${lieu} (${type.toLowerCase()}), Marrakech`);
+  t.push(`- Dates : ${dates}`);
+  t.push(`- Jauge plénière : ${j?j+' personnes':'à préciser'}`);
+  t.push(`- Salles : ${s} (plénière${s>1?` + ${s-1} sous-salle${s>2?'s':''}`:''})${s>1&&jss?`, environ ${jss} personnes par sous-salle`:''}`);
+  t.push(`- Langues : ${L.length?L.join(', '):'à préciser'}`);
+  t.push(`- Captation : ${({aucune:'aucune',enregistrement:'enregistrement vidéo',streaming:'diffusion en direct',hybride:'événement hybride'})[cap]}`,'');
+  t.push('2. PLÉNIÈRE');
+  t.push('- Sonorisation : diffusion adaptée à la salle et à la jauge ; micros à préciser selon le programme (pupitre, micros main sans fil, micros serre-tête, table ronde).');
+  t.push(`- Affichage : ${type==='Extérieur'?'écran LED adapté à l\'extérieur (lisibilité en lumière du jour)':'écran LED ou vidéoprojection selon la luminosité de la salle et le recul du dernier rang'} ; format (16:9 ou panoramique), retour orateur (moniteur de scène) à préciser.`);
+  t.push('- Régie : diffusion des présentations, gestion des sources (ordinateurs des intervenants, vidéos), technicien pendant toute la durée.');
+  t.push('- Lumière : éclairage de scène pour les intervenants (indispensable en cas de captation).','');
+  if(s>1){t.push(`3. SOUS-SALLES (${s-1})`);t.push(`- Pour chaque salle : petite sonorisation + micros, vidéoprojection ou écran${jss?` pour environ ${jss} personnes`:''}, ordinateur de diffusion à préciser.`,'');}
+  let n=s>1?4:3;
+  if(L.length>1){t.push(`${n}. INTERPRÉTATION SIMULTANÉE`);t.push(`- ${L.length} langues : au moins ${L.length-1} ${L.length-1>1?'canaux':'canal'} d'interprétation (selon les langues interprétées vers chaque public).`);t.push(`- Récepteurs et casques pour ${j?'jusqu\'à '+j+' participants':'la jauge à préciser'} ; cabines pour les interprètes ; nombre d'interprètes à prévoir par l'organisateur ou l'agence.`);t.push('- À préciser : salles concernées (plénière seule ou aussi sous-salles), enregistrement des canaux.','');n++;}
+  if(cap!=='aucune'){t.push(`${n}. CAPTATION`);t.push('- Caméras (nombre et positions à définir), régie vidéo, enregistrement.');if(cap!=='enregistrement')t.push('- Diffusion en direct : encodeur, plateforme de diffusion, connexion internet filaire dédiée (débit et stabilité à vérifier avec le lieu).');if(cap==='hybride')t.push('- Hybride : retour des intervenants à distance dans la salle (écran + son), micros pour les questions du public, gestion de la visio.');t.push('');n++;}
+  t.push(`${n}. À PRÉPARER AVEC LE LIEU`);
+  t.push('- Plans de salle et hauteur sous plafond ; accès de chargement ; horaires de montage et de démontage.');
+  t.push('- Puissance électrique disponible près de la scène et de la régie ; besoin éventuel d\'un groupe électrogène (extérieur).');
+  t.push('- Programme détaillé : nombre d\'intervenants simultanés, vidéos, votes, remises de prix.');
+  const c=$('ctr').value.trim(); if(c){t.push('',`${n+1}. CONTRAINTES PARTICULIÈRES`,'- '+c);}
+  const k=$('cnt').value.trim(); if(k){t.push('','CONTACT', '- '+k);}
+  t.push('','Brief préparé avec le générateur de Master Key Audiovisual (masterkey.ma). Besoins à valider lors du devis.');
+  const txt=t.join('\n'); $('out').textContent=txt;
+  const body=encodeURIComponent(txt.slice(0,1800)+(txt.length>1800?'\n[…brief complet en pièce jointe]':''));
+  $('mail').href=`mailto:contact@masterkey.ma?subject=${encodeURIComponent('Demande de devis : '+evt)}&body=${body}`;
+  return txt;
+}
+$('f').addEventListener('input',build); $('f').addEventListener('change',build);
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(build());$('msg').textContent='Brief copié.'}catch(e){$('msg').textContent='Copie impossible : sélectionnez le texte manuellement.'}};
+$('dl').onclick=()=>{const b=new Blob([build()],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='brief-audiovisuel.txt';a.click();URL.revokeObjectURL(a.href);$('msg').textContent='Fichier téléchargé.'};
+$('pr').onclick=()=>window.print();
+build();
+</script>
+</body>
+</html>

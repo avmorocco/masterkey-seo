@@ -1,0 +1,74 @@
+{
+ "923": {
+  "id": 923,
+  "title": "Accueil",
+  "status": "publish",
+  "edit_link": "https://www.masterkey.ma/wp-admin/post.php?post=923&action=edit",
+  "focus_keyphrase": "location matériel audiovisuel Marrakech",
+  "seo_title": "Location Matériel Audiovisuel à Marrakech | Master Key",
+  "meta_description": "Sonorisation, éclairage, écrans LED, scène et traduction simultanée pour vos événements à Marrakech et Agadir : location, installation, équipes.",
+  "social_title": "",
+  "social_description": "",
+  "seo_title_fallback": "",
+  "meta_description_fallback": "",
+  "social_title_fallback": "%%title%%",
+  "social_description_fallback": "",
+  "editable": true,
+  "needs_improvement": {
+   "seo_title": false,
+   "meta_description": false,
+   "social_title": false,
+   "social_description": true
+  },
+  "images": [],
+  "context": []
+ },
+ "1406": {
+  "id": 1406,
+  "title": "Location d’écrans LED à Marrakech",
+  "status": "publish",
+  "edit_link": "https://www.masterkey.ma/wp-admin/post.php?post=1406&action=edit",
+  "focus_keyphrase": "location écran LED Marrakech",
+  "seo_title": "Location Écran LED et Mur d'Images Marrakech | Master Key",
+  "meta_description": "Location d'écrans LED et de murs d'images à Marrakech et Agadir pour conférences, séminaires, mariages, salons et lancements de produits.",
+  "social_title": "",
+  "social_description": "",
+  "seo_title_fallback": "",
+  "meta_description_fallback": "",
+  "social_title_fallback": "%%title%%",
+  "social_description_fallback": "",
+  "editable": true,
+  "needs_improvement": {
+   "seo_title": false,
+   "meta_description": false,
+   "social_title": false,
+   "social_description": true
+  },
+  "images": [],
+  "context": []
+ },
+ "1843": {
+  "id": 1843,
+  "title": "Location de matériel audiovisuel à Marrakech",
+  "status": "publish",
+  "edit_link": "https://www.masterkey.ma/wp-admin/post.php?post=1843&action=edit",
+  "focus_keyphrase": "",
+  "seo_title": "Location de matériel audiovisuel à Marrakech | Master Key",
+  "meta_description": "Location de matériel audiovisuel à Marrakech : son, écrans LED, éclairage et scène, livrés, installés et pilotés par nos techniciens, du Fairmont à l'Es Saadi.",
+  "social_title": "",
+  "social_description": "",
+  "seo_title_fallback": "",
+  "meta_description_fallback": "",
+  "social_title_fallback": "%%title%%",
+  "social_description_fallback": "",
+  "editable": true,
+  "needs_improvement": {
+   "seo_title": true,
+   "meta_description": true,
+   "social_title": false,
+   "social_description": true
+  },
+  "images": [],
+  "context": []
+ }
+}

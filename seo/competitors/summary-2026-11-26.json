@@ -1,0 +1,106 @@
+{
+ "asimetricaprod.com": {
+  "urls": 0,
+  "used": [],
+  "tried": [
+   "https://asimetricaprod.com/sitemap_index.xml -> 502",
+   "https://asimetricaprod.com/sitemap.xml -> 502",
+   "https://asimetricaprod.com/wp-sitemap.xml -> 502"
+  ]
+ },
+ "marrakechaudiovisual.com": {
+  "urls": 0,
+  "used": [],
+  "tried": [
+   "https://marrakechaudiovisual.com/sitemap_index.xml -> 000",
+   "https://marrakechaudiovisual.com/sitemap.xml -> 000",
+   "https://marrakechaudiovisual.com/wp-sitemap.xml -> 000"
+  ]
+ },
+ "audiovisualmarrakech.com": {
+  "urls": 0,
+  "used": [],
+  "tried": [
+   "https://audiovisualmarrakech.com/sitemap_index.xml -> 000",
+   "https://audiovisualmarrakech.com/sitemap.xml -> 000",
+   "https://audiovisualmarrakech.com/wp-sitemap.xml -> 000"
+  ]
+ },
+ "showpartners.net": {
+  "urls": 75,
+  "used": [
+   "https://showpartners.net/sitemap_index.xml",
+   "https://showpartners.net/post-sitemap.xml",
+   "https://showpartners.net/page-sitemap.xml",
+   "https://showpartners.net/product-sitemap.xml",
+   "https://showpartners.net/product_brand-sitemap.xml",
+   "https://showpartners.net/product_cat-sitemap.xml"
+  ],
+  "tried": [
+   "https://showpartners.net/sitemap_index.xml -> 200",
+   "https://showpartners.net/post-sitemap.xml -> 200",
+   "https://showpartners.net/page-sitemap.xml -> 200",
+   "https://showpartners.net/product-sitemap.xml -> 200"
+  ]
+ },
+ "www.integral-location.ma": {
+  "urls": 4243,
+  "used": [
+   "https://www.integral-location.ma/sitemap_index.xml",
+   "https://www.integral-location.ma/page-sitemap.xml",
+   "https://www.integral-location.ma/product-sitemap.xml",
+   "https://www.integral-location.ma/product-sitemap2.xml",
+   "https://www.integral-location.ma/product-sitemap3.xml",
+   "https://www.integral-location.ma/product-sitemap4.xml",
+   "https://www.integral-location.ma/product_cat-sitemap.xml"
+  ],
+  "tried": [
+   "https://www.integral-location.ma/sitemap_index.xml -> 200",
+   "https://www.integral-location.ma/page-sitemap.xml -> 200",
+   "https://www.integral-location.ma/product-sitemap.xml -> 200",
+   "https://www.integral-location.ma/product-sitemap2.xml -> 200"
+  ]
+ },
+ "ecransledmaroc.com": {
+  "urls": 19,
+  "used": [
+   "https://ecransledmaroc.com/sitemap.xml",
+   "https://ecransledmaroc.com/post-sitemap.xml",
+   "https://ecransledmaroc.com/page-sitemap.xml",
+   "https://ecransledmaroc.com/elementskit_template-sitemap.xml",
+   "https://ecransledmaroc.com/elementor-hf-sitemap.xml",
+   "https://ecransledmaroc.com/popupkit-campaigns-sitemap.xml"
+  ],
+  "tried": [
+   "https://ecransledmaroc.com/sitemap.xml -> 200",
+   "https://ecransledmaroc.com/post-sitemap.xml -> 200",
+   "https://ecransledmaroc.com/page-sitemap.xml -> 200",
+   "https://ecransledmaroc.com/elementskit_template-sitemap.xml -> 200"
+  ]
+ },
+ "eventscollection.ma": {
+  "urls": 11,
+  "used": [
+   "https://eventscollection.ma/sitemap_index.xml",
+   "https://eventscollection.ma/post-sitemap.xml",
+   "https://eventscollection.ma/page-sitemap.xml",
+   "https://eventscollection.ma/elementor-hf-sitemap.xml",
+   "https://eventscollection.ma/local-sitemap.xml"
+  ],
+  "tried": [
+   "https://eventscollection.ma/sitemap_index.xml -> 200",
+   "https://eventscollection.ma/post-sitemap.xml -> 200",
+   "https://eventscollection.ma/page-sitemap.xml -> 200",
+   "https://eventscollection.ma/elementor-hf-sitemap.xml -> 200"
+  ]
+ },
+ "menaraanimation.com": {
+  "urls": 0,
+  "used": [],
+  "tried": [
+   "https://menaraanimation.com/sitemap_index.xml -> 000",
+   "https://menaraanimation.com/sitemap.xml -> 000",
+   "https://menaraanimation.com/wp-sitemap.xml -> 000"
+  ]
+ }
+}

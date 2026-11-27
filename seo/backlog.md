@@ -1,0 +1,51 @@
+# seo/backlog.md : Master Key (masterkey.ma)
+
+**Mis à jour :** 26/11/2026. **Classement :** demandes de devis attendues par heure de travail. Sans Search Console ni volumes de recherche, le « potentiel » est estimé sur l'**intention commerciale** de la requête, la **couverture des concurrents** et la **position de la page dans le parcours** (proche du devis ou non). Ce n'est pas une mesure. À recalibrer dès réception des exports Search Console.
+
+## Les 3 premières
+
+> **Ajout du 26/11, 21 h 30 (audit technique P1) : priorité absolue, avant les trois actions ci-dessous.**
+> **0. Réparer le lien téléphone du pied de page (58 pages).** Requête : toutes (canal d'appel direct). Page : pied de page de tout le site. Modification : Site Options → « Phone1 Footer Url » = `tel:+212661343689` (au lieu de `+212661343689`, qui mène à une 404). Pourquoi : chaque appel manqué depuis un mobile est une demande de devis perdue ; 2 minutes ; aucun risque.
+
+### 1. Supprimer la concurrence entre l'accueil et la page « Location AV » (FR et EN)
+- **Requêtes visées :** « location matériel audiovisuel Marrakech » (→ `/fr/location-av/`) et « AV hire Marrakech » (→ `/av-hire/`). L'accueil prend « prestataire audiovisuel Marrakech » / « audiovisual company Marrakech ».
+- **Pages :** `/fr/` (titre SEO actuel « Location Matériel Audiovisuel à Marrakech | Master Key », **le même que la nouvelle page Location AV**) et `/` (« AV Hire & Event Production in Marrakech | Master Key »).
+- **Modification précise :**
+  - `/fr/` → titre SEO « **Prestataire audiovisuel à Marrakech | Master Key** » (48 car.). Description : « Prestataire audiovisuel à Marrakech pour agences, DMC, hôtels et wedding planners : son, écrans LED, lumière, scène et production technique, partout au Maroc. »
+  - `/` → titre SEO « **Audiovisual Company in Marrakech | Master Key** » (45 car.).
+  - Ajouter sur l'accueil (FR/EN) un lien visible vers `/fr/location-av/` et `/av-hire/` (« location de matériel AV »).
+- **Pourquoi en premier :** c'est la requête la plus commerciale du métier. Deux pages qui la visent se partagent les signaux, et Google peut choisir la mauvaise. Le correctif ne prend que 15 minutes dans Yoast et ne change aucune URL. Le conflit vient de la création de la page Location AV le 26/11.
+
+### 2. Rendre la page « Location écran LED » imbattable et lui laisser la requête
+- **Requête visée :** « location écran LED Marrakech » (requête du guide). Deux concurrents ont une page dédiée : Intégral Solution, Écrans LED Maroc.
+- **Pages :** `/fr/location-decrans-led-muraux/` (service), en concurrence avec l'article `/fr/location-ecran-led-marrakech/`. Même chose en EN : `/wall-led-screens-rental/` contre `/led-screen-rental-marrakech/`.
+- **Modification précise :**
+  - Articles retitrés en informationnel : « **Quel écran LED choisir pour une conférence à Marrakech ?** » (FR) / « **How to Choose an LED Screen for an Event in Marrakech** » (EN), avec un lien vers la page de service en tête d'article.
+  - Page de service : ajouter un bloc « **Ce que nous louons** » avec des **faits confirmés** (pas des panneaux, taille maximale du mur, intérieur et extérieur, régie et technicien inclus, délai de montage) et un exemple réel (lieu et taille). Les données sont à fournir (context §8 Q6).
+- **Pourquoi :** c'est la requête la plus transactionnelle, et la concurrence a des pages dédiées. Le retitrage seul prend environ 20 minutes. Le bloc de faits demande vos données, et c'est lui qui distinguera la page.
+
+### 3. Cohérence de l'adresse (NAP) et données LocalBusiness
+- **Requête visée :** « prestataire audiovisuel Marrakech » et les recherches locales (carte Google, annuaires).
+- **Pages :** `/contact-us/`, `/fr/contact/` (« 2 arset bata, imm kerni ») contre le pied de page de toutes les pages (« 35, Avenue Mly Abdellah »).
+- **Modification précise :** une seule adresse partout (site, Google Business Profile, annuaires de l'étape 20), puis un schéma `LocalBusiness` (adresse, téléphone, horaires, zone desservie) ajouté au graphe Yoast.
+- **Pourquoi :** les résultats sur ces requêtes sont dominés par des annuaires et des fiches locales. Une adresse contradictoire affaiblit la fiche locale. **Bloqué** tant que vous n'avez pas confirmé l'adresse (context §8 Q1).
+
+## Suite du backlog (ordre proposé)
+
+| # | Action | Requête / page | Effort | Dépend de |
+|---|---|---|---|---|
+| 4 | Retirer et rediriger les 6 articles de 2020 repris de tiers (C1) | DMC / incentives | 20 min | Votre accord + coup d'œil à Search Console |
+| 5 | Page **Traduction simultanée** (EN/FR) | « traduction simultanée Marrakech » (gap) | 1 h | Confirmation de la prestation (§8 Q3) |
+| 6 | « Our Work » : 3 à 6 études de cas | Toutes (preuve avant devis) | 1–2 h | Vos projets et autorisations (§8 Q7) |
+| 7 | Retitrer les articles « production technique » pour lever le conflit avec `/technical-event-production/` et `/fr/production-technique/` | « technical event production Morocco » | 15 min | — |
+| 8 | Page comparative « Écran LED ou vidéoprojecteur ? » (étape 18) | « écran LED ou vidéoprojecteur conférence » | 1 h | Caractéristiques confirmées |
+| 9 | Générateur de brief AV (étape 19) | Outil, aimant à devis | 2–3 h | Votre validation |
+| 10 | Page Captation et streaming | « live streaming event Marrakech » (gap) | 1 h | §8 Q9 |
+| 11 | Pages par ville (Agadir d'abord) | « location écran LED Agadir », « sonorisation Agadir » | 1 h / ville | Zones confirmées (§8 Q2) |
+| 12 | Annuaires (étape 20) + fiche GigHeaven à corriger | Local / liens | 1 h (vous soumettez) | Adresse confirmée |
+| 13 | `x-default` hreflang, image de partage par défaut, pages légales | Technique | 30 min | — |
+| 14 | Archives « Non classé » en `noindex`, hors sitemap (audit P2) | Technique | 5 min | — |
+| 15 | Zones et capacité alignées sur vos réponses (fact-check) | 9 à 16 pages | 30 min | Context §8 Q2, Q4 |
+
+## Données qui feraient bouger ce classement
+Exports Search Console (Performances → Requêtes et Pages, 3 et 12 mois) ; nombre de demandes de devis par page, si le formulaire envoie un événement GA4 via GTM.

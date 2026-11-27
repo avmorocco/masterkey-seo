@@ -1,0 +1,39 @@
+old_path,new_path,action,match,note
+/fr/organisateur-de-mariage/,/fr/mariages/,301,partial,Intent shift: organisateur de mariage -> production technique mariage
+/fr/services-evenementiels/,/fr/production-technique/,301,partial,Services hub has no equivalent; closest service page
+/fr/production-devenements/,/fr/production-technique/,301,strong,Event production
+/fr/dmc-marrakech-maroc/,/fr/production-technique/,301,owner,DMC not offered (owner 26/11): page trashed and redirected
+/fr/contactez-nous/,/fr/contact/,301,strong,Contact page
+/fr/organisation-congres/,/fr/conferences/,301,strong,Congress -> conferences
+/fr/actualites/,/fr/actualites/,200 (no redirect),same,Same URL
+/fr/location-av/,/fr/location-av/,200 (no redirect),same,Recreated on the new site at the same URL
+/fr/apropos-de-nous/,/fr/a-propos/,301,strong,About page
+/fr/,/fr/,200 (no redirect),same,Same URL
+/wedding-planner-marrakech/,/wedding/,301,partial,Intent shift: wedding planner -> wedding technical production
+/partners/,/about-us/,301,strong,Thin legacy page
+/congress/,/conference-production/,301,strong,Congress -> conferences
+/dmc-marrakech/,/technical-event-production/,301,owner,DMC not offered (owner 26/11): page trashed and redirected
+/av-hire/,/av-hire/,200 (no redirect),same,Recreated on the new site at the same URL (see pages-a-creer.md)
+/event-production/,/technical-event-production/,301,strong,Event production
+/contact/,/contact-us/,301,strong,Contact page
+/blog/,/blog/,200 (no redirect),same,Same URL
+/event-services/,/technical-event-production/,301,partial,Services hub has no equivalent; closest service page
+/event-agency-marrakech/,/about-us/,301,strong,About page
+/,/,200 (no redirect),same,Same URL
+/fr/decouvrir-les-merveilles-enchanteresses-de-marrakech/,/fr/decouvrir-les-merveilles-enchanteresses-de-marrakech/,200 (no redirect),same,Same URL (post slug unchanged)
+/fr/pourquoi-engager-une-entreprise-de-gestion-devenements/,/fr/pourquoi-engager-une-entreprise-de-gestion-devenements/,200 (no redirect),same,Same URL (post slug unchanged)
+/fr/pourquoi-master-key-est-votre-agence-evenementielle-a-marrakech-pour-la-location-dequipements-audiovisuels/,/fr/pourquoi-master-key-est-votre-agence-evenementielle-a-marrakech-pour-la-location-dequipements-audiovisuels/,200 (no redirect),same,Same URL (post slug unchanged)
+/why-master-key-is-your-event-agency-in-marrakech-for-audio-visual-hire-equipment/,/why-master-key-is-your-event-agency-in-marrakech-for-audio-visual-hire-equipment/,200 (no redirect),same,Same URL (post slug unchanged)
+/why-hire-an-event-management-company/,/why-hire-an-event-management-company/,200 (no redirect),same,Same URL (post slug unchanged)
+/discovering-the-enchanting-wonders-of-marrakech/,/discovering-the-enchanting-wonders-of-marrakech/,200 (no redirect),same,Same URL (post slug unchanged)
+/services/,/technical-event-production/,301,legacy,Old 301 /services/ -> /event-services/ collapsed
+/dmc/,/technical-event-production/,301,legacy,DMC not offered: one hop to technical production
+/fr/congres/,/fr/conferences/,301,legacy,Old 301 pointed to EN /congress/; now FR target
+/preprod/*,/*,301,launch,"After launch, the old staging paths redirect to the same path at the root"
+/about-us/,/about-us/,200 (no redirect),conflict,"IMPORTANT: the current site 301s /about-us/ -> /event-agency-marrakech/. Do NOT carry that redirect over, or it loops"
+/incentive-programs-in-marrakech/,/corporate-event/,301,owner,2020 third-party article removed (C1) 27/11
+/gala-dinner-venue-marrakech/,/corporate-event/,301,owner,2020 third-party article removed (C1) 27/11
+/marrakech-incoming-travel-agency/,/technical-event-production/,301,owner,2020 third-party article removed (C1) 27/11
+/fr/programmes-dincitation-a-marrakech/,/fr/corporate/,301,owner,2020 third-party article removed (C1) 27/11
+/fr/lieu-pour-un-diner-de-gala-a-marrakech/,/fr/corporate/,301,owner,2020 third-party article removed (C1) 27/11
+/fr/agence-receptive-a-marrakech/,/fr/production-technique/,301,owner,2020 third-party article removed (C1) 27/11

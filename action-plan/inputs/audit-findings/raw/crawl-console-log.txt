@@ -1,0 +1,43 @@
+# Crawl console output, owner-authorized crawl of www.masterkey.ma, 2026-11-26 (~12:45-13:05 UTC)
+# Format: <HTTP status> <bot-challenge page detected ("One moment, please" in body)> <URL>
+# Transcribed verbatim from the crawler's stderr. The two challenge HTML bodies were NOT retained:
+# both URLs were re-fetched 15 s apart, the retries returned real content (status 200, challenge=0),
+# and those retries overwrote the captures. Earlier the same day, one /robots.txt request
+# (UA "Mozilla/5.0 (compatible; SEO-audit)") also returned the same challenge page; that body was not retained either.
+200 False https://www.masterkey.ma/fr/organisateur-de-mariage/
+200 False https://www.masterkey.ma/fr/services-evenementiels/
+200 False https://www.masterkey.ma/fr/production-devenements/
+200 False https://www.masterkey.ma/fr/dmc-marrakech-maroc/
+200 False https://www.masterkey.ma/fr/contactez-nous/
+200 False https://www.masterkey.ma/fr/organisation-congres/
+200 False https://www.masterkey.ma/fr/actualites/
+200 False https://www.masterkey.ma/fr/location-av/
+200 False https://www.masterkey.ma/fr/apropos-de-nous/
+200 False https://www.masterkey.ma/fr/
+200 False https://www.masterkey.ma/wedding-planner-marrakech/
+200 False https://www.masterkey.ma/partners/
+200 False https://www.masterkey.ma/congress/
+200 False https://www.masterkey.ma/dmc-marrakech/
+200 False https://www.masterkey.ma/av-hire/
+200 False https://www.masterkey.ma/event-production/
+200 False https://www.masterkey.ma/contact/
+200 False https://www.masterkey.ma/blog/
+200 False https://www.masterkey.ma/event-services/
+200 False https://www.masterkey.ma/event-agency-marrakech/
+200 False https://www.masterkey.ma/
+200 True https://www.masterkey.ma/fr/agence-receptive-a-marrakech/
+200 False https://www.masterkey.ma/fr/programmes-dincitation-a-marrakech/
+200 False https://www.masterkey.ma/fr/lieu-pour-un-diner-de-gala-a-marrakech/
+200 False https://www.masterkey.ma/fr/decouvrir-les-merveilles-enchanteresses-de-marrakech/
+200 False https://www.masterkey.ma/fr/pourquoi-engager-une-entreprise-de-gestion-devenements/
+200 False https://www.masterkey.ma/fr/pourquoi-master-key-est-votre-agence-evenementielle-a-marrakech-pour-la-location-dequipements-audiovisuels/
+200 False https://www.masterkey.ma/why-master-key-is-your-event-agency-in-marrakech-for-audio-visual-hire-equipment/
+200 False https://www.masterkey.ma/why-hire-an-event-management-company/
+200 False https://www.masterkey.ma/discovering-the-enchanting-wonders-of-marrakech/
+200 False https://www.masterkey.ma/gala-dinner-venue-marrakech/
+200 False https://www.masterkey.ma/incentive-programs-in-marrakech/
+200 True https://www.masterkey.ma/marrakech-incoming-travel-agency/
+200 False https://www.masterkey.ma/about-us/
+200 False https://www.masterkey.ma/services/
+200 False https://www.masterkey.ma/dmc/
+# Retries (15 s delay): both returned 200 with real page content, challenge=0.

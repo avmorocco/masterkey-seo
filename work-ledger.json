@@ -1,0 +1,330 @@
+{
+  "ledger_version": "1.0.0",
+  "title": "SEO audit — www.masterkey.ma (2026-11-26)",
+  "steps": [
+    {
+      "id": "site-audit",
+      "path": "site-audit.md",
+      "title": "Multi-lane site audit (full crawl)",
+      "status": "provisional",
+      "owner": "Site owner",
+      "outcome": "33/33 URLs crawled: 11 confirmed defects incl. /fr/ canonicalised to EN home, stale 2020 sitemaps hiding 24 URLs, Article schema on all pages, EN metadata on FR pages; intermittent 200 bot-challenge confirmed (2/36)",
+      "sha256": "554fdb1e573f6d7cd746e85a34ed41c48e5678eac008b44a1d1baaeec387b76b"
+    },
+    {
+      "id": "markdown-coverage",
+      "path": "markdown-coverage.md",
+      "title": "Markdown discovery coverage",
+      "status": "completed",
+      "owner": "Site owner / dev",
+      "outcome": "0/33 eligible URLs have Markdown equivalents (confirmed by full crawl); llms.txt 404; implementation pending approval after sitemap fix",
+      "sha256": "f60cd09a4b7a28f0ba1e74b0e78ed965c5035703489b37f2f54e743f5153d7b2"
+    },
+    {
+      "id": "action-plan",
+      "path": "action-plan.md",
+      "title": "Action plan: fixes 1–4",
+      "status": "completed",
+      "owner": "Site owner (sign-off), WordPress editor, developer, host",
+      "outcome": "Validated Action Plan 1.2.0 with 4 actions (A1 /fr/ canonical, A4 page schema, A2 static sitemaps, A3 crawler exemption), 3 declined; execution sign-off pending",
+      "sha256": "10cc4470e8fdd61b21cd26bb25aa117247d31da97f5165dbfc2e96cdb59d6e5e"
+    },
+    {
+      "id": "action-plan-report",
+      "path": "action-plan/action-plan-report.md",
+      "title": "Validated action-plan report (rendered)",
+      "status": "completed",
+      "owner": "Auditor",
+      "outcome": "Suite-rendered report of action-plan.json after validator PASS",
+      "sha256": "67c4bc27171da47244dc5498c61e20b855f1b59cfe30d9e73c08640cdd36f24c"
+    },
+    {
+      "id": "acceptance-map",
+      "path": "acceptance-map.md",
+      "title": "Acceptance map: fixes 1–4",
+      "status": "provisional",
+      "owner": "Auditor + site owner + host",
+      "outcome": "Runs 1–2: A1/A4/A2 FAIL (no change on production); no regressions; A3 pending with host",
+      "sha256": "688a881a3b0276a87c4309489a7cf257d48897e10bdea2222283ad73327882fe"
+    },
+    {
+      "id": "verification-run-1",
+      "path": "verification-2026-11-26.md",
+      "title": "Verification runs 1–3: A1, A4, A2",
+      "status": "completed",
+      "owner": "Auditor; site owner to locate the edited install",
+      "outcome": "Runs 1–3 FAIL: no change on www.masterkey.ma; not cached; no matching edits on masterkeyevent.com or avconnect.ma either; no regressions",
+      "sha256": "066579d1100c187819d2107d4cf13e70c9ad814c5ae6ead2c801cbbb89a46c1a"
+    },
+    {
+      "id": "pages-a-creer",
+      "path": "migration/pages-a-creer.md",
+      "title": "Pages AV Hire + DMC (EN/FR)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "Créées et publiées dans la préprod le 26/11",
+      "sha256": "a917692aa818d86aaab48d56a5b51df9ed1453a45e066f265963949255679c81"
+    },
+    {
+      "id": "migration-plan",
+      "path": "migration/plan-migration.md",
+      "title": "Plan de migration /preprod/ → racine",
+      "status": "provisional",
+      "owner": "Propriétaire (GTM, déploiement) + développeur/hébergeur",
+      "outcome": "Étapes A4 (pages) et vérification GSC faites dans la préprod le 26/11 ; reste GTM puis le déploiement B1–B11",
+      "sha256": "21cc2f2b604878686dbda8451dd3485411eeb4a46b2859edacbd11d3c3325953"
+    },
+    {
+      "id": "preprod-changes",
+      "path": "migration/journal-modifications-preprod.md",
+      "title": "Journal des modifications de la préprod",
+      "status": "completed",
+      "owner": "Claude (exécution) ; propriétaire (contenu GTM après lancement, mots de passe)",
+      "outcome": "4 pages + Yoast + hreflang ; vérification GSC ; GTM4WP avec GTM-54GQG99 ; AV Hire et DMC dans les menus EN/FR ; pré-contrôle 0 échec",
+      "sha256": "15ecc955ef4e9bdba7e7bbbc8ad74d394e48e0cf2c85a12591ed4d9e588bbab6"
+    },
+    {
+      "id": "preprod-precheck",
+      "path": "migration/preprod-precheck.md",
+      "title": "Pré-contrôle préprod (verify_launch.py)",
+      "status": "completed",
+      "owner": "Auditeur",
+      "outcome": "26/11 ~17:25 UTC : 0 échec — préprod prête pour le lancement côté contenu et suivi",
+      "sha256": "67d7180d3c72ad438178d399420a3d3e720d808dd5b8492bae5caf2bf1069f38"
+    },
+    {
+      "id": "launch",
+      "path": "migration/lancement-2026-11-26.md",
+      "title": "Lancement du nouveau site (26/11/2026)",
+      "status": "provisional",
+      "owner": "Claude (exécution) ; propriétaire (fichiers Webuzo, GSC, GTM, sécurité)",
+      "outcome": "Préprod migrée à la racine via WPvivid ; indexable ; 58 pages OK ; 16 redirections 301 OK ; reste : supprimer 3 vieux sitemaps, renommer /preprod, http single hop",
+      "sha256": "7ba812c9f532760be399e845f6e300c4358241c64c412bca4d7cf38be7aa0803"
+    },
+    {
+      "id": "postlaunch-markdown",
+      "path": "post-launch/markdown-coverage.md",
+      "title": "Couverture Markdown après lancement",
+      "status": "completed",
+      "owner": "Propriétaire / dev",
+      "outcome": "0/58 ; llms.txt et sitemap.md en 404 ; mise en œuvre en attente après D1",
+      "sha256": "4e8a7c5b5e2e51b6770c2231dcc407bd8b0b878f8418fa10965d8ce03012ca1b"
+    },
+    {
+      "id": "content-review",
+      "path": "content/content-review.md",
+      "title": "Revue éditoriale du nouveau site",
+      "status": "completed",
+      "owner": "Propriétaire (validation des faits)",
+      "outcome": "58 URL revues ; critiques : 3 articles 2020 (EN/FR) repris de tiers (Travel Design, Enjoy Travel), affirmations non prouvées (Crestron, témoignages) ; importants : aucune preuve (Our Work 29 mots), contact mince, guides sans maillage, H1 d'un mot",
+      "sha256": "7ce753072f58aefcdd3cbb4a65155a1424cb853beb2d1623d8ad965669c8e072"
+    },
+    {
+      "id": "content-decisions",
+      "path": "content/content-decisions.md",
+      "title": "Décisions éditoriales et textes prêts",
+      "status": "draft",
+      "owner": "Propriétaire (validation) ; Claude (application possible)",
+      "outcome": "C1–C9 : retrait/301 des articles de tiers, corrections d'affirmations, 8 liens guides→services, briefs Réalisations et Contact, 7 titres + 4 descriptions + 6 H1 rédigés",
+      "sha256": "8e6c57543c67b2f5c27a2f2b951846addae339627d2626227833944479c96ab2"
+    },
+    {
+      "id": "postlaunch-site-audit",
+      "path": "post-launch/site-audit.md",
+      "title": "Audit SEO après lancement (26/11 soir)",
+      "status": "provisional",
+      "owner": "Propriétaire (S1, D3 dans Webuzo) ; éditeur (D4–D6, O1–O2)",
+      "outcome": "D1 et D2 corrigés, ancien addl-sitemap supprimé, GSC renvoyé ; reste D3 (redirection HTTPS serveur vers le domaine sans www), S1 sécurité, contenus",
+      "sha256": "cce858cfc64842073468cf32445bd0814e05336c84b5c01458062f3f8c3d0e1b"
+    },
+    {
+      "id": "launch-verification",
+      "path": "migration/launch-verification.md",
+      "title": "Contrôle live (verify_launch.py)",
+      "status": "provisional",
+      "owner": "Auditeur",
+      "outcome": "19:45 UTC : 2 échecs (double saut http, réglage serveur) ; tout le reste OK",
+      "sha256": "4d4a458afd78dbf9e9e66c60742943ef004b455b12d3c3ab75caba9136165bd5"
+    },
+    {
+      "id": "content-changes",
+      "path": "content/journal-modifications-contenu.md",
+      "title": "Journal des modifications de contenu",
+      "status": "completed",
+      "owner": "Claude (exécution) ; propriétaire (C1, C4, adresse)",
+      "outcome": "C2, C3, C5–C9 + correction 11 ans appliqués et vérifiés en ligne ; C1/C4 en attente ; adresse contact ≠ pied de page",
+      "sha256": "89f589f001e7deb3df5f1dfea546fac8b49f22bd4cec65f6441cbae1467fc6cb"
+    },
+    {
+      "id": "seo-site-structure",
+      "path": "seo/site-structure.md",
+      "title": "seo-autopilot — structure du site (Setup étape 1)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "Exemple seo-autopilot en lecture seule : où sont gérés pages, titres, descriptions, canonicals, sitemap, robots, schéma, redirections sur masterkey.ma",
+      "sha256": "5f4a0d5a25683745a49f52da60da62e18e82a0f29334110aac96284d184704bc"
+    },
+    {
+      "id": "seo-competitors",
+      "path": "seo/competitors/list.md",
+      "title": "Concurrents (étape 3)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "8 concurrents (recherche hors Google)",
+      "sha256": "0f8408f9a2461f8ffae46274ccf711414f03d30e468c8f36bb5324e0929ab302"
+    },
+    {
+      "id": "seo-competitor-snapshots",
+      "path": "seo/competitors/README.md",
+      "title": "Relevé sitemaps concurrents (étape 14)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "6 relevés, 2 injoignables ; 4 sujets retenus",
+      "sha256": "630f140da9fd2139b2a7636448982a64fd8b8c12c46c8322d0466533b52c4077"
+    },
+    {
+      "id": "seo-backlog",
+      "path": "seo/backlog.md",
+      "title": "Backlog priorisé (étape 5)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "Top 3 + lien tel ajouté en #0",
+      "sha256": "1c8066f937592ea3aa687fb2e3ed212cac9488f8fb2c112b0d79afeffc976e26"
+    },
+    {
+      "id": "seo-audit-tech",
+      "path": "seo/audit-technique-2026-11-26.md",
+      "title": "Audit technique quotidien (étape 6)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "P1 lien tel cassé (corrigé), P2 catégories, P3 pages vides, P4 CGU vides, P5 http 2 sauts",
+      "sha256": "0b4dffa1d954ed46edf6e3710188aa40cc925a80be144fef06db61b3d563ef7d"
+    },
+    {
+      "id": "seo-fact-check",
+      "path": "seo/fact-check-2026-11-26.md",
+      "title": "Contrôle des faits (étape 7)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "0 ancienne info sur les faits corrigés ; adresse/zones à confirmer",
+      "sha256": "03fd63517cfd5114569d218992ba7cbba91cf6e60c2eef27e0a978611a720431"
+    },
+    {
+      "id": "seo-gsc",
+      "path": "seo/search-console-etapes-9-12.md",
+      "title": "Étapes 9–12 (Search Console)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "Bloquées faute de données ; indexation non vérifiée",
+      "sha256": "fd2dc144b6aaac5b4fa47da6d1bed0d5eb10c8ef46c4f0ae7739a7e4c99ec38c"
+    },
+    {
+      "id": "seo-ai-prompts",
+      "path": "seo/ai-prompts.md",
+      "title": "Questions IA (étape 13)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "25 questions ; aucun test réel possible ici ; GigHeaven inexact",
+      "sha256": "dda2c5e73ebb5a5b42fced4e7496f8377125d70b481fddb13e4f503ad4565ebc"
+    },
+    {
+      "id": "seo-report",
+      "path": "seo/reports/2026-11-26.md",
+      "title": "Rapport hebdo (étape 15)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "Premier rapport, sans données de trafic",
+      "sha256": "ad35d08085a84702f484ac9b2da92434189a17fb66f4720bed56ef2549c074d8"
+    },
+    {
+      "id": "seo-kw-monthly",
+      "path": "seo/keyword-strategy-monthly.md",
+      "title": "Stratégie mensuelle (étape 16)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "Premier passage, prochain ~26/12",
+      "sha256": "5eb7926291c32b76580865364b705d8a4cbebd950059afbd8a4b5a06edc7eabc"
+    },
+    {
+      "id": "seo-article-led",
+      "path": "seo/articles/ecran-led-conference-marrakech-brief.md",
+      "title": "Brief article écran LED (étape 17)",
+      "status": "draft",
+      "owner": "Propriétaire (validation)",
+      "outcome": "Brief + analyse top 5 ; transformer l'article existant ; exemples terrain demandés",
+      "sha256": "bc40754b0deb8ef71decc9e5241995b765e8d84fee166093acf4ee1ac430261f"
+    },
+    {
+      "id": "seo-social-led",
+      "path": "seo/social/ecran-led-conference-marrakech.md",
+      "title": "Brouillons LinkedIn/X (étape 17)",
+      "status": "draft",
+      "owner": "Propriétaire (validation)",
+      "outcome": "À publier après l'article",
+      "sha256": "29459f1932b3e5f910d940c238793d573fb323965f72bf0163f6eedbe5d13231"
+    },
+    {
+      "id": "seo-compare-page",
+      "path": "seo/pages/ecran-led-ou-videoprojecteur.md",
+      "title": "Page comparative LED vs projecteur (étape 18)",
+      "status": "draft",
+      "owner": "Propriétaire (validation)",
+      "outcome": "Brouillon ; specs et prix entre crochets à confirmer",
+      "sha256": "c4817213ca9ead6de4b2a750d0e7946b2fd2c845bea0400727aab41b60471cdb"
+    },
+    {
+      "id": "seo-outreach",
+      "path": "seo/outreach/2026-11-26.md",
+      "title": "Prises de contact (étape 21)",
+      "status": "draft",
+      "owner": "Propriétaire (validation)",
+      "outcome": "5 opportunités ENVOYER, 2 écartées ; messages à relire",
+      "sha256": "674d115b4e9c7812a7bc4bea0f016333bf220f949a4ee2ecc7aa8eee90c77eef"
+    },
+    {
+      "id": "checklist-19",
+      "path": "seo/checklist-19-points.md",
+      "title": "Checklist de lancement 19 points",
+      "status": "completed",
+      "owner": "Claude ; propriétaire (juridique, GA4, sécurité)",
+      "outcome": "12 conformes, 5 corrigés (anti-spam, nom admin, catégories noindex, image partage, suivi formulaire), 3 brouillons juridiques à valider",
+      "sha256": "be9221330a80e9cda3d6d4956fc545d8d70b9f405cc844532af800c0ed478423"
+    },
+    {
+      "id": "legal-drafts",
+      "path": "content/legal/brouillons-juridiques.md",
+      "title": "Brouillons juridiques (confidentialité, CGU, cookies)",
+      "status": "draft",
+      "owner": "Propriétaire + juriste",
+      "outcome": "FR/EN, non publiés ; champs à compléter",
+      "sha256": "dbb65b85bc6ff474524b1a19f429478b083fa7da724077ed50aa34fb8319c466"
+    },
+    {
+      "id": "seo-context",
+      "path": "seo/context.md",
+      "title": "seo-autopilot — fiche de référence",
+      "status": "provisional",
+      "owner": "Claude",
+      "outcome": "Réponses du propriétaire intégrées (adresse, zones, 2016, pas de DMC…)",
+      "sha256": "fe9069914f00cc76989ddd8dd8e558e24b936b1b6d57a961888d9dde53035ee7"
+    },
+    {
+      "id": "seo-log",
+      "path": "seo/log.md",
+      "title": "Journal des livraisons",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "+ adresse unique, retrait DMC",
+      "sha256": "818d55b688729731be7b7591c29ed49e2caea60c7be54b5b7e8956ce6ea73e26"
+    },
+    {
+      "id": "seo-directories",
+      "path": "seo/directories.md",
+      "title": "Annuaires (étape 20)",
+      "status": "completed",
+      "owner": "Claude",
+      "outcome": "Descriptions mises à jour (adresse, depuis 2016, zones)",
+      "sha256": "6aba76166863c97b8cc0fa42559b950f7a02025a15917920df2f68dabf32ca73"
+    }
+  ]
+}

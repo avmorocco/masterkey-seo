@@ -1,0 +1,29 @@
+{
+ "asimetricaprod.com": {
+  "urls": 99,
+  "used": [
+   "https://asimetricaprod.com/sitemap_index.xml",
+   "https://asimetricaprod.com/post-sitemap.xml",
+   "https://asimetricaprod.com/page-sitemap.xml",
+   "https://asimetricaprod.com/portfolio-sitemap.xml"
+  ],
+  "tried": [
+   "https://asimetricaprod.com/sitemap_index.xml -> 200",
+   "https://asimetricaprod.com/post-sitemap.xml -> 200",
+   "https://asimetricaprod.com/page-sitemap.xml -> 200",
+   "https://asimetricaprod.com/portfolio-sitemap.xml -> 200"
+  ]
+ },
+ "marrakechaudiovisual.com": {
+  "urls": 0,
+  "used": [
+   "https://marrakechaudiovisual.com/sitemap_index.xml"
+  ],
+  "tried": [
+   "http://marrakechaudiovisual.com/sitemap_index.xml -> 000",
+   "https://marrakechaudiovisual.com/sitemap_index.xml -> 200",
+   "http://marrakechaudiovisual.com/post-sitemap.xml -> 000",
+   "http://marrakechaudiovisual.com/page-sitemap.xml -> 000"
+  ]
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "id": 1044,
+ "slug": "formulaire-de-contact_copy",
+ "title": "Formulaire de contact FR",
+ "locale": "fr_FR",
+ "properties": {
+  "form": {
+   "content": "<div class=\"content-form-contact\"><div class=\"form-group\">\n    [text* nom class:form-control placeholder \"Nom / Prénom\"]\n</div>\n<div class=\"form-group\">\n    [phonetext* tel class:form-control placeholder numberonly \"Téléphone\"]\n</div>\n<div class=\"form-group\">\n    [email* email class:form-control placeholder \"Adresse Email\"]\n</div>\n<div class=\"form-group\">\n    [select* objet class:form-control first_as_label \"Parlez-nous de votre projet\" \"Production d'événements\" \"Location d'AV\" \"DMC\" \"Congrès\"]\n</div>\n<div class=\"form-group mb-4\">\n    [textarea* message class:form-control placeholder \"Message\"]\n</div>\n<div class=\"form-check\">\n    [acceptance acceptance] J'ai lu et accepté la politique de confidentialité, y compris le traitement des informations personnelles. [/acceptance]\n</div>\n<div class=\"bloc-btn-contact\">\n    [submit class:default-btn \"Envoyer\"]\n</div></div>",
+   "fields": [
+    {
+     "type": "text*",
+     "basetype": "text",
+     "name": "nom",
+     "options": [
+      "class:form-control",
+      "placeholder"
+     ],
+     "raw_values": [
+      "Nom / Prénom"
+     ],
+     "labels": [
+      "Nom / Prénom"
+     ],
+     "values": [
+      "Nom / Prénom"
+     ],
+     "pipes": [
+      [
+       "Nom / Prénom",
+       "Nom / Prénom"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "phonetext*",
+     "basetype": "phonetext",
+     "name": "tel",
+     "options": [
+      "class:form-control",
+      "placeholder",
+      "numberonly"
+     ],
+     "raw_values": [
+      "Téléphone"
+     ],
+     "labels": [
+      "Téléphone"
+     ],
+     "values": [
+      "Téléphone"
+     ],
+     "pipes": [
+      [
+       "Téléphone",
+       "Téléphone"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "email*",
+     "basetype": "email",
+     "name": "email",
+     "options": [
+      "class:form-control",
+      "placeholder"
+     ],
+     "raw_values": [
+      "Adresse Email"
+     ],
+     "labels": [
+      "Adresse Email"
+     ],
+     "values": [
+      "Adresse Email"
+     ],
+     "pipes": [
+      [
+       "Adresse Email",
+       "Adresse Email"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "select*",
+     "basetype": "select",
+     "name": "objet",
+     "options": [
+      "class:form-control",
+      "first_as_label"
+     ],
+     "raw_values": [
+      "Parlez-nous de votre projet",
+      "Production d'événements",
+      "Location d'AV",
+      "DMC",
+      "Congrès"
+     ],
+     "labels": [
+      "Parlez-nous de votre projet",
+      "Production d'événements",
+      "Location d'AV",
+      "DMC",
+      "Congrès"
+     ],
+     "values": [
+      "Parlez-nous de votre projet",
+      "Production d'événements",
+      "Location d'AV",
+      "DMC",
+      "Congrès"
+     ],
+     "pipes": [
+      [
+       "Parlez-nous de votre projet",
+       "Parlez-nous de votre projet"
+      ],
+      [
+       "Production d'événements",
+       "Production d'événements"
+      ],
+      [
+       "Location d'AV",
+       "Location d'AV"
+      ],
+      [
+       "DMC",
+       "DMC"
+      ],
+      [
+       "Congrès",
+       "Congrès"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "textarea*",
+     "basetype": "textarea",
+     "name": "message",
+     "options": [
+      "class:form-control",
+      "placeholder"
+     ],
+     "raw_values": [
+      "Message"
+     ],
+     "labels": [
+      "Message"
+     ],
+     "values": [
+      "Message"
+     ],
+     "pipes": [
+      [
+       "Message",
+       "Message"
+      ]
+     ],
+     "content": ""
+    },
+    {
+     "type": "acceptance",
+     "basetype": "acceptance",
+     "name": "acceptance",
+     "options": [],
+     "raw_values": [],
+     "labels": [],
+     "values": [],
+     "pipes": [],
+     "content": "J'ai lu et accepté la politique de confidentialité, y compris le traitement des informations personnelles."
+    },
+    {
+     "type": "submit",
+     "basetype": "submit",
+     "name": "",
+     "options": [
+      "class:default-btn"
+     ],
+     "raw_values": [
+      "Envoyer"
+     ],
+     "labels": [
+      "Envoyer"
+     ],
+     "values": [
+      "Envoyer"
+     ],
+     "pipes": [
+      [
+       "Envoyer",
+       "Envoyer"
+      ]
+     ],
+     "content": ""
+    }
+   ]
+  },
+  "mail": {
+   "active": true,
+   "subject": "[_site_title] \"[objet]\"",
+   "sender": "[_site_title] <baqqamohamed@gmail.com>",
+   "recipient": "[_site_admin_email]",
+   "body": "From: [nom] <[email]>\nSubject: [objet]\n\nPhone : [tel]\n\nMessage Body:\n[message]\n\n-- \nThis e-mail was sent from a contact form on [_site_title] ([_site_url])",
+   "additional_headers": "Reply-To: [email]",
+   "attachments": "",
+   "use_html": false,
+   "exclude_blank": false
+  },
+  "mail_2": {
+   "active": false,
+   "subject": "[_site_title] \"[your-subject]\"",
+   "sender": "[_site_title] <baqqamohamed@gmail.com>",
+   "recipient": "[your-email]",
+   "body": "Corps du message :\n[your-message]\n\n-- \nCet e-mail est un accusé de réception du formulaire de contact que vous avez envoyé sur notre site web ([_site_title] [_site_url]) et dans lequel votre adresse e-mail a été utilisée. Si ce n’est pas vous, veuillez ignorer ce message.",
+   "additional_headers": "Reply-To: [_site_admin_email]",
+   "attachments": "",
+   "use_html": false,
+   "exclude_blank": false
+  },
+  "messages": {
+   "mail_sent_ok": "Merci pour votre message. Il a été envoyé.",
+   "mail_sent_ng": "Une erreur s’est produite lors de l’envoi de votre message. Veuillez essayer à nouveau plus tard.",
+   "validation_error": "Un ou plusieurs champs contiennent une erreur. Veuillez vérifier et essayer à nouveau.",
+   "spam": "Une erreur s’est produite lors de l’envoi de votre message. Veuillez essayer à nouveau plus tard.",
+   "accept_terms": "Vous devez accepter les termes et conditions avant d’envoyer votre message.",
+   "invalid_required": "Veuillez renseigner ce champ.",
+   "invalid_too_long": "Ce champ a une saisie trop longue.",
+   "invalid_too_short": "Ce champ a une saisie trop courte.",
+   "upload_failed": "Une erreur inconnue s’est produite lors du téléversement du fichier.",
+   "upload_file_type_invalid": "Vous n’avez pas les droits nécessaires pour téléverser ce type de fichier.",
+   "upload_file_too_large": "Le fichier téléversé est trop volumineux.",
+   "upload_failed_php_error": "Une erreur s’est produite lors du téléversement du fichier.",
+   "invalid_date": "Veuillez saisir une date au format AAAA-MM-JJ.",
+   "date_too_early": "La date de ce champ est trop tôt.",
+   "date_too_late": "La date de ce champ est trop tardive.",
+   "invalid_number": "Veuillez saisir un numéro.",
+   "number_too_small": "Le chiffre de ce champ est trop petit.",
+   "number_too_large": "Ce champ a un numéro trop long.",
+   "quiz_answer_not_correct": "La réponse à la question est incorrecte.",
+   "invalid_email": "Veuillez saisir votre adresse e-mail.",
+   "invalid_url": "Veuillez saisisr une URL",
+   "invalid_tel": "Veuillez saisir un numéro de téléphone.",
+   "captcha_not_match": "Le code saisi est incorrect."
+  },
+  "additional_settings": {
+   "content": "",
+   "settings": []
+  }
+ }
+}

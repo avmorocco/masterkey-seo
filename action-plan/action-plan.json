@@ -1,0 +1,375 @@
+{
+ "schema_version": "1.2.0",
+ "plan_id": "masterkey-fixes-1-4",
+ "created_at": "2026-11-26T13:45:00Z",
+ "producer_skill": "seo-action-plan",
+ "input_findings": [
+  {
+   "finding_set_id": "masterkey-audit-2026-11-26",
+   "schema_version": "1.1.0",
+   "producer_skill": "seo-audit",
+   "bundle_ref": "inputs/audit-findings",
+   "artifact_ref": "inputs/audit-findings/seo-findings.json",
+   "artifact_sha256": "9998a7ffd7605d489b9311508ac7d3030357f483f8c85bfe53f50f1d87d06b12"
+  }
+ ],
+ "scope": {
+  "objective": "Implement the four owner-selected fixes (1-4) from the 2026-11-26 www.masterkey.ma audit.",
+  "target_ids": [
+   "fr-homepage",
+   "sitemap-index",
+   "site"
+  ],
+  "locales": [
+   "fr-FR",
+   "not_applicable"
+  ]
+ },
+ "actions": [
+  {
+   "action_id": "a1-fr-home-canonical",
+   "title": "Restore a self-referencing canonical on /fr/",
+   "finding_refs": [
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "finding_id": "fr-home-canonical-to-en"
+    }
+   ],
+   "evidence_refs": [
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-fr-home-canonical"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-crawl-inventory"
+    }
+   ],
+   "change_type": "international",
+   "risk_flags": [
+    "indexing"
+   ],
+   "owner": {
+    "team": "Website editing",
+    "role": "WordPress editor with Rank Math access",
+    "approval_role": "Site owner (Master Key Audiovisual)"
+   },
+   "approval": {
+    "required": true,
+    "status": "pending"
+   },
+   "priority": "now",
+   "risk": "high",
+   "effort": "small",
+   "confidence": "high",
+   "rationale": "/fr/ tells search engines its canonical is the English homepage, contradicting its hreflang. Search engines are likely to treat the FR homepage as a duplicate and leave it out of the index.",
+   "execution_outline": [
+    "Before changing anything, screenshot the Rank Math 'Advanced' tab of the FR page 'Accueil' (Pages → Accueil, Polylang FR) to record the current canonical value.",
+    "In that tab, clear the 'Canonical URL' field so Rank Math falls back to the self URL https://www.masterkey.ma/fr/. Do not change the EN homepage, Polylang language settings or any other page.",
+    "Update the page, then purge the LiteSpeed Cache (LiteSpeed Cache → Toolbox → Purge All), including any CDN cache.",
+    "If the field was already empty, check Rank Math → Titles & Meta and Polylang's settings for a front-page canonical override, and record the cause before changing anything."
+   ],
+   "acceptance_criteria": [
+    "The raw HTML of https://www.masterkey.ma/fr/ contains exactly one <link rel=\"canonical\" href=\"https://www.masterkey.ma/fr/\">.",
+    "The EN homepage canonical is still https://www.masterkey.ma/.",
+    "The hreflang pair (en → /, fr → /fr/) is unchanged on both pages.",
+    "The other 31 inventory URLs keep their current canonicals (spot-check 5 URLs, or re-run the crawl)."
+   ],
+   "verification": {
+    "method": "Re-fetch /fr/ and / without cache (add a ?nocache query string, then check the clean URL after purge). Then run Search Console URL Inspection 'Test live URL' on /fr/ and request indexing.",
+    "metric_type": "recrawl",
+    "success_condition": "The live /fr/ canonical equals https://www.masterkey.ma/fr/ and URL Inspection reports the user-declared canonical as /fr/.",
+    "guardrail": "If the EN homepage canonical or hreflang changes, or the page shows Rank Math errors, revert immediately."
+   },
+   "rollback": {
+    "required": true,
+    "method": "Re-enter the previously recorded canonical value in the Rank Math Advanced tab and purge the cache. This needs to be done only if an unexpected template-wide change appears."
+   },
+   "dependencies": [],
+   "claim_boundary": {
+    "statement": "Corrects a contradictory canonical signal on one URL. Re-indexing timing and any ranking effect are controlled by search engines and are not guaranteed.",
+    "no_guarantee": true
+   }
+  },
+  {
+   "action_id": "a2-remove-static-sitemaps",
+   "title": "Remove the 2020 AIOSEO static sitemap files so Rank Math's live sitemaps are served",
+   "finding_refs": [
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "finding_id": "stale-static-sitemaps"
+    }
+   ],
+   "evidence_refs": [
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-static-page-sitemap"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-static-post-sitemap"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-static-sitemap-root"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-sitemap-index"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-robots"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-rest-inventory"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-rest-posts"
+    }
+   ],
+   "change_type": "sitemap",
+   "risk_flags": [
+    "indexing"
+   ],
+   "owner": {
+    "team": "Hosting / web development",
+    "role": "Developer with SFTP or cPanel file access",
+    "approval_role": "Site owner (Master Key Audiovisual)"
+   },
+   "approval": {
+    "required": true,
+    "status": "pending"
+   },
+   "priority": "now",
+   "risk": "high",
+   "effort": "small",
+   "confidence": "high",
+   "rationale": "robots.txt points crawlers to Rank Math's index, but the child sitemap paths serve static AIOSEO files frozen on 15 Dec 2020. These omit 24 of the 33 live URLs, including every FR URL.",
+   "execution_outline": [
+    "Through SFTP or the cPanel File Manager, open the WordPress web root (the folder containing wp-config.php).",
+    "Download a backup copy of these files, if present: sitemap.xml, page-sitemap.xml, post-sitemap.xml, sitemap.xsl, and any other *-sitemap*.xml or *.xml.gz carrying the 'All In One SEO Pack' generator comment.",
+    "Delete those files from the web root. Do not touch robots.txt, .htaccess, Rank Math settings, or the dynamic main-sitemap.xsl.",
+    "In Rank Math → Sitemap Settings, confirm that Pages and Posts are included, click Save to flush the rewrite rules, then purge the LiteSpeed Cache.",
+    "Decide what /sitemap.xml should do. Either leave it returning Rank Math's output, if the rewrite applies, or add a 301 from /sitemap.xml to /sitemap_index.xml.",
+    "In Google Search Console and Bing Webmaster Tools, remove any old sitemap submissions (sitemap.xml, page-sitemap.xml) and submit https://www.masterkey.ma/sitemap_index.xml."
+   ],
+   "acceptance_criteria": [
+    "/page-sitemap.xml and /post-sitemap.xml return HTTP 200 XML ending in the 'Rank Math SEO Plugin' generator comment, with no 'All In One SEO Pack' text.",
+    "The union of URLs in the child sitemaps equals the indexable canonical inventory: the 33 REST URLs minus any the owner has deliberately set to noindex (for example /partners/ if it becomes noindex).",
+    "All 16 FR URLs are present. If Rank Math does not list FR pages, this is logged as a follow-up for seo-sitemap/seo-hreflang, not silently accepted.",
+    "No listed URL redirects or returns non-200. /about-us/, /services/ and /dmc/ are gone.",
+    "/sitemap.xml no longer serves the 2020 file.",
+    "GSC Sitemaps report shows sitemap_index.xml with status 'Success'."
+   ],
+   "verification": {
+    "method": "Fetch every sitemap path and diff the extracted <loc> list against the REST inventory (pages.json and posts.json). Check the GSC Sitemaps report after it is processed.",
+    "metric_type": "recrawl",
+    "success_condition": "Diff shows 0 missing indexable URLs and 0 redirecting or non-200 URLs; generator is Rank Math on all child sitemaps.",
+    "guardrail": "If any sitemap path returns 404 or 5xx after deletion, restore the backup files immediately and investigate the rewrite rules."
+   },
+   "rollback": {
+    "required": true,
+    "method": "Re-upload the backed-up static files to the web root and purge the cache (restores the exact pre-change state)."
+   },
+   "dependencies": [
+    "a1-fr-home-canonical"
+   ],
+   "claim_boundary": {
+    "statement": "Restores accurate sitemap discovery. Sitemap inclusion does not guarantee crawling or indexing.",
+    "no_guarantee": true
+   }
+  },
+  {
+   "action_id": "a3-bot-challenge-policy",
+   "title": "Exempt verified search-engine crawlers from the anti-bot challenge and stop serving challenges with HTTP 200",
+   "finding_refs": [
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "finding_id": "bot-challenge-http-200"
+    }
+   ],
+   "evidence_refs": [
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-challenge-log"
+    }
+   ],
+   "change_type": "technical",
+   "risk_flags": [
+    "crawler-policy",
+    "indexing"
+   ],
+   "owner": {
+    "team": "Hosting provider support / server administrator",
+    "role": "Admin of the LiteSpeed / hosting anti-bot ('One moment, please') layer",
+    "approval_role": "Site owner (Master Key Audiovisual)"
+   },
+   "approval": {
+    "required": true,
+    "status": "pending"
+   },
+   "priority": "now",
+   "risk": "high",
+   "effort": "small",
+   "confidence": "medium",
+   "rationale": "The host's bot-verification page was returned with status 200 to 2 of 36 politely spaced requests and once for robots.txt. If a verified crawler ever received it, a placeholder page could replace real content in an index.",
+   "execution_outline": [
+    "Open a ticket with the hosting provider. Identify the challenge page (title 'One moment, please...', text 'Please wait while your request is being verified', path pattern /z0f76a1d14fd...), the dates and the URLs from the evidence log.",
+    "Ask them to exempt verified search-engine crawlers. Verification must use reverse-and-forward DNS or the published IP ranges (Googlebot, Google-InspectionTool, Bingbot, Applebot), not user-agent strings alone.",
+    "Ask them to make sure that robots.txt and the sitemap paths are never challenged.",
+    "Ask that any challenge or block response use 429 or 503 (with Retry-After) instead of 200, so a crawler never indexes the placeholder.",
+    "Ask the host for 30 days of logs showing response codes and challenge events served to verified Googlebot and Bingbot, as a baseline.",
+    "Do not disable bot protection entirely, and do not allowlist any user agent without IP or DNS verification."
+   ],
+   "acceptance_criteria": [
+    "The host confirms in writing that the verified-crawler exemption and non-200 challenge status are configured.",
+    "The host logs over the following 14 days show 0 challenge responses to verified Googlebot or Bingbot.",
+    "GSC URL Inspection live tests of /fr/agence-receptive-a-marrakech/, /marrakech-incoming-travel-agency/ and /robots.txt render real content.",
+    "GSC Crawl Stats shows no spike in 'Other client error' or unusual 200 responses on challenge paths."
+   ],
+   "verification": {
+    "method": "Host/WAF log review filtered to verified crawler IPs, before and after the change, plus GSC URL Inspection and Crawl Stats.",
+    "metric_type": "log-review",
+    "success_condition": "No verified search-engine crawler request receives the challenge page in the 14-day post-change window; challenges served to others are non-200.",
+    "guardrail": "Watch for a rise in spam or scraping traffic or server load after the exemption. If abuse rises, tighten the rule (still DNS-verified) rather than reverting to challenging crawlers."
+   },
+   "rollback": {
+    "required": true,
+    "method": "The host reverts the exemption and status-code rule to the previous WAF configuration (they should keep a config snapshot before the change)."
+   },
+   "dependencies": [],
+   "claim_boundary": {
+    "statement": "Removes the risk that crawlers receive a placeholder page. Log entries show crawler requests only, not indexing, ranking or citation outcomes. Whether Googlebot was ever affected is unknown.",
+    "no_guarantee": true
+   }
+  },
+  {
+   "action_id": "a4-pages-schema-webpage",
+   "title": "Remove the Article schema from all 21 pages (keep BlogPosting on posts)",
+   "finding_refs": [
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "finding_id": "pages-article-schema"
+    }
+   ],
+   "evidence_refs": [
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-crawl-inventory"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-home-schema"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-avhire-schema"
+    },
+    {
+     "finding_set_id": "masterkey-audit-2026-11-26",
+     "artifact_type": "seo-findings",
+     "collection": "evidence",
+     "record_id": "ev-contact-schema"
+    }
+   ],
+   "change_type": "structured-data",
+   "risk_flags": [],
+   "owner": {
+    "team": "Website editing",
+    "role": "WordPress editor with Rank Math access",
+    "approval_role": "Site owner (Master Key Audiovisual)"
+   },
+   "approval": {
+    "required": true,
+    "status": "pending"
+   },
+   "priority": "now",
+   "risk": "low",
+   "effort": "small",
+   "confidence": "high",
+   "rationale": "Service, contact and index pages are described as Articles written by 'Master@MG', which misrepresents the page type. Posts are correctly BlogPosting.",
+   "execution_outline": [
+    "In Rank Math → Titles & Meta → Pages, set 'Schema Type' to 'None'. This changes the default for new pages only.",
+    "For each of the 21 existing pages (10 EN, 10 FR and /partners/), open the editor → Rank Math → Schema tab. Delete the stored 'Article' schema (the homepage shows id #schema-6119) and save. Rank Math stores schema per page, so changing the default alone will not remove it.",
+    "Leave Posts (BlogPosting) and the global Organization, WebSite and WebPage graph untouched. Fixing the Organization name, logo and sameAs is a separate future action.",
+    "Purge the LiteSpeed Cache."
+   ],
+   "acceptance_criteria": [
+    "None of the 21 page URLs outputs an Article or Person node in JSON-LD.",
+    "Each page still outputs WebPage, WebSite and Organization.",
+    "All 12 posts still output BlogPosting.",
+    "The Rich Results Test or Schema Markup Validator shows no errors on /, /av-hire/ and /fr/location-av/."
+   ],
+   "verification": {
+    "method": "Re-crawl the 33 inventory URLs with the audit crawler and compare the extracted @type values against the baseline crawl.json.",
+    "metric_type": "recrawl",
+    "success_condition": "21/21 pages without Article; 12/12 posts with BlogPosting; no new validator errors.",
+    "guardrail": "If any post loses BlogPosting or any page loses its WebPage/Organization graph, restore that page's schema from a revision."
+   },
+   "rollback": {
+    "required": true,
+    "method": "Restore the Article schema per page through Rank Math's Schema Generator or the WordPress revision. Set the Pages default schema back to Article."
+   },
+   "dependencies": [],
+   "claim_boundary": {
+    "statement": "Aligns markup with the visible page type. It does not guarantee rich results, rankings or AI citations.",
+    "no_guarantee": true
+   }
+  }
+ ],
+ "declined_actions": [
+  {
+   "declined_id": "d1-disable-bot-protection",
+   "request": "Turn off the hosting anti-bot challenge entirely to guarantee crawler access.",
+   "reason": "This would remove abuse protection when a narrower, DNS-verified crawler exemption addresses the observed risk.",
+   "revisit_when": "The host cannot offer verified-crawler exemptions or non-200 challenge responses."
+  },
+  {
+   "declined_id": "d2-ua-allowlist",
+   "request": "Allowlist crawlers by user-agent string only.",
+   "reason": "User-agent strings are trivially spoofed; scrapers would bypass protection.",
+   "revisit_when": "Never as the only control; acceptable only alongside IP or DNS verification."
+  },
+  {
+   "declined_id": "d3-promise-fr-indexing",
+   "request": "Commit to a date by which /fr/ and the FR pages will be indexed.",
+   "reason": "Indexing timing is controlled by search engines; no GSC data is available.",
+   "revisit_when": "GSC access is granted; then track it as an observation, not a commitment."
+  }
+ ],
+ "limitations": [
+  "Formal approval.status stays 'pending' until the site owner signs off each action's execution; the owner's chat approval to plan fixes 1-4 is recorded in action-plan.md.",
+  "No Search Console, analytics or log access; post-change verification relies on recrawl, plus GSC and logs once access is provided.",
+  "The bot-challenge evidence is a transcribed console log; the challenge HTML bodies were not retained.",
+  "Validation proves traceability, not that the changes will improve search outcomes."
+ ]
+}

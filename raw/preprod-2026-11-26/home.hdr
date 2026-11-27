@@ -1,0 +1,13 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+content-type: text/html; charset=UTF-8
+link: <https://www.masterkey.ma/preprod/wp-json/>; rel="https://api.w.org/"
+link: <https://www.masterkey.ma/preprod/wp-json/wp/v2/pages/541>; rel="alternate"; title="JSON"; type="application/json"
+link: <https://www.masterkey.ma/preprod/>; rel=shortlink
+x-litespeed-tag: 33c_front,33c_URL.f3344025ab6a825833544f88103f597e,33c_F,33c_Po.541,33c_PGS,33c_,33c_MIN.9f55b636e31bf20d546182be651aafab.css
+date: Thu, 26 Nov 2026 13:57:01 GMT
+server: LiteSpeed
+vary: User-Agent
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000
+

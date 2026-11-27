@@ -1,0 +1,11 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+set-cookie: pll_language=en; expires=Fri, 26 Nov 2027 13:46:43 GMT; Max-Age=31536000; path=/; secure; SameSite=Lax
+link: <https://www.masterkey.ma/wp-json/>; rel="https://api.w.org/"
+content-type: text/plain; charset=utf-8
+date: Thu, 26 Nov 2026 13:46:43 GMT
+server: LiteSpeed
+vary: User-Agent
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000
+

@@ -1,0 +1,28 @@
+# BEGIN Master Key migration redirects (2026-11) - place ABOVE "# BEGIN WordPress"
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Single hop to https://www. (fixes the old 2-hop chain)
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\.masterkey\.ma$ [NC]
+RewriteRule ^(.*)$ https://www.masterkey.ma/$1 [R=301,L]
+# Old URLs -> new URLs (one hop each)
+RewriteRule ^fr/organisateur-de-mariage/?$ https://www.masterkey.ma/fr/mariages/ [R=301,L]
+RewriteRule ^fr/services-evenementiels/?$ https://www.masterkey.ma/fr/production-technique/ [R=301,L]
+RewriteRule ^fr/production-devenements/?$ https://www.masterkey.ma/fr/production-technique/ [R=301,L]
+RewriteRule ^fr/contactez-nous/?$ https://www.masterkey.ma/fr/contact/ [R=301,L]
+RewriteRule ^fr/organisation-congres/?$ https://www.masterkey.ma/fr/conferences/ [R=301,L]
+RewriteRule ^fr/apropos-de-nous/?$ https://www.masterkey.ma/fr/a-propos/ [R=301,L]
+RewriteRule ^wedding-planner-marrakech/?$ https://www.masterkey.ma/wedding/ [R=301,L]
+RewriteRule ^partners/?$ https://www.masterkey.ma/about-us/ [R=301,L]
+RewriteRule ^congress/?$ https://www.masterkey.ma/conference-production/ [R=301,L]
+RewriteRule ^event-production/?$ https://www.masterkey.ma/technical-event-production/ [R=301,L]
+RewriteRule ^contact/?$ https://www.masterkey.ma/contact-us/ [R=301,L]
+RewriteRule ^event-services/?$ https://www.masterkey.ma/technical-event-production/ [R=301,L]
+RewriteRule ^event-agency-marrakech/?$ https://www.masterkey.ma/about-us/ [R=301,L]
+RewriteRule ^services/?$ https://www.masterkey.ma/technical-event-production/ [R=301,L]
+RewriteRule ^dmc/?$ https://www.masterkey.ma/dmc-marrakech/ [R=301,L]
+RewriteRule ^fr/congres/?$ https://www.masterkey.ma/fr/conferences/ [R=301,L]
+# Old staging paths -> root (only once the /preprod/ folder has been removed)
+RewriteRule ^preprod/?(.*)$ https://www.masterkey.ma/$1 [R=301,L]
+</IfModule>
+# END Master Key migration redirects
