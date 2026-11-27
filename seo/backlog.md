@@ -5,8 +5,8 @@
 ## Les 3 premières
 
 > **État au 27/11/2026 (passage autopilot, lecture seule) :** faits : n° 0 (téléphone), n° 1 (conflit /fr/ ↔ /fr/location-av/), n° 3 (adresse unique ; LocalBusiness reste à faire), n° 4 (articles de 2020), n° 5 (Traduction simultanée), n° 13 (pages légales, image de partage ; `x-default` à vérifier), n° 14 (archives « Non classé »).
-> **Nouvelle priorité (27/11) : retirer l'option « DMC » des formulaires de devis CF7 876 (EN) et 1044 (FR)**, présente sur 27 pages. Elle contredit « DMC : non proposé ». Accord écrit requis. Voir `seo/reports/2026-11-27.md`.
-> **Question :** « mobilier technique » sur /conference-production/ et /fr/conferences/ (pupitres seulement ?).
+> ✅ **Fait le 27/11 (accord du propriétaire) :** option « DMC » des formulaires 876/1044 remplacée par « Simultaneous Translation » / « Traduction simultanée ».
+> ✅ **Fait le 27/11 :** « mobilier technique » → « pupitres, podiums et fauteuils de conférence » sur /conference-production/ et /fr/conferences/ (confirmé par le propriétaire).
 
 
 > **Ajout du 26/11, 21 h 30 (audit technique P1) : priorité absolue, avant les trois actions ci-dessous.**
@@ -39,7 +39,7 @@
 
 | # | Action | Requête / page | Effort | Dépend de |
 |---|---|---|---|---|
-| 4 | Retirer et rediriger les 6 articles de 2020 repris de tiers (C1) | DMC / incentives | 20 min | Votre accord + coup d'œil à Search Console |
+| 4 | ✅ FAIT 27/11 : Retirer et rediriger les 6 articles de 2020 repris de tiers (C1) | DMC / incentives | 20 min | Votre accord + coup d'œil à Search Console |
 | 5 | Page **Traduction simultanée** (EN/FR) | « traduction simultanée Marrakech » (gap) | 1 h | Confirmation de la prestation (§8 Q3) |
 | 6 | « Our Work » : 3 à 6 études de cas | Toutes (preuve avant devis) | 1–2 h | Vos projets et autorisations (§8 Q7) |
 | 7 | Retitrer les articles « production technique » pour lever le conflit avec `/technical-event-production/` et `/fr/production-technique/` | « technical event production Morocco » | 15 min | — |

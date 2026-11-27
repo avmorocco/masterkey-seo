@@ -113,3 +113,6 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 - Site en ligne, relu le 26/11/2026 vers 21 h UTC : accueil, `/about-us/`, `/fr/a-propos/`, `/contact-us/`, `/our-work/` et les 13 pages de services EN.
 - Captures : `raw/postlaunch-2026-11-26/` (58 URL), `raw/crawl.json` (ancien site, matin du 26/11).
 - Confirmations du propriétaire dans la conversation du 26/11/2026 : lieux citables, 11 ans, pas de Crestron, réponse sous un jour.
+
+
+> **Confirmé le 27/11 :** **mobilier** : PAS de mobilier événementiel (mange-debout, chaises, salons) ; SEULEMENT **pupitres, podiums et fauteuils de conférence**. **DMC** : non proposé (option retirée des formulaires). **Traduction simultanée** : matériel en propre, pages /simultaneous-translation-equipment/ et /fr/traduction-simultanee/ en ligne. **Société** : Master Key Audiovisual SARL, capital 1 000 000 MAD, RC 133045, ICE 003223999000021 ; pas de déclaration CNDP à ce jour.
