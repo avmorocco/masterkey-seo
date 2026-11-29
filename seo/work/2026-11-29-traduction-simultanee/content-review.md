@@ -16,5 +16,8 @@
 - Menu : ajoutée en fin de sous-menu « Location AV » (FR, menu 20) et « AV Rentals » (EN, menu 5).
 - Liens entrants ajoutés : articles conférences du 05/11 (FR et EN), `/av-hire/`, `/fr/location-av/`.
 
+## Mise à jour du 29/11 (soir)
+Système confirmé par le propriétaire : Bosch Integrus infrarouge, cabines insonorisées et ventilées, pupitres d'interprète. Ajouté au texte et à la FAQ. Photos fournies non publiées : ce sont des visuels Bosch ou de tiers (une photo porte la marque « Global Voices »), droits non confirmés.
+
 ## À fournir par le propriétaire pour aller plus loin
 Technologie, nombre de canaux et de récepteurs, cabines, interprètes, et une réalisation avec photo.
