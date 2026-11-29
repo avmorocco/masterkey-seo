@@ -1,5 +1,6 @@
 // Articles prepared on 29/11/2026 from the 6-month Search Console export (Pages tab).
 // Each topic has an EN source and a FR translation. Facts used are limited to seo/context.md.
+// 29/11 (après vérification seo-content) : corrections C1-C4, C7 appliquées ; un paragraphe vers /av-hire/ ou /fr/location-av/ a aussi été inséré en ligne avant le dernier H2 des articles mariage, gala et DMC.
 // featured = media ID of a real Master Key event photo already in the media library.
 module.exports = [
 // ───────────────────────── 1. Event services ─────────────────────────
@@ -40,14 +41,14 @@ module.exports = [
 </ul>
 <p>Two ways to work with us: hire the equipment through our <a href="https://www.masterkey.ma/av-hire/">AV hire</a> service, delivered and installed, or hand us the whole technical production.</p>
 <h2>Where we work</h2>
-<p>Our team is based in Marrakech, works regularly in Agafay and travels to Casablanca, Rabat, Tangier, Agadir and Taghazout. Events range from 100 to 10,000 guests. You can see examples in <a href="https://www.masterkey.ma/our-work/">our work</a>.</p>
+<p>Our team is based in Marrakech, has already worked in Agafay and travels to Casablanca, Rabat, Tangier, Agadir and Taghazout. Events range from 100 to 10,000 guests. You can see examples in <a href="https://www.masterkey.ma/our-work/">our work</a>.</p>
 <h2>Plan your event</h2>
 <p>Send us your date, venue and programme through the <a href="https://www.masterkey.ma/contact-us/">contact page</a> or on WhatsApp at +212 661 343 689. We reply within one day.</p>
 `},
 {
   key: 'services-fr', lang: 'fr', from: 'services-en', featured: 1939,
   slug: 'services-evenementiels-marrakech',
-  title: 'Services événementiels à Marrakech : ce que doit prendre en charge votre prestataire technique',
+  title: 'Services événementiels à Marrakech : le rôle du prestataire technique',
   seo_title: 'Services événementiels Marrakech : la technique | Master Key',
   meta_description: 'Son, écrans LED, lumière, scène, énergie, équipe sur place : ce que couvrent les services événementiels à Marrakech et comment briefer un prestataire.',
   html: `
@@ -81,7 +82,7 @@ module.exports = [
 </ul>
 <p>Deux façons de travailler ensemble : louer le matériel avec notre service de <a href="https://www.masterkey.ma/fr/location-av/">location audiovisuelle</a>, livré et installé, ou nous confier toute la production technique.</p>
 <h2>Où nous intervenons</h2>
-<p>Notre équipe est basée à Marrakech, intervient régulièrement à Agafay et se déplace à Casablanca, Rabat, Tanger, Agadir et Taghazout. Nos événements vont de 100 à 10 000 participants. Vous trouverez des exemples dans <a href="https://www.masterkey.ma/fr/nos-realisations/">nos réalisations</a>.</p>
+<p>Notre équipe est basée à Marrakech, est déjà intervenue à Agafay et se déplace à Casablanca, Rabat, Tanger, Agadir et Taghazout. Nos événements vont de 100 à 10 000 participants. Vous trouverez des exemples dans <a href="https://www.masterkey.ma/fr/nos-realisations/">nos réalisations</a>.</p>
 <h2>Préparer votre événement</h2>
 <p>Envoyez-nous la date, le lieu et le programme depuis la <a href="https://www.masterkey.ma/fr/contact/">page contact</a> ou sur WhatsApp au +212 661 343 689. Nous répondons sous un jour.</p>
 `},
@@ -110,7 +111,7 @@ module.exports = [
 <h2>An example: J &amp; M at Palais Namaskar</h2>
 <p>For the wedding of J &amp; M at Palais Namaskar in Marrakech, our team provided the technical setup for the celebration. You can see the photos in the <a href="https://www.masterkey.ma/our-work/#weddings">weddings section of our work</a>, alongside an after party we equipped at Scarabeo Camp in Agafay.</p>
 <h2>Working with wedding planners</h2>
-<p>We work closely with wedding planners: we follow the planner's timeline and our team stays on site from set-up to the end of the party. Learn more on our <a href="https://www.masterkey.ma/wedding/">wedding production page</a>.</p>
+<p>We work closely with wedding planners: we follow the planner's timeline and our technicians install and run the equipment on the day. Learn more on our <a href="https://www.masterkey.ma/wedding/">wedding production page</a>.</p>
 <h2>Get a quote for your wedding</h2>
 <p>Send us the date, venue, number of guests and the programme of the day through the <a href="https://www.masterkey.ma/contact-us/">contact page</a> or on WhatsApp at +212 661 343 689.</p>
 `},
@@ -138,7 +139,7 @@ module.exports = [
 <h2>Un exemple : J &amp; M au Palais Namaskar</h2>
 <p>Pour le mariage de J &amp; M au Palais Namaskar à Marrakech, notre équipe a assuré la technique de la fête. Les photos sont dans la <a href="https://www.masterkey.ma/fr/nos-realisations/#mariages">rubrique Mariages de nos réalisations</a>, à côté d'une after party que nous avons équipée au Scarabeo Camp d'Agafay.</p>
 <h2>Travailler avec les wedding planners</h2>
-<p>Nous travaillons étroitement avec les wedding planners : nous suivons leur déroulé et notre équipe reste sur place du montage à la fin de la soirée. En savoir plus sur notre <a href="https://www.masterkey.ma/fr/mariages/">page mariages</a>.</p>
+<p>Nous travaillons étroitement avec les wedding planners : nous suivons leur déroulé et nos techniciens installent et pilotent le matériel le jour J. En savoir plus sur notre <a href="https://www.masterkey.ma/fr/mariages/">page mariages</a>.</p>
 <h2>Demander un devis pour votre mariage</h2>
 <p>Envoyez-nous la date, le lieu, le nombre d'invités et le programme de la journée depuis la <a href="https://www.masterkey.ma/fr/contact/">page contact</a> ou sur WhatsApp au +212 661 343 689.</p>
 `},
@@ -211,7 +212,7 @@ module.exports = [
 <h2>Why a local technical partner helps</h2>
 <p>An agency planning from abroad cannot check every venue's power supply, access route or curfew. A Marrakech-based team knows the local venues and has the equipment on hand. That reduces freight, last-minute surprises and the number of suppliers to coordinate.</p>
 <h2>How we work with agencies</h2>
-<p>We start from your programme and the client's brief, propose a technical plan and a detailed quote, then install and run the equipment on site. You keep the client relationship; we take care of the technical side and report to your project manager on the day.</p>
+<p>We start from your programme and the client's brief, propose a technical plan and a detailed quote, then install and run the equipment on site. We take care of the technical side so that your team can focus on the programme and your client.</p>
 <h2>Seminars and corporate events we have equipped</h2>
 <p>Recent projects include the Materne seminar at Es Saadi Palace and the Paradigms corporate event at Beldi Country Club in Marrakech, and the YouTube Arabia Annual Conference at the Barceló in Casablanca. See them in the <a href="https://www.masterkey.ma/our-work/#mice">MICE section of our work</a>.</p>
 <h2>Coverage</h2>
@@ -237,7 +238,7 @@ module.exports = [
 <h2>Pourquoi un partenaire technique local</h2>
 <p>Une agence qui prépare depuis l'étranger ne peut pas vérifier l'électricité, l'accès ou l'heure de fin de chaque lieu. Une équipe basée à Marrakech connaît les lieux et dispose du matériel sur place. Cela réduit le transport de matériel, les mauvaises surprises et le nombre de prestataires à coordonner.</p>
 <h2>Comment nous travaillons avec les agences</h2>
-<p>Nous partons de votre programme et du brief client, proposons un plan technique et un devis détaillé, puis installons et pilotons le matériel sur place. Vous gardez la relation avec votre client ; nous prenons en charge la technique et rendons compte à votre chef de projet le jour J.</p>
+<p>Nous partons de votre programme et du brief client, proposons un plan technique et un devis détaillé, puis installons et pilotons le matériel sur place. Nous prenons en charge la technique pour que votre équipe se concentre sur le programme et sur votre client.</p>
 <h2>Séminaires et événements d'entreprise que nous avons équipés</h2>
 <p>Parmi nos projets récents : le séminaire Materne au Es Saadi Palace et l'événement corporate Paradigms au Beldi Country Club à Marrakech, ainsi que la YouTube Arabia Annual Conference au Barceló de Casablanca. Retrouvez-les dans la <a href="https://www.masterkey.ma/fr/nos-realisations/#mice-fr">rubrique MICE de nos réalisations</a>.</p>
 <h2>Zones d'intervention</h2>
