@@ -7,6 +7,7 @@ Langue de travail et des rapports : **français**. Propriétaire : Master Key Au
 - **Ne jamais modifier le site en ligne sans accord écrit du propriétaire** dans la conversation. L'autopilot hebdomadaire est en **lecture seule** sur le site : il mesure, vérifie et propose.
 - N'inventer aucune donnée (marques, quantités, clients, chiffres). Ce qui n'est pas confirmé dans `seo/context.md` reste une question.
 - Ne jamais écrire de mot de passe, clé ou jeton dans ce dépôt.
+- **Contenus et articles (demande du propriétaire, 29/11/2026)** : pour toute création, vérification ou mise à jour d'articles ou de pages, toujours utiliser les skills `seo-research` (mots-clés, intention de recherche, page propriétaire, doublons), `seo-content` (faits contre `seo/context.md`, utilité, corrections) et, pour les anciens articles, `blog-refresher`. Résultats dans `seo/work/<date>-<sujet>/`.
 - Crawl limité : une requête toutes les 2 à 3 secondes, user-agent navigateur.
 
 ## Passage hebdomadaire (lundi)
