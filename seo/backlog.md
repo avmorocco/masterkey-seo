@@ -55,3 +55,9 @@
 
 ## Données qui feraient bouger ce classement
 Exports Search Console (Performances → Requêtes et Pages, 3 et 12 mois) ; nombre de demandes de devis par page, si le formulaire envoie un événement GA4 via GTM.
+
+
+## Mise à jour du 30/11/2026
+- Captation et streaming : les pages existent depuis le 27/11 (`/fr/captation-video-streaming/`, `/video-capture-live-streaming/`) et sont **au menu depuis le 30/11**. L'action n° 10 « page dédiée à créer » est close.
+- Page principale Location AV renforcée le 30/11 (piste leadership « location matériel audiovisuel / événementiel Marrakech »). Suite : liste réelle du matériel (propriétaire), avis Google, annuaires.
+- En attente du propriétaire : horaires (LocalBusiness), interventions à Agadir ou Taghazout (page ville), droits des photos de la traduction simultanée.
