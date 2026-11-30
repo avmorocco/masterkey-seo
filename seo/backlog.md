@@ -1,11 +1,12 @@
 # seo/backlog.md : Master Key (masterkey.ma)
 
-**Mis à jour :** 27/11/2026. **Classement :** demandes de devis attendues par heure de travail. Sans Search Console ni volumes de recherche, le « potentiel » est estimé sur l'**intention commerciale** de la requête, la **couverture des concurrents** et la **position de la page dans le parcours** (proche du devis ou non). Ce n'est pas une mesure. À recalibrer dès réception des exports Search Console.
+**Mis à jour :** 30/11/2026. **Classement :** demandes de devis attendues par heure de travail. Sans Search Console ni volumes de recherche, le « potentiel » est estimé sur l'**intention commerciale** de la requête, la **couverture des concurrents** et la **position de la page dans le parcours** (proche du devis ou non). Ce n'est pas une mesure. À recalibrer dès réception des exports Search Console.
 
 ## Les 3 premières
 
 > **État au 27/11/2026 (passage autopilot, lecture seule) :** faits : n° 0 (téléphone), n° 1 (conflit /fr/ ↔ /fr/location-av/), n° 3 (adresse unique ; LocalBusiness reste à faire), n° 4 (articles de 2020), n° 5 (Traduction simultanée), n° 13 (pages légales, image de partage ; `x-default` à vérifier), n° 14 (archives « Non classé »).
 > ✅ **Fait le 27/11 (accord du propriétaire) :** option « DMC » des formulaires 876/1044 remplacée par « Simultaneous Translation » / « Traduction simultanée ».
+> ✅ **Constaté le 30/11 (passage autopilot) :** n° 2 (articles LED retitrés en informationnel), n° 7 (articles « production technique » redirigés vers les articles services événementiels), LocalBusiness en place (horaires manquants). **Prochaines :** n° 10 Captation et streaming, n° 11 Agadir, horaires LocalBusiness. Voir `seo/reports/2026-11-30.md`.
 > ✅ **Fait le 27/11 :** « mobilier technique » → « pupitres, podiums et fauteuils de conférence » sur /conference-production/ et /fr/conferences/ (confirmé par le propriétaire).
 
 
