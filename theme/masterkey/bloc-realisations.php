@@ -143,6 +143,8 @@ $use_folders = $show_filters;
                 <?php if ($cat_names) : ?><span class="mk-real-cat"><?= esc_html($cat_names); ?></span><?php endif; ?>
                 <h3 class="mk-real-title"><?= esc_html($title); ?></h3>
                 <?php if ($meta) : ?><p class="mk-real-meta"><?= esc_html($meta); ?></p><?php endif; ?>
+                <?php $desc = has_excerpt($pid) ? wp_strip_all_tags(get_the_excerpt($pid)) : '';
+                if ($desc) : ?><p class="mk-real-desc"><?= esc_html($desc); ?></p><?php endif; ?>
             </div>
         </article>
         <?php endforeach; ?>

@@ -108,6 +108,12 @@
     font-size: 15px;
     color: #6c6d72;
 }
+.mk-real-desc {
+    margin: 10px 0 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #45464b;
+}
 
 @media (prefers-reduced-motion: reduce) {
     .mk-real-slide { transition: opacity .01s; transform: none !important; }
