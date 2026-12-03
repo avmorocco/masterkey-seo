@@ -1,0 +1,6 @@
+# Page Casablanca (03/12/2026)
+
+| Étape | Document | Statut |
+|---|---|---|
+| seo-research | [keyword-research.md](keyword-research.md) | provisoire |
+| seo-content | [content-review.md](content-review.md) | appliqué |
