@@ -65,3 +65,10 @@ Exports Search Console (Performances → Requêtes et Pages, 3 et 12 mois) ; nom
 ## Mise à jour du 03/12/2026 (passage manuel)
 - Fait : traduction simultanée avec réalisation réelle (Oil & Gas Summit), marques du parc, page Casablanca, menu Zones, 3 réalisations ajoutées (M&I, R & H, Oil & Gas).
 - Priorité suivante : enrichir À propos et Contact (pages < 230 mots) ; avis Google ; filigrane centré sur les anciennes photos ; page Agadir (fait local requis) ; politique cookies FR.
+
+## Décision du 03/12/2026 : masterkeyevent.com = concurrent (pas de fusion)
+Objectif : dépasser masterkeyevent.com sur les recherches communes.
+1. « location sono / sonorisation marrakech » → /fr/location-de-systemes-sonores-et-de-micros/ : titre, H1 et texte avec ces formulations, FAQ, liens internes.
+2. « matériel événementiel marrakech » → /fr/location-av/ (déjà renforcée le 30/11 et le 03/12) : suivre dans GSC.
+3. « événementiel marrakech » → accueil FR : vérifier que la formulation est présente.
+4. Suivi hebdomadaire du sitemap de masterkeyevent.com par l'autopilot.

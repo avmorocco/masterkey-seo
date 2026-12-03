@@ -29,3 +29,7 @@
 Recommandation : **option 1**, après avoir vérifié l'accès à l'hébergement de masterkeyevent.com et sa propriété Search Console. Aucune action sans accord écrit.
 
 **Toujours attendu :** l'export Search Console **de masterkey.ma** (propriété www.masterkey.ma), onglets Requêtes, Pages, Indexation.
+
+
+## Décision du 03/12/2026
+**Pas de fusion.** masterkeyevent.com est traité comme un concurrent : objectif, dépasser ses positions sur les recherches communes avec les pages de masterkey.ma.

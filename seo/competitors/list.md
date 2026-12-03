@@ -18,3 +18,7 @@
 **Ce que ces résultats disent aussi :**
 - Les **annuaires** (Kerix, Telecontact, annuaire-gratuit.ma) occupent une grande partie des résultats sur ces requêtes → pistes pour l'étape 20.
 - Un **profil Master Key sur GigHeaven** (https://www.gigheaven.com/members/masterkey.html) présente Master Key comme orienté « mariages et événements privés », avec des déplacements « dans le monde entier » et un délai de réponse de 15 h. Ces informations sont à vérifier et à aligner (étape 13).
+
+
+## Ajout du 03/12/2026 (décision du propriétaire)
+| 9 | **masterkeyevent.com** (Master Key Event, site du propriétaire, traité comme concurrent) | export GSC du 03/12 | https://www.masterkeyevent.com/ | Mieux placé que masterkey.ma sur « événementiel marrakech » (9,5), « location sono marrakech » (9,6), « sonorisation marrakech » (11,9), « location matériel événementiel marrakech » (14,2), « matériel événementiel marrakech » (15,5). Suivre son sitemap chaque semaine. |
