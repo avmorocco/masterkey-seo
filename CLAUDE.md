@@ -8,6 +8,7 @@ Langue de travail et des rapports : **français**. Propriétaire : Master Key Au
 - N'inventer aucune donnée (marques, quantités, clients, chiffres). Ce qui n'est pas confirmé dans `seo/context.md` reste une question.
 - Ne jamais écrire de mot de passe, clé ou jeton dans ce dépôt.
 - **Contenus et articles (demande du propriétaire, 29/11/2026)** : pour toute création, vérification ou mise à jour d'articles ou de pages, toujours utiliser les skills `seo-research` (mots-clés, intention de recherche, page propriétaire, doublons), `seo-content` (faits contre `seo/context.md`, utilité, corrections) et, pour les anciens articles, `blog-refresher`. Résultats dans `seo/work/<date>-<sujet>/`.
+- **Photos de réalisations (propriétaire, 03/12/2026)** : filigrane « MASTER KEY AV » **au centre, flouté et semi-transparent** (script `migration/watermark_master_key_av.py`), WebP 1600 px. Remplace l'ancienne signature en bas à droite pour toutes les nouvelles photos.
 - Crawl limité : une requête toutes les 2 à 3 secondes, user-agent navigateur.
 
 ## Passage hebdomadaire (lundi)
