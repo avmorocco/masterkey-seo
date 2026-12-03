@@ -1,0 +1,4 @@
+# menaraanimation.com sitemap snapshot 2026-12-03
+# used: ['https://menaraanimation.com/sitemap_index.xml', 'https://menaraanimation.com/sitemap.xml']
+# tried: ['https://menaraanimation.com/sitemap_index.xml -> <urlopen error Tunnel connection failed:', 'https://menaraanimation.com/sitemap.xml -> <urlopen error Tunnel connection failed:']
+

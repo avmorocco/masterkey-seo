@@ -1,0 +1,4 @@
+# audiovisualmarrakech.com sitemap snapshot 2026-12-03
+# used: ['https://audiovisualmarrakech.com/sitemap_index.xml', 'https://audiovisualmarrakech.com/sitemap.xml']
+# tried: ['https://audiovisualmarrakech.com/sitemap_index.xml -> <urlopen error Tunnel connection failed:', 'https://audiovisualmarrakech.com/sitemap.xml -> <urlopen error Tunnel connection failed:']
+

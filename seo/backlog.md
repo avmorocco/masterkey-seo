@@ -61,3 +61,7 @@ Exports Search Console (Performances → Requêtes et Pages, 3 et 12 mois) ; nom
 - Captation et streaming : les pages existent depuis le 27/11 (`/fr/captation-video-streaming/`, `/video-capture-live-streaming/`) et sont **au menu depuis le 30/11**. L'action n° 10 « page dédiée à créer » est close.
 - Page principale Location AV renforcée le 30/11 (piste leadership « location matériel audiovisuel / événementiel Marrakech »). Suite : liste réelle du matériel (propriétaire), avis Google, annuaires.
 - En attente du propriétaire : horaires (LocalBusiness), interventions à Agadir ou Taghazout (page ville), droits des photos de la traduction simultanée.
+
+## Mise à jour du 03/12/2026 (passage manuel)
+- Fait : traduction simultanée avec réalisation réelle (Oil & Gas Summit), marques du parc, page Casablanca, menu Zones, 3 réalisations ajoutées (M&I, R & H, Oil & Gas).
+- Priorité suivante : enrichir À propos et Contact (pages < 230 mots) ; avis Google ; filigrane centré sur les anciennes photos ; page Agadir (fait local requis) ; politique cookies FR.

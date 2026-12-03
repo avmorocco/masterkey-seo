@@ -1,0 +1,4 @@
+# ecransledmaroc.com sitemap snapshot 2026-12-03
+# used: ['https://ecransledmaroc.com/sitemap_index.xml', 'https://ecransledmaroc.com/post-sitemap.xml', 'https://ecransledmaroc.com/page-sitemap.xml', 'https://ecransledmaroc.com/elementskit_template-sitemap.xml', 'https://ecransledmaroc.com/elementor-hf-sitemap.xml', 'https://ecransledmaroc.com/popupkit-campaigns-sitemap.xml', 'https://ecransledmaroc.com/category-sitemap.xml']
+# tried: ['https://ecransledmaroc.com/sitemap_index.xml -> 200', 'https://ecransledmaroc.com/post-sitemap.xml -> 200', 'https://ecransledmaroc.com/page-sitemap.xml -> 200', 'https://ecransledmaroc.com/elementskit_template-sitemap.xml -> 200', 'https://ecransledmaroc.com/elementor-hf-sitemap.xml -> 200', 'https://ecransledmaroc.com/popupkit-campaigns-sitemap.xml -> 200', 'https://ecransledmaroc.com/category-sitemap.xml -> 200']
+
