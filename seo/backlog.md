@@ -1,6 +1,6 @@
 # seo/backlog.md : Master Key (masterkey.ma)
 
-**Mis à jour :** 30/11/2026. **Classement :** demandes de devis attendues par heure de travail. Sans Search Console ni volumes de recherche, le « potentiel » est estimé sur l'**intention commerciale** de la requête, la **couverture des concurrents** et la **position de la page dans le parcours** (proche du devis ou non). Ce n'est pas une mesure. À recalibrer dès réception des exports Search Console.
+**Mis à jour :** 07/12/2026. **Classement :** demandes de devis attendues par heure de travail. Sans Search Console ni volumes de recherche, le « potentiel » est estimé sur l'**intention commerciale** de la requête, la **couverture des concurrents** et la **position de la page dans le parcours** (proche du devis ou non). Ce n'est pas une mesure. À recalibrer dès réception des exports Search Console.
 
 ## Les 3 premières
 
@@ -72,3 +72,8 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 2. « matériel événementiel marrakech » → /fr/location-av/ (déjà renforcée le 30/11 et le 03/12) : suivre dans GSC.
 3. « événementiel marrakech » → accueil FR : vérifier que la formulation est présente.
 4. Suivi hebdomadaire du sitemap de masterkeyevent.com par l'autopilot.
+
+## Mise à jour du 07/12/2026 (passage autopilot)
+- Site sain (123/123), aucun problème retenu. masterkeyevent.com : premier relevé de sitemap (30 URL).
+- Nouvelle piste contre masterkeyevent.com : page **« Régie technique / location de régie »** (FR/EN). Prestation confirmée le 27/11 ; le concurrent a « location-regie-marrakech » et « technical-show-control-marrakech ». À passer par seo-research et seo-content.
+- Toujours en attente : avis Google, horaires (LocalBusiness), droits des photos de la traduction simultanée, export GSC du 10/12.
