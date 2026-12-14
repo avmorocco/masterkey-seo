@@ -15,8 +15,9 @@ Langue de travail et des rapports : **français**. Propriétaire : Master Key Au
 1. **Santé du site** : `python3 migration/verify_launch.py --mode live --report seo/reports/verif-AAAA-MM-JJ.md` (redirections, pages, canonicals, hreflang, sitemap, GTM `GTM-KH28W392`). Vérifier aussi : bannière Complianz présente, bouton WhatsApp `https://wa.me/212661343689`, lien `tel:+212661343689`, archives .zip absentes (404).
 2. **Concurrents** : relire les sitemaps listés dans `seo/competitors/list.md`, comparer aux instantanés de `seo/competitors/`, noter les nouvelles pages.
 3. **Contrôle des faits** : repérer sur le site toute affirmation contraire à `seo/context.md` (DMC, mobilier, chiffres non confirmés).
-4. **Rapport** `seo/reports/AAAA-MM-JJ.md` : ce qui a changé, problèmes trouvés (avec URL), 1 à 3 actions proposées tirées du backlog, données attendues du propriétaire.
-5. Mettre à jour `seo/backlog.md` si besoin, puis commit et push sur `main` avec un message clair.
+4. **Search Console (lecture seule)** : via Composio (`GOOGLE_SEARCH_CONSOLE_*`, compte « masterkeyevent », propriété `https://www.masterkey.ma/`). Relever les 7 derniers jours disponibles (données décalées de 2-3 jours) contre les 7 précédents : clics, impressions, position ; pages et requêtes principales ; requêtes qui montent ou baissent ; inspection d'URL des pages modifiées dans la semaine. Écrire `seo/search-console-AAAA-MM-JJ.md`. Ne jamais soumettre de sitemap, ajouter de propriété ni rien modifier dans Search Console. Si la connexion échoue, le noter dans le rapport.
+5. **Rapport** `seo/reports/AAAA-MM-JJ.md` : ce qui a changé, résumé Search Console, problèmes trouvés (avec URL), 1 à 3 actions proposées tirées du backlog, données attendues du propriétaire.
+6. Mettre à jour `seo/backlog.md` si besoin, puis commit et push sur `main` avec un message clair.
 
 ## Données à demander au propriétaire
-Exports Search Console (Performances : Requêtes, Pages ; Indexation), une fois par mois. Prochaine mesure : 10/12/2026 (J+14 après le lancement), puis 26/12/2026.
+Search Console est lu directement depuis le 14/12/2026 (étape 4) : plus d'export à demander. Demander seulement ce que l'API ne donne pas (rapport Indexation → Pages complet, si besoin).

@@ -80,5 +80,5 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 
 ## Mise à jour du 14/12/2026 (passage autopilot)
 - Site sain (123/123), aucun problème retenu ; aucune nouvelle page concurrente (masterkeyevent.com inchangé).
-- Export GSC masterkey.ma du 10/12 non reçu dans le dépôt ; prochaine mesure le 26/12.
+- Search Console lu directement par l'API depuis le 14/12 (voir seo/search-console-2026-12-14.md), plus d'export à demander. Nouvelle action : demander l'indexation (interface GSC) des pages Sonorisation et des cibles des redirections DMC et incentive.
 - Propositions inchangées : avis Google, page Régie technique, « événementiel Marrakech » sur l'accueil FR.
