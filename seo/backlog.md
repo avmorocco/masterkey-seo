@@ -77,3 +77,8 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - Site sain (123/123), aucun problème retenu. masterkeyevent.com : premier relevé de sitemap (30 URL).
 - Nouvelle piste contre masterkeyevent.com : page **« Régie technique / location de régie »** (FR/EN). Prestation confirmée le 27/11 ; le concurrent a « location-regie-marrakech » et « technical-show-control-marrakech ». À passer par seo-research et seo-content.
 - Toujours en attente : avis Google, horaires (LocalBusiness), droits des photos de la traduction simultanée, export GSC du 10/12.
+
+## Mise à jour du 14/12/2026 (passage autopilot)
+- Site sain (123/123), aucun problème retenu ; aucune nouvelle page concurrente (masterkeyevent.com inchangé).
+- Export GSC masterkey.ma du 10/12 non reçu dans le dépôt ; prochaine mesure le 26/12.
+- Propositions inchangées : avis Google, page Régie technique, « événementiel Marrakech » sur l'accueil FR.
