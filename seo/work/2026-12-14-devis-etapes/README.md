@@ -30,3 +30,12 @@ Retour arrière : retirer la ligne de `functions.php`.
 
 ## Option à décider
 Le reel ne demande que le téléphone à la fin. Aujourd'hui l'e-mail est **obligatoire** dans CF7. Pour le rendre facultatif : CF7 876/1044, `[email* email]` → `[email email]`, et vérifier l'en-tête Reply-To de l'e-mail de notification.
+
+## Mise en ligne réelle (15/12/2026, accord du propriétaire « Vazy » dans la session d'installation)
+L'éditeur de thème WordPress ne peut pas créer de fichiers, et l'enregistrement de `functions.php` avec le code en ligne a été refusé par le serveur (aucun changement). Installation retenue, sans nouveau fichier :
+- **CSS** ajouté à la fin de `assets/css/main.min.css` (chargé sur tout le site) ;
+- **JS** ajouté à la fin de `assets/js/main.js` (chargé sur tout le site, après jQuery) ;
+- chaque ajout est encadré par `/* MK-DEVIS-ETAPES:DEBUT … */` et `/* MK-DEVIS-ETAPES:FIN */`. `inc-devis-etapes.php` et `functions.php` n'ont **pas** été utilisés.
+- **Retour arrière** : dans ces deux fichiers, supprimer le bloc entre les deux marqueurs, puis vider le cache LiteSpeed. Une copie des fichiers d'avant est conservée hors dépôt (scratchpad de la session d'installation).
+
+Vérifié en ligne après purge du cache : /fr/contact/ (ordinateur et mobile), /contact-us/ (ordinateur et mobile), /fr/location-av/ → « Étape 1 sur 6 », les 5 clics mènent à l'étape 6 avec la demande pré-remplie et l'objet correct, aucune erreur JavaScript. Envoi réel sur /fr/contact/ (nom « TEST Claude … ne pas répondre », test@masterkey.ma) : CF7 « Merci pour votre message. Il a été envoyé. », écran de remerciement et bouton WhatsApp affichés, dataLayer : `gtm4wp.contactForm7MailSent` puis `generate_lead`. Non vérifiable depuis la session : réception de l'e-mail et GA4 temps réel (Google Analytics bloqué par le réseau de la session) → à confirmer par le propriétaire.
