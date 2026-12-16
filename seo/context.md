@@ -16,7 +16,7 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 |---|---|
 | Nom : **Master Key Audiovisual** (court : Master Key). Nom de l'Organization dans le schéma : « Master Key Audiovisual » | `/about-us/` (H1 « About Master Key Audiovisual ») ; schéma Yoast (mis à jour le 26/11) |
 | Fondateur né et élevé à Marrakech, qui a créé l'entreprise par passion de l'événementiel | `/about-us/`, `/fr/a-propos/` |
-| **Créée en 2016** (« depuis 2016 » ; ne plus écrire « 11 ans ») | Confirmation du propriétaire, 26/11/2026 (soir) |
+| **Créée début 2016** (« depuis 2016 » ; ne plus écrire « 11 ans ») | Confirmation du propriétaire, 26/11/2026 (soir) ; « début 2016 » précisé le 16/12/2026 |
 | Téléphone **+212 (0) 661 343 689** | Pied de page (toutes les pages), `/contact-us/` |
 | E-mail **contact@masterkey.ma** | `/contact-us/`, Site Options |
 | Adresse (pied de page) : **35, Avenue Mly Abdellah, 40000 Marrakech** | Pied de page de toutes les pages |
