@@ -9,7 +9,7 @@ a=LOGO.split()[3]; bb=a.getbbox(); LOGO=LOGO.crop(bb); a=LOGO.split()[3]
 WHITE=Image.new('RGBA',LOGO.size,(255,255,255,0)); WHITE.putalpha(a)
 def mark(im, maxw=1600):
     im=im.convert('RGB'); im.thumbnail((maxw,maxw), Image.LANCZOS); W,H=im.size
-    lw=int(min(W,H*1.5)*0.24); lh=int(lw*WHITE.height/WHITE.width)
+    lw=int(W*0.38) if H>W else int(min(W,H*1.5)*0.24); lh=int(lw*WHITE.height/WHITE.width)  # portrait: larger share of the width
     logo=WHITE.resize((lw,lh),Image.LANCZOS)
     px,py=int(lw*0.16),int(lh*0.55); bw,bh=lw+2*px,lh+2*py
     mx=int(W*0.08) if W>H else int(W*0.04); my=int(H*0.045) if W>H else int(H*0.03); x0,y0=mx,H-my-bh  # bottom-left, clear of card crop and badges
