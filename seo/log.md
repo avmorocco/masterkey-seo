@@ -126,3 +126,4 @@ Une ligne par changement **effectivement en ligne**, avec l'URL. Détails et ret
 ## 21/12/2026 — Réalisation MICE : Dell SENAL Executive Partner Summit @ Es Saadi Palace
 - Realisation 2686/2687, 14 photos (2672-2685), année 2026, lien vers /conference-production/ et /fr/conferences/. Dossier : `seo/work/2026-12-21-dell-senal-es-saadi/`. MICE = 11.
 - Kasbah Dif : année 2026 (propriétaire, 21/12) ; la carte passe en tête du dossier Mariages.
+- 21/12 : mariage S & S @ The Oberoi Marrakech (2024), 12 photos, réalisations EN 2700 / FR 2701 dans Mariages.
