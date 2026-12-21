@@ -116,3 +116,7 @@ Une ligne par changement **effectivement en ligne**, avec l'URL. Détails et ret
 - Pages d'accueil EN (541) et FR (923) : colonne `bloc-our-services` (3 cartes Mariages, Corporate/Événements d'entreprise, MICE) supprimée. Le texte « Book Our Technical Services… » et le lien « Voir toutes nos réalisations » restent, colonne élargie (col-lg-9).
 - Cache LiteSpeed purgé ; vérifié en ligne (200, plus de `slider-events`) et capture mobile.
 - Sauvegarde du contenu avant changement : scratchpad `stpages/home-raw-541.txt` et `home-raw-923.txt`.
+
+## 21/12/2026 — Réalisations : mariages D & E (Ksar Char-Bagh) et H & D (Palais Namaskar)
+- 25 photos avec logo flouté (media 2634-2658), réalisations EN/FR 2659/2660 et 2661/2662, catégorie Mariages, descriptions avec lien vers /wedding/ et /fr/mariages/. Dossier : `seo/work/2026-12-21-mariages-char-bagh-namaskar/`.
+- Vérifié en ligne : dossier Mariages = 7 événements. Année à demander au propriétaire.
