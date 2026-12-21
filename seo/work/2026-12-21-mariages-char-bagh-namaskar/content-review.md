@@ -10,8 +10,8 @@
 | Régie DJ Pioneer, colonnes lumineuses, lyres, barres LED (H & D) | Photos (cabine Pioneer DJ, flight cases MK visibles) ; Pioneer DJ citable (03/12) | ✅ |
 | Distribution électrique, scène et structures (H & D) | Prestation mariage type (01/12) + « technique complète » | ✅ |
 | Projection pour H & D | Non confirmé | ❌ non écrit |
-| Guirlandes / rideaux lumineux, laser | Peut-être fournis par le décorateur | ❌ non attribués à Master Key |
-| Année | Inconnue (pas d'EXIF) | ❓ à demander |
+| Guirlandes / rideaux lumineux, lasers (H & D) | Propriétaire, 21/12 : « bien évidemment c'est nous » | ✅ ajouté au texte H & D |
+| Année 2026 | Propriétaire, 21/12 | ✅ |
 
 ## Textes publiés
 - EN D & E : « For D & E's wedding at Ksar Char-Bagh in Marrakech, Master Key handled the full technical setup: sound system, warm uplighting of the palm trees and façade, dance-floor lighting and a film projected onto the ksar's tower. See our wedding technical production. »
@@ -22,3 +22,7 @@
 
 ## Vérification
 - En ligne le 21/12 : dossier Mariages = 7 événements (FR et EN), cartes visibles avec texte, lien et badge « 17 photos » / « 8 photos », aucune erreur JS.
+
+## Mise à jour du 21/12 (après réponse du propriétaire)
+- Année 2026 sur les 4 fiches ; les deux mariages passent en tête du dossier Mariages.
+- Texte H & D complété : FR « … lyres, lasers et barres LED au-dessus de la piste, rideaux de guirlandes lumineuses autour du dîner en spirale … » ; EN « … moving-head beams, lasers and LED bars over the dance floor, fairy-light curtains around the spiral dinner … ».

@@ -10,5 +10,5 @@ Demande du propriétaire : ajouter les photos aux réalisations, « technique ma
 ## En ligne
 - D & E : realisation EN 2659 / FR 2660, galerie 2634-2641 (8 photos), image à la une 2634.
 - H & D : realisation EN 2661 / FR 2662, galerie 2642-2658 (17 photos), image à la une 2642.
-- Catégorie Mariages (41 EN / 43 FR), ville Marrakech, **année vide** (à confirmer par le propriétaire).
+- Catégorie Mariages (41 EN / 43 FR), ville Marrakech, année 2026 (confirmée le 21/12).
 - Photos : logo Master Key blanc sur cartouche flouté (`migration/watermark_logo_master_key.py`). Les D & E sont fournies en 1280 px (pas d'agrandissement).

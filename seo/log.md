@@ -120,3 +120,4 @@ Une ligne par changement **effectivement en ligne**, avec l'URL. Détails et ret
 ## 21/12/2026 — Réalisations : mariages D & E (Ksar Char-Bagh) et H & D (Palais Namaskar)
 - 25 photos avec logo flouté (media 2634-2658), réalisations EN/FR 2659/2660 et 2661/2662, catégorie Mariages, descriptions avec lien vers /wedding/ et /fr/mariages/. Dossier : `seo/work/2026-12-21-mariages-char-bagh-namaskar/`.
 - Vérifié en ligne : dossier Mariages = 7 événements. Année à demander au propriétaire.
+- Mise à jour : année 2026 sur les deux mariages ; guirlandes et lasers (fournis par Master Key) ajoutés au texte H & D.
