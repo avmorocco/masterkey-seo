@@ -137,3 +137,4 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 > **Confirmé le 21/12 (propriétaire)** : mariage **D & E @ Kasbah Dif Marrakech** — technique mariage complète, **2026** (confirmé le 21/12).
 > **Confirmé le 21/12 (propriétaire)** : réalisation **Dell Technologies SENAL Executive Partner Summit** à l'**Es Saadi Palace Marrakech**, 2026 (11-14 octobre 2026 selon les visuels).
 - Mariage **S & S @ The Oberoi Marrakech**, 2024 (propriétaire, 21/12) : concert live dans la cour, scène à structure bleue, lyres, line array.
+- Mariage **F & G @ Palais Selman Marrakech**, 2025 (propriétaire, 21/12) : lyres, gobos, fumée, cabine DJ, régies son et lumière.
