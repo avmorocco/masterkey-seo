@@ -26,3 +26,15 @@
 ## Mise à jour du 21/12 (après réponse du propriétaire)
 - Année 2026 sur les 4 fiches ; les deux mariages passent en tête du dossier Mariages.
 - Texte H & D complété : FR « … lyres, lasers et barres LED au-dessus de la piste, rideaux de guirlandes lumineuses autour du dîner en spirale … » ; EN « … moving-head beams, lasers and LED bars over the dance floor, fairy-light curtains around the spiral dinner … ».
+
+## Kasbah Dif (D & E) — registre
+| Affirmation | Source | Statut |
+|---|---|---|
+| Lieu Kasbah Dif, « technique complète » | Propriétaire, 21/12 (« même chose ») | ✅ |
+| Structure en truss au-dessus du dîner, lyres, boules à facettes | Photos ; éléments lumière décoratifs = Master Key (propriétaire, 21/12) | ✅ |
+| Sonorisation line array, régie DJ AlphaTheta | Photos ; AlphaTheta citable (03/12) | ✅ |
+| Gobos projetés sur la façade | Photo de soirée (motifs sur le mur de la kasbah) | ✅ |
+| Énergie, éclairage de la soirée | Prestation mariage type (01/12) | ✅ |
+| Année | Non confirmée | ❓ |
+
+Textes publiés : FR « Pour le mariage de D & E à la Kasbah Dif, Master Key a assuré toute la technique : structure en truss au-dessus du dîner avec lyres et boules à facettes, sonorisation line array, régie DJ AlphaTheta, gobos projetés sur la façade de la kasbah, énergie et éclairage de la soirée. » ; EN équivalent. Lien vers /wedding/ et /fr/mariages/. Vérifié en ligne : dossier Mariages = 8 événements.

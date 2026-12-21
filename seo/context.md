@@ -134,3 +134,4 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 > **Décision du propriétaire (03/12/2026)** : **pas de fusion** entre masterkeyevent.com et masterkey.ma. Les deux sites restent séparés ; travailler masterkey.ma **comme si masterkeyevent.com était un concurrent** (suivi hebdomadaire, objectif : le dépasser sur les recherches communes). Ne jamais proposer de redirection entre les deux sites.
 
 > **Confirmé le 21/12 (propriétaire)** : mariage **D & E @ Ksar Char-Bagh Marrakech** — technique mariage complète avec projection (film projeté sur la tour). Mariage **H & D @ Palais Namaskar Marrakech** — technique mariage complète. Année des deux mariages : **2026** (confirmé le 21/12). Guirlandes / rideaux lumineux et lasers de H & D : fournis par Master Key (confirmé le 21/12).
+> **Confirmé le 21/12 (propriétaire)** : mariage **D & E @ Kasbah Dif Marrakech** — technique mariage complète. Année non confirmée.
