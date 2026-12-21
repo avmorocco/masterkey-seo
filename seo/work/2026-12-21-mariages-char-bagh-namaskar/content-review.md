@@ -35,6 +35,6 @@
 | Sonorisation line array, régie DJ AlphaTheta | Photos ; AlphaTheta citable (03/12) | ✅ |
 | Gobos projetés sur la façade | Photo de soirée (motifs sur le mur de la kasbah) | ✅ |
 | Énergie, éclairage de la soirée | Prestation mariage type (01/12) | ✅ |
-| Année | Non confirmée | ❓ |
+| Année 2026 | Propriétaire, 21/12 | ✅ |
 
 Textes publiés : FR « Pour le mariage de D & E à la Kasbah Dif, Master Key a assuré toute la technique : structure en truss au-dessus du dîner avec lyres et boules à facettes, sonorisation line array, régie DJ AlphaTheta, gobos projetés sur la façade de la kasbah, énergie et éclairage de la soirée. » ; EN équivalent. Lien vers /wedding/ et /fr/mariages/. Vérifié en ligne : dossier Mariages = 8 événements.

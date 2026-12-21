@@ -14,4 +14,4 @@ Demande du propriétaire : ajouter les photos aux réalisations, « technique ma
 - Photos : logo Master Key blanc sur cartouche flouté (`migration/watermark_logo_master_key.py`). Les D & E sont fournies en 1280 px (pas d'agrandissement).
 
 ## Ajout : D & E @ Kasbah Dif Marrakech (21/12)
-- Realisation EN 2670 / FR 2671, galerie 2663-2669 (7 photos), image à la une 2663 (dîner devant la kasbah et structure), catégorie Mariages, ville Marrakech, année vide (à confirmer).
+- Realisation EN 2670 / FR 2671, galerie 2663-2669 (7 photos), image à la une 2663 (dîner devant la kasbah et structure), catégorie Mariages, ville Marrakech, année 2026 (confirmée le 21/12).
