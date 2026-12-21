@@ -122,3 +122,6 @@ Une ligne par changement **effectivement en ligne**, avec l'URL. Détails et ret
 - Vérifié en ligne : dossier Mariages = 7 événements. Année à demander au propriétaire.
 - Mise à jour : année 2026 sur les deux mariages ; guirlandes et lasers (fournis par Master Key) ajoutés au texte H & D.
 - Ajout : D & E @ Kasbah Dif Marrakech (realisation 2670/2671, 7 photos 2663-2669). Dossier Mariages = 8.
+
+## 21/12/2026 — Réalisation MICE : Dell SENAL Executive Partner Summit @ Es Saadi Palace
+- Realisation 2686/2687, 14 photos (2672-2685), année 2026, lien vers /conference-production/ et /fr/conferences/. Dossier : `seo/work/2026-12-21-dell-senal-es-saadi/`. MICE = 11.
