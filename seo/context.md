@@ -141,3 +141,4 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 
 > **Confirmé le 22/12 (propriétaire)** : **DMC partenaires** de Master Key = **Taskala Événement** et **Attendance MICE**. C'est à ces deux sociétés que renvoyer pour l'organisation complète d'un séjour ou d'un incentive (Master Key n'est pas une DMC). **Meet Morocco : jamais** (refus du 21/12). **Mention en texte seul, sans lien** (propriétaire, 22/12 : Master Key n'est pas cité sur leurs sites).
 - **En ligne depuis le 22/12** : paragraphe DMC partenaires (texte seul) sur /fr/production-technique/ et /technical-event-production/.
+> **Confirmé le 22/12 (propriétaire)** : **30 à 40 événements par an**. Lieux et clients : **autorisés à être cités** (« oui autoriser », réponse à la question sur les lieux et clients que nous avons le droit de citer).

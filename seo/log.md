@@ -129,3 +129,4 @@ Une ligne par changement **effectivement en ligne**, avec l'URL. Détails et ret
 - 21/12 : mariage S & S @ The Oberoi Marrakech (2024), 12 photos, réalisations EN 2700 / FR 2701 dans Mariages.
 - 21/12 : mariage F & G @ Palais Selman Marrakech (2025), 12 photos, réalisations EN 2714 / FR 2715 dans Mariages.
 - 22/12 : paragraphe DMC partenaires (Taskala Événement, Attendance MICE), texte seul sans lien, ajouté sur /fr/production-technique/ (1515) et /technical-event-production/ (1519), accord écrit du propriétaire dans cette session. Aucune mention de Meet Morocco.
+- 22/12 : demande A, priorités Search Console sur 12 mois (seo/work/2026-12-22-priorites-search-console/). Propriétaire : 30 à 40 événements par an ; lieux et clients autorisés.
