@@ -138,3 +138,5 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 > **Confirmé le 21/12 (propriétaire)** : réalisation **Dell Technologies SENAL Executive Partner Summit** à l'**Es Saadi Palace Marrakech**, 2026 (11-14 octobre 2026 selon les visuels).
 - Mariage **S & S @ The Oberoi Marrakech**, 2024 (propriétaire, 21/12) : concert live dans la cour, scène à structure bleue, lyres, line array.
 - Mariage **F & G @ Palais Selman Marrakech**, 2025 (propriétaire, 21/12) : lyres, gobos, fumée, cabine DJ, régies son et lumière.
+
+> **Confirmé le 22/12 (propriétaire)** : **DMC partenaires** de Master Key = **Taskala Événement** et **Attendance MICE**. C'est à ces deux sociétés que renvoyer pour l'organisation complète d'un séjour ou d'un incentive (Master Key n'est pas une DMC). **Meet Morocco : jamais** (refus du 21/12). Adresses des sites **non confirmées** : attendance.ma est cité par la presse (Travel Courier) pour « Attendance DMC Morocco », mais n'a pas été vérifié ; aucun site trouvé pour Taskala.

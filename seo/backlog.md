@@ -92,3 +92,7 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - Site sain (122/123 ; le seul écart est une page anti-robot de l'hébergeur sur http://, pas le site). Devis en étapes présent sur 4 pages, 3 essais sur 3. Aucune nouvelle page concurrente.
 - Search Console 13–19/12 : 8 clics, 348 impressions, position 24,2 (33,2 la semaine précédente). « location sono(risation) marrakech » en position 1 après la relecture de la page Sonorisation les 14-15/12.
 - Actions proposées : demander l'indexation de /fr/location-av/, /av-hire/ et /fr/production-technique/ (propriétaire, interface GSC) ; méta description du guide LED (proposition du 20/12) ; avis Google.
+
+## Décision du 22/12/2026 : DMC partenaires
+- Guide LED : la méta description était **déjà faite le 21/12**, rien de plus à faire.
+- Lien « organisation complète du séjour ou de l'incentive » depuis /fr/production-technique/ et /technical-event-production/ vers les **DMC partenaires Taskala Événement et Attendance MICE** (accord de principe du propriétaire). **Bloqué** : adresses exactes des deux sites à fournir par le propriétaire (Attendance : attendance.ma ? ; Taskala : introuvable en ligne). Texte à préparer avec seo-content une fois les adresses connues, puis mise en ligne après relecture.
