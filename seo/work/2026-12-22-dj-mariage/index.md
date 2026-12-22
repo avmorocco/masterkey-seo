@@ -26,4 +26,4 @@ FAQ : **Pouvez-vous fournir un DJ pour notre mariage ?** Oui. Nous fournissons l
 
 Liens : depuis les fiches réalisations H & D et Kasbah Dif (déjà liées à la page mariages). Lien entrant proposé depuis l'accueil EN : aucun (l'accueil garde « dj hire marrakech »).
 
-Statut : **proposition, en attente de validation du propriétaire**.
+Statut : **en ligne le 22/12/2026** (accord « Mettre en ligne DJ »), H3 dans le bloc des services, rendu mobile vérifié.
