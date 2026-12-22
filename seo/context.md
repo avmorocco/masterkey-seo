@@ -140,3 +140,4 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 - Mariage **F & G @ Palais Selman Marrakech**, 2025 (propriétaire, 21/12) : lyres, gobos, fumée, cabine DJ, régies son et lumière.
 
 > **Confirmé le 22/12 (propriétaire)** : **DMC partenaires** de Master Key = **Taskala Événement** et **Attendance MICE**. C'est à ces deux sociétés que renvoyer pour l'organisation complète d'un séjour ou d'un incentive (Master Key n'est pas une DMC). **Meet Morocco : jamais** (refus du 21/12). **Mention en texte seul, sans lien** (propriétaire, 22/12 : Master Key n'est pas cité sur leurs sites).
+- **En ligne depuis le 22/12** : paragraphe DMC partenaires (texte seul) sur /fr/production-technique/ et /technical-event-production/.
