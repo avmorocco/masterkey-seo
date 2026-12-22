@@ -33,4 +33,4 @@ Pages : FR /fr/location-materiel-audiovisuel-casablanca/ (2148), EN /av-hire-cas
 
 **EN, FAQ** : **Can you film and live stream a conference in Casablanca?** Yes. We did it for Dell Technologies at the Hyatt Regency: multi-camera filming, video control and live streaming, run by the same team as the sound and screens.
 
-Statut : **proposition, en attente de validation du propriétaire**.
+Statut : **en ligne le 22/12/2026** (accord « Mettre en ligne Casa »), vérifié en ligne.
