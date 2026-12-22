@@ -96,3 +96,5 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 ## Décision du 22/12/2026 : DMC partenaires
 - Guide LED : la méta description était **déjà faite le 21/12**, rien de plus à faire.
 - Lien « organisation complète du séjour ou de l'incentive » depuis /fr/production-technique/ et /technical-event-production/ vers les **DMC partenaires Taskala Événement et Attendance MICE** → **décision finale : mention en texte seul, sans lien** (propriétaire, 22/12). Paragraphe FR/EN transmis le 22/12 à la session qui gère le site pour mise en ligne sur /fr/production-technique/ et /technical-event-production/.
+
+- [ ] **Mesure /av-hire/** (modifiée le 22/12/2026) : comparer vers le 2-16/02/2027 les requêtes av equipment hire marrakech, best av rental company marrakech, av equipment rental morocco, av hire marrakech (clics, CTR, position) à la base du rapport seo/work/2026-12-22-priorites-search-console/.
