@@ -95,4 +95,4 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 
 ## Décision du 22/12/2026 : DMC partenaires
 - Guide LED : la méta description était **déjà faite le 21/12**, rien de plus à faire.
-- Lien « organisation complète du séjour ou de l'incentive » depuis /fr/production-technique/ et /technical-event-production/ vers les **DMC partenaires Taskala Événement et Attendance MICE** (accord de principe du propriétaire). **Bloqué** : adresses exactes des deux sites à fournir par le propriétaire (Attendance : attendance.ma ? ; Taskala : introuvable en ligne). Texte à préparer avec seo-content une fois les adresses connues, puis mise en ligne après relecture.
+- Lien « organisation complète du séjour ou de l'incentive » depuis /fr/production-technique/ et /technical-event-production/ vers les **DMC partenaires Taskala Événement et Attendance MICE** → **décision finale : mention en texte seul, sans lien** (propriétaire, 22/12). Paragraphe FR/EN transmis le 22/12 à la session qui gère le site pour mise en ligne sur /fr/production-technique/ et /technical-event-production/.
