@@ -35,6 +35,11 @@ def fetch(url, follow=False):
 def meta(h, pattern):
     m = re.search(pattern, h, re.I | re.S); return m.group(1).strip() if m else None
 
+def empty_links(h):
+    """Texts of the links whose href is empty, once each."""
+    found = re.findall(r'<a\b[^>]*\shref=(?:""|\'\')[^>]*>(.*?)</a>', h, re.S)
+    return sorted({re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t)).strip()[:60] or '(image)' for t in found})
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--mode', choices=['live', 'preprod'], required=True)
     ap.add_argument('--report', default=os.path.join(HERE, 'launch-verification.md')); a = ap.parse_args()
@@ -71,8 +76,10 @@ def main():
     for must in ('/av-hire/', '/fr/location-av/'):
         add('Recreated pages', must, base + must in inv, 'present in REST inventory' if base + must in inv else 'MISSING: create it (pages-a-creer.md)')
     noindex_ok = []
+    empty = {}  # link text -> pages where its href is empty (missed until the audit of 22/12/2026)
     for u in inv:
         s, loc, h = fetch(u)
+        for t in empty_links(h): empty.setdefault(t, []).append(u.replace(ROOT, ''))
         if 'One moment, please' in h: add('Pages', u, False, 'bot-challenge page served'); continue
         rob = meta(h, r'<meta name=' + Q + r'robots' + Q + r' content=' + Q + r'([^"\']*)') or ''
         can = meta(h, r'<link rel=' + Q + r'canonical' + Q + r' href=' + Q + r'([^"\']*)')
@@ -86,6 +93,7 @@ def main():
             if '/preprod' in h: probs.append('"/preprod" still in HTML')
         if not langs: probs.append('no hreflang')
         add('Pages', u.replace(ROOT, ''), not probs, '; '.join(probs) or f'robots="{rob or "none"}" canonical={"self" if can == u else can}')
+    add('Links', 'no empty link (href="")', not empty, '; '.join(f'"{t}" on {len(p)} pages, e.g. {p[0]}' for t, p in empty.items()))
     # 3. Tags on home
     s, _, h = fetch(base + '/')
     add('Tracking', 'Search Console verification meta', 'google-site-verification' in h, 'expected content lVsgz9DKXoCSMMv72Alcd9z8BJ7wsXNr9gN5iC20VTU (unless verified by DNS)')

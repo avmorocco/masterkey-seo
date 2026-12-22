@@ -11,7 +11,7 @@ Page : https://www.masterkey.ma/av-hire/ (page WordPress 1838, dernière modif. 
 | Marques L-Acoustics, dB Technologies, FBT, Electro-Voice, CL5, SQ-7/5, Qu-5, X32, Wing, Pioneer DJ, AlphaTheta, Claypaky, Robe | ✅ | propriétaire, 03/12 |
 | Bosch Integrus, cabines, récepteurs en stock propre | ✅ | propriétaire, 26/11 |
 | 100 à 10 000 invités | ✅ (preuve du plus grand événement toujours demandée) | propriétaire, 26/11 |
-| **Devis sous un jour** | ❓ **non trouvé dans context.md** | à confirmer |
+| **Devis sous un jour** | ✅ (noté « non trouvé » par erreur, corrigé à l'audit du 22/12) | propriétaire, 26/11, context.md « Délai de réponse » |
 | « Up-to-date equipment… reliability and performance », « competitive prices », « without a hitch », « leading venues » | ✗ vague | à remplacer par des faits |
 | Emoji 📍 📞 dans l'appel à l'action | ✗ contraire au ton demandé | à retirer |
 | Nouveaux faits utilisables : depuis début 2016 ; 30 à 40 événements par an ; lieux et clients autorisés | ✅ | propriétaire, 16/12 et 22/12 |

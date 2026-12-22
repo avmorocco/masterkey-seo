@@ -90,7 +90,7 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 
 ## Mise à jour du 21/12/2026 (passage autopilot)
 - Site sain (122/123 ; le seul écart est une page anti-robot de l'hébergeur sur http://, pas le site). Devis en étapes présent sur 4 pages, 3 essais sur 3. Aucune nouvelle page concurrente.
-- Search Console 13–19/12 : 8 clics, 348 impressions, position 24,2 (33,2 la semaine précédente). « location sono(risation) marrakech » en position 1 après la relecture de la page Sonorisation les 14-15/12.
+- Search Console 13–19/12 : 8 clics, 348 impressions, position 24,2 (33,2 la semaine précédente). « location sono(risation) marrakech » en position 1 après la relecture de la page Sonorisation les 14-15/12. **[Correction du 22/12 : faux signal, 1 affichage par requête, sur la page d'accueil et non sur la page Sonorisation. Voir search-console-2026-12-22.md]**
 - Actions proposées : demander l'indexation de /fr/location-av/, /av-hire/ et /fr/production-technique/ (propriétaire, interface GSC) ; méta description du guide LED (proposition du 20/12) ; avis Google.
 
 ## Décision du 22/12/2026 : DMC partenaires
@@ -101,3 +101,11 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [ ] **Mesure /fr/location-av/ et 301 services-evenementiels** (22/12/2026) : vers le 2-16/02/2027, familles « matériel événementiel marrakech », « location matériel audiovisuel », « matériel événementiel maroc » (base : seo/work/2026-12-22-location-av-fr/keyword-research.md).
 - [ ] **Mesure DJ** (section ajoutée le 22/12/2026 sur /wedding/ et /fr/mariages/) : vers le 2-16/02/2027, requêtes dj hire marrakech, dj mariage marrakech, wedding dj marrakech, dj mariage maroc.
 - [ ] **Mesure pages Casablanca** (22/12/2026) : vers le 2-16/02/2027, requêtes location événementiel casablanca, location de matériel événementiel casablanca, av hire casablanca.
+
+## Audit complet du 22/12/2026 (à valider par écrit, détail : seo/work/2026-12-22-audit-complet/index.md)
+- [ ] **P1** Remplir les 3 liens vides des pages FR (options du thème : `contact_url_fr`, et 2 liens de `pages_footer_fr`).
+- [ ] **P1 (propriétaire)** Demander à l'hébergeur d'activer le module LSCache.
+- [ ] **P1** Bloc « espace » du thème : remplacer `uniqid()` par un identifiant stable (un fichier CSS de 580 Ko créé à chaque visite).
+- [ ] **P1** Bandeau cookies en anglais sur les pages EN.
+- [ ] **P2** Nom et slogan envoyés à Google ; lien Contact des 4 guides ; `tel:` des pages contact ; liens vers la politique de cookies ; textes de l'accueil ; première image non différée ; descriptions de photos EN de /our-work/.
+- [ ] **Propriétaire** : confirmer les prestations MLA et les horaires de la fiche Google ; demander l'indexation des 10 pages listées, après la correction du bouton Contact.

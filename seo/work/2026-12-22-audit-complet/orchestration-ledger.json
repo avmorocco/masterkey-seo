@@ -1,0 +1,340 @@
+{
+  "ledger_version": "1.0.0",
+  "suite_version": "3.3.0",
+  "created_at": "2026-12-22T23:01:56Z",
+  "request": {
+    "summary": "Audit complet en lecture seule de www.masterkey.ma (FR + EN) : dire si tout est ok",
+    "mode": "broad",
+    "authorized_boundary": "Lecture seule : site, administration WordPress et Search Console consultes, aucune modification du site ; rapports ecrits dans le depot"
+  },
+  "overall_state": "completed",
+  "skills": [
+    {
+      "skill": "ai-search-research",
+      "state": "not-applicable",
+      "reason": "Aucune question sur les réponses d’IA dans la demande ; non mesuré",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-aeo",
+      "state": "completed",
+      "reason": "Résumés « En bref », questions-réponses, réponses directes",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-geo",
+      "state": "completed",
+      "reason": "Cohérence du nom, du slogan et de l’adresse entre site, données et fiche",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "ai-visibility-monitor",
+      "state": "not-applicable",
+      "reason": "Aucun relevé de citations IA demandé ; non mesuré",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo",
+      "state": "completed",
+      "reason": "Coordination, synthèse et verdict",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-action-plan",
+      "state": "completed",
+      "reason": "Corrections proposées avec preuve et responsable",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-agentic",
+      "state": "not-applicable",
+      "reason": "Aucun parcours d’agent IA à évaluer",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-architecture",
+      "state": "completed",
+      "reason": "Profondeur de clic, liens internes, liens vides",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-authority",
+      "state": "completed",
+      "reason": "Autorité Ahrefs de 14 domaines ; liste des liens non disponible",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-audit",
+      "state": "completed",
+      "reason": "Audit multi-volets, preuves et priorités",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md",
+        "seo/reports/verif-2026-12-22.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-commerce",
+      "state": "not-applicable",
+      "reason": "Pas de boutique en ligne",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-competitor-pages",
+      "state": "not-applicable",
+      "reason": "Aucune page comparative demandée",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-content",
+      "state": "completed",
+      "reason": "Titres, métas, H1, faits contre seo/context.md, textes à corriger",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-hreflang",
+      "state": "completed",
+      "reason": "Paires FR/EN réciproques sur 66 pages",
+      "evidence_refs": [
+        "seo/reports/verif-2026-12-22.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-images",
+      "state": "completed",
+      "reason": "336 fichiers, textes alternatifs, dimensions, première image différée",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-local",
+      "state": "completed",
+      "reason": "Fiche Google, avis, horaires, adresse, LocalBusiness",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-news-discover",
+      "state": "not-applicable",
+      "reason": "Le site n’est pas un média",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-page",
+      "state": "completed",
+      "reason": "18 affichages mobile et ordinateur, 6 pages Lighthouse",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-plan",
+      "state": "not-applicable",
+      "reason": "Ordre des corrections donné dans l’audit ; feuille de route existante dans seo/backlog.md",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-programmatic",
+      "state": "not-applicable",
+      "reason": "Pas de pages générées en série : pages de villes écrites à la main",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-research",
+      "state": "completed",
+      "reason": "Requêtes Search Console et relevé Google de 6 recherches",
+      "evidence_refs": [
+        "seo/search-console-2026-12-22.md",
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-performance",
+      "state": "completed",
+      "reason": "Search Console 28 et 7 jours, inspection de 66 URL, Lighthouse",
+      "evidence_refs": [
+        "seo/search-console-2026-12-22.md",
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-schema",
+      "state": "completed",
+      "reason": "JSON-LD valide ; nom, slogan et horaires à corriger",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-sitemap",
+      "state": "completed",
+      "reason": "66 URL, 0 erreur ; sitemap XML seulement",
+      "evidence_refs": [
+        "seo/reports/verif-2026-12-22.md",
+        "seo/search-console-2026-12-22.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-technical",
+      "state": "completed",
+      "reason": "Statuts, redirections, canonicals, robots, cache serveur, CSS",
+      "evidence_refs": [
+        "seo/reports/verif-2026-12-22.md",
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "seo-video",
+      "state": "completed",
+      "reason": "Lien vidéo MLA et galerie ; VideoObject absent",
+      "evidence_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "output_refs": [
+        "seo/work/2026-12-22-audit-complet/index.md"
+      ],
+      "blocker": null,
+      "owner_decision_ref": null
+    },
+    {
+      "skill": "optimise-seo",
+      "state": "not-applicable",
+      "reason": "Aucune modification autorisée : audit en lecture seule",
+      "evidence_refs": [],
+      "output_refs": [],
+      "blocker": null,
+      "owner_decision_ref": null
+    }
+  ],
+  "coverage_summary": "27 volets passés en revue : 18 contrôlés, 9 sans objet. Verdict : base saine, deux pannes à corriger en priorité (lien Contact FR, cache serveur).",
+  "limitations": [
+    "Procédures seo, seo-audit, seo-technical et seo-content lues en entier ; les autres volets ont été contrôlés directement, sans charger la procédure du spécialiste.",
+    "Constats réunis dans index.md, sans fichier seo-findings.json séparé.",
+    "Pas de données de vitesse réelles, de liste de liens entrants ni de mesure des réponses d’IA.",
+    "Un seul relevé Google et une seule mesure Lighthouse par page."
+  ]
+}

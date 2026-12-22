@@ -12,7 +12,7 @@ Pages : FR /fr/location-materiel-audiovisuel-casablanca/ (2148), EN /av-hire-cas
 |---|---|
 | Dell Technologies « Innovate with Data », Hyatt Regency Casablanca, 2026, production technique intégrale (LED, son, lumière, scène, régie, traduction, captation multicaméra, streaming), en présence du ministre Ryad Mezzour | propriétaire, 20/12 ; fiches 2427/2428 en ligne |
 | YouTube Arabia au Barceló, installation en 24 h | propriétaire, 03/12 |
-| « Nous répondons sous un jour » (déjà en ligne) | **non confirmé** : laissé tel quel en attendant votre réponse |
+| « Nous répondons sous un jour » (déjà en ligne) | ✅ confirmé par le propriétaire le 26/11 (seo/context.md) ; noté « non confirmé » par erreur, corrigé à l'audit du 22/12 |
 
 ## Avant / après (proposé)
 | Élément | Avant | Après |

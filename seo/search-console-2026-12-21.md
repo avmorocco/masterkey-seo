@@ -27,7 +27,7 @@ Propriété `https://www.masterkey.ma/`, recherche web. **Semaine étudiée : 13
 
 ## Requêtes
 **Qui montent :**
-- « **location sonorisation marrakech** » : **position 1**, 1 clic (45 en novembre). « location sono marrakech » : position 1 (32 à 42 auparavant). « sonorisation marrakech » : 8. C'est l'effet de la refonte Sonorisation du 03/12, que Google a réexplorée les 14 et 15/12.
+- « **location sonorisation marrakech** » : **position 1**, 1 clic (45 en novembre). « location sono marrakech » : position 1 (32 à 42 auparavant). « sonorisation marrakech » : 8. C'est l'effet de la refonte Sonorisation du 03/12, que Google a réexplorée les 14 et 15/12. **[Correction du 22/12 : faux signal, 1 affichage par requête, sur la page d'accueil et non sur la page Sonorisation. Voir search-console-2026-12-22.md]**
 - « location materiel evenementiel marrakech » : position 5 (61 en novembre). « gala event marrakech » : 7,4 (5 impressions).
 
 **Qui restent bas :**
