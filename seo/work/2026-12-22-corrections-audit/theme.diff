@@ -1,6 +1,6 @@
 diff -ru avant/footer.php apres/footer.php
---- avant/footer.php	2026-12-22 23:38:52.119354413 +0000
-+++ apres/footer.php	2026-12-22 23:38:52.127985809 +0000
+--- avant/footer.php
++++ apres/footer.php
 @@ -50,7 +50,7 @@
                          </div>
                      </div>
@@ -36,9 +36,9 @@ diff -ru avant/footer.php apres/footer.php
  <script id="mk-photo-protect-js">(function(){var s='.bloc-realisations,.fancybox__container';function img(e){return e.target&&e.target.tagName==='IMG'&&e.target.closest&&e.target.closest(s);}document.addEventListener('contextmenu',function(e){if(img(e))e.preventDefault();});document.addEventListener('dragstart',function(e){if(img(e))e.preventDefault();});})();</script>
  <div class="sticky-contact">
 diff -ru avant/functions.php apres/functions.php
---- avant/functions.php	2026-12-22 23:38:52.120782346 +0000
-+++ apres/functions.php	2026-12-22 23:38:52.129343653 +0000
-@@ -53,6 +53,26 @@
+--- avant/functions.php
++++ apres/functions.php
+@@ -53,6 +53,28 @@
  
   ));
  }
@@ -47,7 +47,9 @@ diff -ru avant/functions.php apres/functions.php
 +   Sans ce filtre, Polylang n'y montre que les pages d'une langue et chaque
 +   enregistrement efface les liens de l'autre (bouton Contact, pied de page). */
 +add_filter( 'acf/acf_get_posts/args', function ( $args ) {
-+	if ( is_admin() && ! isset( $args['lang'] ) ) {
++	$sur_options = ( isset( $_GET['page'] ) && 'site_options' === $_GET['page'] )   // affichage de la page
++		|| ( isset( $_POST['post_id'] ) && 'options' === $_POST['post_id'] );       // recherche dans ses listes
++	if ( is_admin() && $sur_options && ! isset( $args['lang'] ) ) {
 +		$args['lang'] = '';
 +	}
 +	return $args;
@@ -66,8 +68,8 @@ diff -ru avant/functions.php apres/functions.php
   * Sets up theme defaults and registers support for various WordPress features.
   *
 diff -ru avant/inc__image-alt.php apres/inc__image-alt.php
---- avant/inc__image-alt.php	2026-12-22 23:38:52.122118515 +0000
-+++ apres/inc__image-alt.php	2026-12-22 23:38:52.130644650 +0000
+--- avant/inc__image-alt.php
++++ apres/inc__image-alt.php
 @@ -52,6 +52,19 @@
      return $post;
  }, 10, 2);
@@ -88,9 +90,27 @@ diff -ru avant/inc__image-alt.php apres/inc__image-alt.php
  /* ---------------------------------------------------------------
     Display
     --------------------------------------------------------------- */
+@@ -91,6 +104,17 @@
+         : preg_replace('/^<img\b/', '<img ' . $attr, $tag, 1);
+ }, 20, 3);
+ 
++// Yoast structured data: caption of the main image in the language of the page
++add_filter('wpseo_schema_imageobject', function ($data) {
++    if (!mk_is_fr() || empty($data['caption'])) return $data;
++    $id = (int) get_post_thumbnail_id(get_queried_object_id());
++    if ($id && mk_alt_needs_swap(html_entity_decode($data['caption'], ENT_QUOTES), $id)) {
++        $alt = mk_alt($id);
++        if ($alt !== '') $data['caption'] = $alt;
++    }
++    return $data;
++});
++
+ /** For templates that only have an image URL (ACF fields returning a URL). */
+ function mk_alt_from_url($url, $fallback = '') {
+     $id = $url ? attachment_url_to_postid($url) : 0;
 diff -ru avant/single.php apres/single.php
---- avant/single.php	2026-12-22 23:38:52.123613990 +0000
-+++ apres/single.php	2026-12-22 23:38:52.132225065 +0000
+--- avant/single.php
++++ apres/single.php
 @@ -22,7 +22,7 @@
  					<div class="col-lg-8 ">
  						<div class="image-single-blog">
@@ -101,8 +121,8 @@ diff -ru avant/single.php apres/single.php
  						</div> 
  						<div class="content-single-article">
 diff -ru avant/template-parts__blocks__bloc-realisations.php apres/template-parts__blocks__bloc-realisations.php
---- avant/template-parts__blocks__bloc-realisations.php	2026-12-22 23:38:52.124942445 +0000
-+++ apres/template-parts__blocks__bloc-realisations.php	2026-12-22 23:38:52.133487937 +0000
+--- avant/template-parts__blocks__bloc-realisations.php
++++ apres/template-parts__blocks__bloc-realisations.php
 @@ -78,9 +78,12 @@
  
      <?php if ($use_folders) : ?>
@@ -119,8 +139,8 @@ diff -ru avant/template-parts__blocks__bloc-realisations.php apres/template-part
                  <span class="mk-real-folder-name"><?= esc_html($f['name']); ?></span>
                  <span class="mk-real-folder-count"><?php
 diff -ru avant/template-parts__blocks__bloc_espace.php apres/template-parts__blocks__bloc_espace.php
---- avant/template-parts__blocks__bloc_espace.php	2026-12-22 23:38:52.126366561 +0000
-+++ apres/template-parts__blocks__bloc_espace.php	2026-12-22 23:38:52.134763660 +0000
+--- avant/template-parts__blocks__bloc_espace.php
++++ apres/template-parts__blocks__bloc_espace.php
 @@ -1,7 +1,10 @@
  <?php
  $espace_desktop = get_field('space_desktop');

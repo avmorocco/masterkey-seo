@@ -6,7 +6,7 @@ Accord écrit du propriétaire, 22/12/2026 : « Oui corrige tout sur le site »,
 - [Contrôle des textes](content-review.md) : faits vérifiés, avant et après.
 - [Différences du thème](theme.diff) : 6 fichiers modifiés.
 - [Descriptions des photos](photos-descriptions.tsv) : 245 photos, anglais et français.
-- [Vérification complète après corrections](verif-apres.md).
+- [Vérification complète après corrections](verif-apres.md) : 0 échec, contrôle des liens vides compris.
 
 ## Ce qui a été corrigé
 | # audit | Correction | Où | Preuve en ligne |
@@ -42,7 +42,7 @@ Lighthouse mobile, réseau simulé, une mesure par page.
 Un écart de 1 à 3 points n'est pas significatif. La réponse du serveur reste lente (0,66 à 2,6 s) : c'est le cache LSCache, à activer par l'hébergeur.
 
 ## Cause des liens vides
-La page « Site Options » ne montrait que les pages d'une langue (filtre de Polylang). **Chaque enregistrement de cette page effaçait donc les liens français**, sans message. Le bouton Contact était déjà vide avant le lancement. Les 2 liens légaux, remplis fin novembre, ont probablement été effacés ainsi par un enregistrement plus récent, peut-être fait par Claude en décembre. Le filtre ajouté corrige ce comportement ; `migration/verify_launch.py` cherche maintenant les liens vides à chaque contrôle.
+La page « Site Options » ne montrait que les pages d'une langue (filtre de Polylang). **Chaque enregistrement de cette page effaçait donc les liens français**, sans message. Le bouton Contact était déjà vide avant le lancement. Les 2 liens légaux, remplis fin novembre, ont probablement été effacés ainsi par un enregistrement plus récent, peut-être fait par Claude en décembre. Le filtre ajouté, limité à cette page, corrige ce comportement ; `migration/verify_launch.py` cherche maintenant les liens vides à chaque contrôle.
 
 ## Pas corrigé, et pourquoi
 | Point | Raison |

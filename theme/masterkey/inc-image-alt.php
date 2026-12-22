@@ -104,6 +104,17 @@ add_filter('wp_content_img_tag', function ($tag, $context, $attachment_id) {
         : preg_replace('/^<img\b/', '<img ' . $attr, $tag, 1);
 }, 20, 3);
 
+// Yoast structured data: caption of the main image in the language of the page
+add_filter('wpseo_schema_imageobject', function ($data) {
+    if (!mk_is_fr() || empty($data['caption'])) return $data;
+    $id = (int) get_post_thumbnail_id(get_queried_object_id());
+    if ($id && mk_alt_needs_swap(html_entity_decode($data['caption'], ENT_QUOTES), $id)) {
+        $alt = mk_alt($id);
+        if ($alt !== '') $data['caption'] = $alt;
+    }
+    return $data;
+});
+
 /** For templates that only have an image URL (ACF fields returning a URL). */
 function mk_alt_from_url($url, $fallback = '') {
     $id = $url ? attachment_url_to_postid($url) : 0;
