@@ -23,4 +23,4 @@ Pour un dîner de gala à Marrakech, Master Key fournit toute la technique : son
 
 Place : à la fin du bloc « Our Corporate Event Technical Services » / « Nos Services Techniques pour Événements d'Entreprise », avant « How to Book ».
 
-Statut : **proposition, en attente de validation du propriétaire**.
+Statut : **en ligne le 22/12/2026** (accord « Mettre en ligne gala »), vérifié en ligne.
