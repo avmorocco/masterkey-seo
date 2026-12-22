@@ -102,10 +102,13 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [ ] **Mesure DJ** (section ajoutée le 22/12/2026 sur /wedding/ et /fr/mariages/) : vers le 2-16/02/2027, requêtes dj hire marrakech, dj mariage marrakech, wedding dj marrakech, dj mariage maroc.
 - [ ] **Mesure pages Casablanca** (22/12/2026) : vers le 2-16/02/2027, requêtes location événementiel casablanca, location de matériel événementiel casablanca, av hire casablanca.
 
-## Audit complet du 22/12/2026 (à valider par écrit, détail : seo/work/2026-12-22-audit-complet/index.md)
-- [ ] **P1** Remplir les 3 liens vides des pages FR (options du thème : `contact_url_fr`, et 2 liens de `pages_footer_fr`).
+## Audit complet du 22/12/2026 (corrigé le 22/12, accord « Oui corrige tout sur le site », détail : seo/work/2026-12-22-corrections-audit/index.md)
+- [x] **P1** Les 3 liens vides des pages FR, et la cause (Site Options n'affichait pas les pages FR).
 - [ ] **P1 (propriétaire)** Demander à l'hébergeur d'activer le module LSCache.
-- [ ] **P1** Bloc « espace » du thème : remplacer `uniqid()` par un identifiant stable (un fichier CSS de 580 Ko créé à chaque visite).
-- [ ] **P1** Bandeau cookies en anglais sur les pages EN.
-- [ ] **P2** Nom et slogan envoyés à Google ; lien Contact des 4 guides ; `tel:` des pages contact ; liens vers la politique de cookies ; textes de l'accueil ; première image non différée ; descriptions de photos EN de /our-work/.
-- [ ] **Propriétaire** : confirmer les prestations MLA et les horaires de la fiche Google ; demander l'indexation des 10 pages listées, après la correction du bouton Contact.
+- [x] **P1** Bloc « espace » : identifiant stable, le fichier CSS ne change plus à chaque visite.
+- [x] **P1** Bandeau cookies en anglais sur les pages EN.
+- [x] **P2** Nom et slogan envoyés à Google ; lien Contact des 4 guides ; `tel:` des pages contact ; liens vers la politique de cookies ; textes de l'accueil ; première image non différée ; 245 descriptions de photos EN de /our-work/.
+- [x] **P3** Fil d'Ariane FR, pied de page FR, catégorie « Guides », auteur des articles, niveaux de titres, « 50 invités ».
+- [ ] **Propriétaire** : confirmer les prestations MLA et les horaires de la fiche Google ; demander l'indexation des 10 pages listées dans l'audit (bouton Contact réparé).
+- [ ] Après confirmation des horaires et de l'adresse : compléter `LocalBusiness` (horaires, position GPS).
+- [ ] À proposer : /fr/mariages/ dit « les services… les plus complets », formule non prouvée.

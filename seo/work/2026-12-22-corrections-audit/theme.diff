@@ -1,0 +1,135 @@
+diff -ru avant/footer.php apres/footer.php
+--- avant/footer.php	2026-12-22 23:38:52.119354413 +0000
++++ apres/footer.php	2026-12-22 23:38:52.127985809 +0000
+@@ -50,7 +50,7 @@
+                         </div>
+                     </div>
+                     <div class="col-lg-4 col-md-6">
+-                        <p class="title-item-footer"><?php esc_html_e( 'Company', 'masterkey' ); ?></p>
++                        <p class="title-item-footer"><?= (pll_current_language() === 'fr') ? 'Entreprise' : 'Company'; ?></p>
+                         <div class="content-item-footer">
+                             <?php if($menu_footer) : foreach ($menu_footer as $item_footer ) {  ?>
+                                 <span><a href="<?php echo $item_footer['url_page']; ?>"><?php echo $item_footer['nom_page']; ?></a>
+@@ -59,7 +59,7 @@
+                         </div>
+                     </div>
+                     <div class="col-lg-4 col-md-12">
+-                        <p class="title-item-footer"><?php esc_html_e( 'Social', 'masterkey' ); ?></p>
++                        <p class="title-item-footer"><?= (pll_current_language() === 'fr') ? 'Réseaux sociaux' : 'Social'; ?></p>
+                         <div class="socials-footer">
+                             <ul>
+                                 <?php if($instagram_url){ ?>
+@@ -80,13 +80,13 @@
+                         <p><?= $adress ?><br />
+                             <a href="<?= $phone1_footer_url; ?>"><?= $phone1_footer; ?></a>
+                         </p>
+-                        <div class="copyright">© <?php esc_html_e( 'MASTERKEY ALL RIGHTS RESERVED', 'masterkey' ); ?></div>
++                        <div class="copyright">© <?= (pll_current_language() === 'fr') ? 'MASTER KEY AUDIOVISUAL · TOUS DROITS RÉSERVÉS' : 'MASTER KEY AUDIOVISUAL · ALL RIGHTS RESERVED'; ?></div>
+                     </div>
+                 </div>
+             </div>
+         </footer>
+ </div><!-- #page -->
+-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.masterkey.ma/#localbusiness","name":"Master Key Audiovisual","url":"https://www.masterkey.ma/","logo":"https://www.masterkey.ma/wp-content/uploads/2025/10/masterkey_logo.png","telephone":"+212661343689","email":"contact@masterkey.ma","address":{"@type":"PostalAddress","streetAddress":"35, Avenue Mly Abdellah","postalCode":"40000","addressLocality":"Marrakech","addressCountry":"MA"},"areaServed":["Marrakech","Casablanca","Rabat","Tanger","Agadir","Taghazout","Fès","Maroc"],"parentOrganization":{"@id":"https://www.masterkey.ma/#organization"},"sameAs":["https://share.google/97E5zExafSNeqjVKt","https://www.facebook.com/masterkeyevent","https://www.instagram.com/masterkey_av","https://www.linkedin.com/company/master-key-audiovisual/"]}</script>
++<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.masterkey.ma/#localbusiness","name":"Master Key Audiovisual","url":"https://www.masterkey.ma/","logo":"https://www.masterkey.ma/wp-content/uploads/2025/10/masterkey_logo.png","image":"https://www.masterkey.ma/wp-content/uploads/2026/11/conference-led-wall-speaker-marrakech.webp","telephone":"+212661343689","email":"contact@masterkey.ma","address":{"@type":"PostalAddress","streetAddress":"35, Avenue Mly Abdellah","postalCode":"40000","addressLocality":"Marrakech","addressCountry":"MA"},"areaServed":["Marrakech","Casablanca","Rabat","Tanger","Agadir","Taghazout","Fès","Maroc"],"parentOrganization":{"@id":"https://www.masterkey.ma/#organization"},"sameAs":["https://share.google/97E5zExafSNeqjVKt","https://www.facebook.com/masterkeyevent","https://www.instagram.com/masterkey_av","https://www.linkedin.com/company/master-key-audiovisual/"]}</script>
+ <style id="mk-photo-protect">.bloc-realisations img,.fancybox__container img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}</style>
+ <script id="mk-photo-protect-js">(function(){var s='.bloc-realisations,.fancybox__container';function img(e){return e.target&&e.target.tagName==='IMG'&&e.target.closest&&e.target.closest(s);}document.addEventListener('contextmenu',function(e){if(img(e))e.preventDefault();});document.addEventListener('dragstart',function(e){if(img(e))e.preventDefault();});})();</script>
+ <div class="sticky-contact">
+diff -ru avant/functions.php apres/functions.php
+--- avant/functions.php	2026-12-22 23:38:52.120782346 +0000
++++ apres/functions.php	2026-12-22 23:38:52.129343653 +0000
+@@ -53,6 +53,26 @@
+ 
+  ));
+ }
++
++/* MK-OPTIONS-LANGUES : la page « Site Options » contient des liens FR et EN.
++   Sans ce filtre, Polylang n'y montre que les pages d'une langue et chaque
++   enregistrement efface les liens de l'autre (bouton Contact, pied de page). */
++add_filter( 'acf/acf_get_posts/args', function ( $args ) {
++	if ( is_admin() && ! isset( $args['lang'] ) ) {
++		$args['lang'] = '';
++	}
++	return $args;
++} );
++
++/* MK-AUTEUR-ARTICLES : les articles sont signés « Master Key Audiovisual ».
++   Yoast déclarait cet auteur comme une personne ; c'est l'entreprise. */
++add_filter( 'wpseo_schema_article', function ( $data ) {
++	if ( ! empty( $data['publisher'] ) ) {
++		$data['author'] = $data['publisher'];
++	}
++	return $data;
++} );
++add_filter( 'wpseo_schema_needs_author', '__return_false' );
+ /**
+  * Sets up theme defaults and registers support for various WordPress features.
+  *
+diff -ru avant/inc__image-alt.php apres/inc__image-alt.php
+--- avant/inc__image-alt.php	2026-12-22 23:38:52.122118515 +0000
++++ apres/inc__image-alt.php	2026-12-22 23:38:52.130644650 +0000
+@@ -52,6 +52,19 @@
+     return $post;
+ }, 10, 2);
+ 
++/** REST: `meta._mk_alt_fr` on /wp/v2/media, to check and fill the French alt texts in batches. */
++add_action('init', function () {
++    register_post_meta('attachment', MK_ALT_FR_KEY, [
++        'type' => 'string',
++        'single' => true,
++        'show_in_rest' => true,
++        'sanitize_callback' => 'sanitize_text_field',
++        'auth_callback' => function ($allowed, $meta_key, $post_id) {
++            return current_user_can('edit_post', $post_id);
++        },
++    ]);
++});
++
+ /* ---------------------------------------------------------------
+    Display
+    --------------------------------------------------------------- */
+diff -ru avant/single.php apres/single.php
+--- avant/single.php	2026-12-22 23:38:52.123613990 +0000
++++ apres/single.php	2026-12-22 23:38:52.132225065 +0000
+@@ -22,7 +22,7 @@
+ 					<div class="col-lg-8 ">
+ 						<div class="image-single-blog">
+ 							<div class="ratio ratio-16x9">
+-								<img class="img-fluid" src="<?php the_post_thumbnail_url(); ?>" alt="<?php the_title(); ?>" />
++								<img class="img-fluid" src="<?php the_post_thumbnail_url(); ?>" alt="<?php the_title(); ?>" fetchpriority="high" data-no-lazy="1" />
+ 							</div> 
+ 						</div> 
+ 						<div class="content-single-article">
+diff -ru avant/template-parts__blocks__bloc-realisations.php apres/template-parts__blocks__bloc-realisations.php
+--- avant/template-parts__blocks__bloc-realisations.php	2026-12-22 23:38:52.124942445 +0000
++++ apres/template-parts__blocks__bloc-realisations.php	2026-12-22 23:38:52.133487937 +0000
+@@ -78,9 +78,12 @@
+ 
+     <?php if ($use_folders) : ?>
+     <div class="mk-real-folders">
+-        <?php foreach ($folders as $fslug => $f) : ?>
++        <?php $mk_first = true; foreach ($folders as $fslug => $f) :
++            // the first cover is the largest element at the top of the page: no lazy loading
++            $mk_load = $mk_first ? ['loading' => 'eager', 'fetchpriority' => 'high', 'data-no-lazy' => '1'] : ['loading' => 'lazy'];
++            if ($f['cover']) $mk_first = false; ?>
+         <button type="button" class="mk-real-folder<?= $f['count'] ? '' : ' is-empty'; ?>" data-folder="<?= esc_attr($fslug); ?>" data-name="<?= esc_attr($f['name']); ?>">
+-            <span class="mk-real-folder-cover"><?php if ($f['cover']) echo wp_get_attachment_image($f['cover'], 'large', false, ['loading' => 'lazy', 'alt' => '', 'sizes' => '(min-width: 1200px) 400px, (min-width: 768px) 50vw, 100vw']); ?></span>
++            <span class="mk-real-folder-cover"><?php if ($f['cover']) echo wp_get_attachment_image($f['cover'], 'large', false, $mk_load + ['alt' => '', 'sizes' => '(min-width: 1200px) 400px, (min-width: 768px) 50vw, 100vw']); ?></span>
+             <span class="mk-real-folder-label">
+                 <span class="mk-real-folder-name"><?= esc_html($f['name']); ?></span>
+                 <span class="mk-real-folder-count"><?php
+diff -ru avant/template-parts__blocks__bloc_espace.php apres/template-parts__blocks__bloc_espace.php
+--- avant/template-parts__blocks__bloc_espace.php	2026-12-22 23:38:52.126366561 +0000
++++ apres/template-parts__blocks__bloc_espace.php	2026-12-22 23:38:52.134763660 +0000
+@@ -1,7 +1,10 @@
+ <?php
+ $espace_desktop = get_field('space_desktop');
+ $espace_mobile = get_field('space_mobile');
+-$id_personnalise = 'bloc-espace-' . uniqid(); // Génère un ID unique pour chaque utilisation du bloc
++// Numéro d'ordre dans la page : unique dans la page et identique à chaque visite.
++// (uniqid() changeait le CSS à chaque visite et créait un nouveau fichier CSS dans le cache.)
++$GLOBALS['mk_espace_n'] = ($GLOBALS['mk_espace_n'] ?? 0) + 1;
++$id_personnalise = 'bloc-espace-' . $GLOBALS['mk_espace_n'];
+ 
+ // Condition pour afficher le bloc espace uniquement si les espaces existent
+ if($espace_desktop && $espace_mobile): ?>

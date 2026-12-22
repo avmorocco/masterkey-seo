@@ -78,9 +78,12 @@ $use_folders = $show_filters;
 
     <?php if ($use_folders) : ?>
     <div class="mk-real-folders">
-        <?php foreach ($folders as $fslug => $f) : ?>
+        <?php $mk_first = true; foreach ($folders as $fslug => $f) :
+            // the first cover is the largest element at the top of the page: no lazy loading
+            $mk_load = $mk_first ? ['loading' => 'eager', 'fetchpriority' => 'high', 'data-no-lazy' => '1'] : ['loading' => 'lazy'];
+            if ($f['cover']) $mk_first = false; ?>
         <button type="button" class="mk-real-folder<?= $f['count'] ? '' : ' is-empty'; ?>" data-folder="<?= esc_attr($fslug); ?>" data-name="<?= esc_attr($f['name']); ?>">
-            <span class="mk-real-folder-cover"><?php if ($f['cover']) echo wp_get_attachment_image($f['cover'], 'large', false, ['loading' => 'lazy', 'alt' => '', 'sizes' => '(min-width: 1200px) 400px, (min-width: 768px) 50vw, 100vw']); ?></span>
+            <span class="mk-real-folder-cover"><?php if ($f['cover']) echo wp_get_attachment_image($f['cover'], 'large', false, $mk_load + ['alt' => '', 'sizes' => '(min-width: 1200px) 400px, (min-width: 768px) 50vw, 100vw']); ?></span>
             <span class="mk-real-folder-label">
                 <span class="mk-real-folder-name"><?= esc_html($f['name']); ?></span>
                 <span class="mk-real-folder-count"><?php
@@ -114,11 +117,19 @@ $use_folders = $show_filters;
             $cat_names = implode(' · ', wp_list_pluck($terms, 'name'));
             $meta = implode(' · ', array_filter([$ville, $annee]));
             $gallery = 'real-' . $pid;
+            $video_id  = (int) get_post_meta($pid, 'video', true); // optional MP4, opened first in the lightbox
+            $video_url = $video_id ? wp_get_attachment_url($video_id) : '';
+            $video_type = $video_url ? 'html5video' : '';
+            $yt = trim((string) get_post_meta($pid, 'video_youtube', true)); // optional YouTube link, takes priority
+            if ($yt && preg_match('~(?:youtu\.be/|[?&]v=|/embed/|/shorts/)([A-Za-z0-9_-]{11})~', $yt, $ytm)) {
+                $video_url  = 'https://www.youtube.com/watch?v=' . $ytm[1];
+                $video_type = 'youtube';
+            }
         ?>
         <article class="mk-real-card" data-cat="<?= esc_attr($cat_slugs); ?>">
-            <a class="mk-real-media" href="<?= esc_url(wp_get_attachment_image_url($photos[0], 'large')); ?>"
+            <a class="mk-real-media" href="<?= esc_url($video_url ?: wp_get_attachment_image_url($photos[0], 'large')); ?>"<?= $video_type ? ' data-type="' . esc_attr($video_type) . '"' : ''; ?>
                data-fancybox="<?= esc_attr($gallery); ?>" data-caption="<?= esc_attr(trim($title . ($meta ? ' — ' . $meta : ''))); ?>"
-               aria-label="<?= esc_attr(($is_fr ? 'Voir les photos : ' : 'View photos: ') . $title); ?>">
+               aria-label="<?= esc_attr(($video_url ? ($is_fr ? 'Voir la vidéo et les photos : ' : 'Watch the video and photos: ') : ($is_fr ? 'Voir les photos : ' : 'View photos: ')) . $title); ?>">
                 <span class="mk-real-slides">
                     <?php foreach ($photos as $n => $img_id) :
                         echo wp_get_attachment_image($img_id, 'large', false, [
@@ -132,9 +143,10 @@ $use_folders = $show_filters;
                 <?php if (count($photos) > 1) : ?>
                 <span class="mk-real-count" aria-hidden="true"><?= count($photos); ?> <?= $is_fr ? 'photos' : 'photos'; ?></span>
                 <?php endif; ?>
+                <?php if ($video_url) : ?><span class="mk-real-play" aria-hidden="true">&#9654; <?= $is_fr ? 'Vidéo' : 'Video'; ?></span><?php endif; ?>
             </a>
             <?php // the other photos of the gallery, for the lightbox only
-            foreach (array_slice($photos, 1) as $img_id) : ?>
+            foreach (($video_url ? $photos : array_slice($photos, 1)) as $img_id) : ?>
             <a href="<?= esc_url(wp_get_attachment_image_url($img_id, 'large')); ?>" data-fancybox="<?= esc_attr($gallery); ?>"
                data-caption="<?= esc_attr(trim($title . ($meta ? ' — ' . $meta : ''))); ?>" hidden></a>
             <?php endforeach; ?>
@@ -143,8 +155,8 @@ $use_folders = $show_filters;
                 <?php if ($cat_names) : ?><span class="mk-real-cat"><?= esc_html($cat_names); ?></span><?php endif; ?>
                 <h3 class="mk-real-title"><?= esc_html($title); ?></h3>
                 <?php if ($meta) : ?><p class="mk-real-meta"><?= esc_html($meta); ?></p><?php endif; ?>
-                <?php $desc = has_excerpt($pid) ? wp_strip_all_tags(get_the_excerpt($pid)) : '';
-                if ($desc) : ?><p class="mk-real-desc"><?= esc_html($desc); ?></p><?php endif; ?>
+                <?php $desc = has_excerpt($pid) ? trim(get_post_field('post_excerpt', $pid)) : ''; // links allowed (press mentions)
+                if ($desc) : ?><p class="mk-real-desc"><?= wp_kses($desc, ['a' => ['href' => [], 'target' => [], 'rel' => []]]); ?></p><?php endif; ?>
             </div>
         </article>
         <?php endforeach; ?>

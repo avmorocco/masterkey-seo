@@ -18,7 +18,11 @@
 | **Redirections** | Extension Redirection (Outils → Redirection) : 16 règles actives + règle `/preprod/*`. Redirection HTTPS faite par le serveur LiteSpeed (réglage Webuzo) | Tables `wp_redirection_*`. Côté serveur, réglage Webuzo et `public_html/.htaccess` | 301 vérifiés le 26/11 |
 | **Formulaire de devis** | Contact Form 7. Formulaire choisi par page dans le champ ACF « Select Form Contact » (876 EN / 1044 FR) | Méta ACF par page | Constaté lors de la création des pages |
 | **Menus, pied de page, coordonnées** | Apparence → Menus (« Menu header », « Menu header FR »). Site Options (ACF) : adresse, téléphone, réseaux sociaux | Options ACF et menus en base | Lus le 26/11 |
-| **Suivi** | GTM4WP (`GTM-54GQG99`). Vérification Search Console dans Yoast → Connexions au site (affichée sur l'accueil) | Options des extensions | `GTM-54GQG99` dans le code |
+| **Site Options : piège des langues** | La page contient les liens FR et EN (bouton Contact, pied de page). Avant le 22/12/2026, elle n'affichait pas les pages FR et **chaque enregistrement effaçait leurs liens**. Un filtre corrige cela. Avant d'enregistrer cette page, vérifier que les 4 services FR y sont affichés | `functions.php`, bloc `MK-OPTIONS-LANGUES` | Testé le 22/12/2026 |
+| **Descriptions des photos (alt)** | Médiathèque : « Texte alternatif » = **anglais**, « Texte alternatif (FR) » = français. Remplir les deux à chaque ajout de photo | `inc/image-alt.php`, méta `_mk_alt_fr`, lisible et modifiable par l'API : `/wp/v2/media/<id>`, `meta._mk_alt_fr` | 245 photos complétées le 22/12/2026 |
+| **Nom et slogan envoyés à Google** | Nom : Yoast → Réglages essentiels du site. Slogan : Réglages → Général, traduction FR dans Langues → Traductions | Options `wpseo_titles`, `blogdescription`, chaînes Polylang | Données `WebSite` |
+| **Textes du bandeau cookies** | Source en français dans Complianz, anglais dans Langues → Traductions (groupe complianz) | Chaînes Polylang | Testé le 22/12/2026 |
+| **Suivi** | GTM4WP (`GTM-KH28W392`, relu en ligne le 22/12/2026). Vérification Search Console dans Yoast → Connexions au site (affichée sur l'accueil) | Options des extensions | `GTM-KH28W392` dans le code |
 | **Cache** | LiteSpeed Cache (à vider après chaque modification) | Extension + serveur LiteSpeed | Actif |
 
 ## Comment ajouter une page « à la manière du site »
