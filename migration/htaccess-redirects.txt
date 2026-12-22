@@ -7,7 +7,7 @@ RewriteCond %{HTTP_HOST} !^www\.masterkey\.ma$ [NC]
 RewriteRule ^(.*)$ https://www.masterkey.ma/$1 [R=301,L]
 # Old URLs -> new URLs (one hop each)
 RewriteRule ^fr/organisateur-de-mariage/?$ https://www.masterkey.ma/fr/mariages/ [R=301,L]
-RewriteRule ^fr/services-evenementiels/?$ https://www.masterkey.ma/fr/production-technique/ [R=301,L]
+RewriteRule ^fr/services-evenementiels/?$ https://www.masterkey.ma/fr/location-av/ [R=301,L]
 RewriteRule ^fr/production-devenements/?$ https://www.masterkey.ma/fr/production-technique/ [R=301,L]
 RewriteRule ^fr/contactez-nous/?$ https://www.masterkey.ma/fr/contact/ [R=301,L]
 RewriteRule ^fr/organisation-congres/?$ https://www.masterkey.ma/fr/conferences/ [R=301,L]

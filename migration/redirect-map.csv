@@ -1,6 +1,6 @@
 old_path,new_path,action,match,note
 /fr/organisateur-de-mariage/,/fr/mariages/,301,partial,Intent shift: organisateur de mariage -> production technique mariage
-/fr/services-evenementiels/,/fr/production-technique/,301,partial,Services hub has no equivalent; closest service page
+/fr/services-evenementiels/,/fr/location-av/,301,partial,Changed 22/12/2026 (owner approval): rental intent (location matériel événementiel) -> /fr/location-av/
 /fr/production-devenements/,/fr/production-technique/,301,strong,Event production
 /fr/dmc-marrakech-maroc/,/fr/production-technique/,301,owner,DMC not offered (owner 26/11): page trashed and redirected
 /fr/contactez-nous/,/fr/contact/,301,strong,Contact page
