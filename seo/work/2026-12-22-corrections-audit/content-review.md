@@ -12,6 +12,7 @@
 | À Marrakech depuis 2016 | propriétaire, 26/11 et 16/12 | confirmé, séparé du chiffre ci-dessus |
 | Techniciens sur place | context.md, pages de services | confirmé |
 | Son, lumière, écrans LED, scène | context.md, liste des services | confirmé |
+| MLA Convention 2026 : mur LED, scène, pupitre, son et lumière fournis par Master Key (/our-work/, /fr/nos-realisations/, /corporate-event/, /fr/corporate/) | propriétaire, 24/12 | confirmé, 4 pages relues en ligne le 24/12 |
 | « référence », « leading », « industry-leading », « les meilleurs ingénieurs » | aucune | retiré |
 | « mariage intime de 50 invités » | contraire à « 100 à 10 000 » (propriétaire, 26/11) | retiré |
 
@@ -48,4 +49,3 @@ Les nouveaux H2 reprennent des mots déjà présents dans le paragraphe qui les 
 
 ## À décider plus tard
 - /fr/mariages/ dit encore « les services de production technique pour mariages les plus complets » : formule non prouvée, absente de l'audit, laissée en place.
-- Prestations de la MLA Convention : à confirmer par le propriétaire.

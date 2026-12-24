@@ -113,11 +113,11 @@ Ensuite : /fr/location-ecran-led-marrakech/ (27/11), /led-screen-rental-marrakec
 1. **Liens vides FR** : absents de mes contrôles du lundi. `migration/verify_launch.py` les cherche maintenant sur toutes les pages.
 2. **« Location sonorisation marrakech en position 1 »** (rapport du 21/12) : faux signal. C'était 1 affichage, et sur la page d'accueil, pas sur la page Sonorisation. Le relevé du 22/12 ne montre pas le site dans les 10 premiers.
 3. **« Réponse sous un jour »** : annoncé « non confirmé » le 22/12, alors que le propriétaire l'avait confirmé le 26/11.
-4. **MLA Convention 2026** : mur LED incurvé, scène, pupitre, sonorisation et éclairage ont été déduits des photos, puis notés « confirmés ». À confirmer par le propriétaire.
+4. **MLA Convention 2026** : mur LED incurvé, scène, pupitre, sonorisation et éclairage ont été déduits des photos, puis notés « confirmés ». À confirmer par le propriétaire. **Confirmé le 24/12/2026.**
 5. **« 30 à 40 événements par an depuis 2016 »** : le propriétaire a confirmé 30 à 40 par an, et 2016 comme début, pas les deux ensemble.
 
 ## Questions au propriétaire
-1. MLA Convention : Master Key a-t-il bien fourni le mur LED incurvé, la scène, le pupitre, le son et l'éclairage ?
+1. MLA Convention : Master Key a-t-il bien fourni le mur LED incurvé, la scène, le pupitre, le son et l'éclairage ? **Oui (24/12/2026).**
 2. Les horaires de la fiche Google sont-ils exacts ? Si oui, ils peuvent être ajoutés aux données du site.
 
 ## Non mesuré

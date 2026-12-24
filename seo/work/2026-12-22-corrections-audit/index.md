@@ -51,7 +51,7 @@ La page « Site Options » ne montrait que les pages d'une langue (filtre de Pol
 | Horaires et position GPS dans `LocalBusiness` | Le propriétaire doit confirmer les horaires et l'adresse (« Rue » ou « Avenue ») |
 | Données `VideoObject` | Date de mise en ligne des vidéos inconnue ; ces vidéos ne sont pas le contenu principal de leur page |
 | En-têtes de sécurité | Réglage de l'hébergeur, sans effet mesuré sur le référencement |
-| Prestations de la MLA Convention | À confirmer par le propriétaire |
+| Prestations de la MLA Convention | Rien à corriger : confirmées par le propriétaire le 24/12/2026 (mur LED, scène, pupitre, son, lumière) |
 
 ## Retour arrière
 - Thème : appliquer [theme.diff](theme.diff) à l'envers (Apparence → Éditeur de thème, ou FTP).

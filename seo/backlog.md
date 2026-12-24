@@ -109,6 +109,7 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [x] **P1** Bandeau cookies en anglais sur les pages EN.
 - [x] **P2** Nom et slogan envoyés à Google ; lien Contact des 4 guides ; `tel:` des pages contact ; liens vers la politique de cookies ; textes de l'accueil ; première image non différée ; 245 descriptions de photos EN de /our-work/.
 - [x] **P3** Fil d'Ariane FR, pied de page FR, catégorie « Guides », auteur des articles, niveaux de titres, « 50 invités ».
-- [ ] **Propriétaire** : confirmer les prestations MLA et les horaires de la fiche Google ; demander l'indexation des 10 pages listées dans l'audit (bouton Contact réparé).
+- [x] **MLA Convention** : mur LED, scène, pupitre, son et lumière confirmés par le propriétaire le 24/12/2026. Texte en ligne exact, rien à changer.
+- [ ] **Propriétaire** : confirmer les horaires de la fiche Google ; demander l'indexation des 10 pages listées dans l'audit (bouton Contact réparé).
 - [ ] Après confirmation des horaires et de l'adresse : compléter `LocalBusiness` (horaires, position GPS).
 - [ ] À proposer : /fr/mariages/ dit « les services… les plus complets », formule non prouvée.
