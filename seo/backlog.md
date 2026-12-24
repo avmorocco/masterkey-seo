@@ -60,7 +60,7 @@ Exports Search Console (Performances → Requêtes et Pages, 3 et 12 mois) ; nom
 ## Mise à jour du 30/11/2026
 - Captation et streaming : les pages existent depuis le 27/11 (`/fr/captation-video-streaming/`, `/video-capture-live-streaming/`) et sont **au menu depuis le 30/11**. L'action n° 10 « page dédiée à créer » est close.
 - Page principale Location AV renforcée le 30/11 (piste leadership « location matériel audiovisuel / événementiel Marrakech »). Suite : liste réelle du matériel (propriétaire), avis Google, annuaires.
-- En attente du propriétaire : horaires (LocalBusiness), interventions à Agadir ou Taghazout (page ville), droits des photos de la traduction simultanée.
+- En attente du propriétaire : horaires ✅ (24/12), interventions à Agadir ou Taghazout (page ville), droits des photos de la traduction simultanée.
 
 ## Mise à jour du 03/12/2026 (passage manuel)
 - Fait : traduction simultanée avec réalisation réelle (Oil & Gas Summit), marques du parc, page Casablanca, menu Zones, 3 réalisations ajoutées (M&I, R & H, Oil & Gas).
@@ -76,7 +76,7 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 ## Mise à jour du 07/12/2026 (passage autopilot)
 - Site sain (123/123), aucun problème retenu. masterkeyevent.com : premier relevé de sitemap (30 URL).
 - Nouvelle piste contre masterkeyevent.com : page **« Régie technique / location de régie »** (FR/EN). Prestation confirmée le 27/11 ; le concurrent a « location-regie-marrakech » et « technical-show-control-marrakech ». À passer par seo-research et seo-content.
-- Toujours en attente : avis Google, horaires (LocalBusiness), droits des photos de la traduction simultanée, export GSC du 10/12.
+- Toujours en attente : avis Google, horaires ✅ (24/12), droits des photos de la traduction simultanée, export GSC du 10/12.
 
 ## Mise à jour du 14/12/2026 (passage autopilot)
 - Site sain (123/123), aucun problème retenu ; aucune nouvelle page concurrente (masterkeyevent.com inchangé).
@@ -110,6 +110,7 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [x] **P2** Nom et slogan envoyés à Google ; lien Contact des 4 guides ; `tel:` des pages contact ; liens vers la politique de cookies ; textes de l'accueil ; première image non différée ; 245 descriptions de photos EN de /our-work/.
 - [x] **P3** Fil d'Ariane FR, pied de page FR, catégorie « Guides », auteur des articles, niveaux de titres, « 50 invités ».
 - [x] **MLA Convention** : mur LED, scène, pupitre, son et lumière confirmés par le propriétaire le 24/12/2026. Texte en ligne exact, rien à changer.
-- [ ] **Propriétaire** : confirmer les horaires de la fiche Google ; demander l'indexation des 10 pages listées dans l'audit (bouton Contact réparé).
-- [ ] Après confirmation des horaires et de l'adresse : compléter `LocalBusiness` (horaires, position GPS).
+- [x] **Horaires** confirmés par le propriétaire et mis en ligne le 24/12/2026 (pages contact et `LocalBusiness`, détail : seo/work/2026-12-24-horaires/index.md).
+- [ ] **Propriétaire** : demander l'indexation des 10 pages listées dans l'audit (bouton Contact réparé).
+- [ ] Après accord sur l'adresse (« Rue » ou « Avenue ») : ajouter la position GPS à `LocalBusiness`.
 - [ ] À proposer : /fr/mariages/ dit « les services… les plus complets », formule non prouvée.

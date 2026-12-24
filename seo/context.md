@@ -102,7 +102,7 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 | 8 | Peut-on citer aussi **Four Seasons, Palais Namaskar, Beldi Country Club, Selman** ? | Ils figuraient sur l'ancien site |
 | 9 | **Captation et streaming, matériel informatique :** prestations réelles et régulières ? | Citées sans page dédiée ; utile pour le générateur de brief (étape 19 du guide) |
 | 10 | **Prix :** publier des fourchettes indicatives, ou rester sur devis uniquement ? | Les acheteurs comparent souvent sur ce point |
-| 11 | **Langues parlées** par l'équipe (FR, EN, AR, autres ?), **horaires**, WhatsApp sur le même numéro ? | Infos de contact et données locales |
+| 11 | **Langues parlées** par l'équipe (FR, EN, AR, autres ?) ; horaires ✅ confirmés le 24/12 (voir fin du fichier) ; WhatsApp ✅ même numéro | Infos de contact et données locales |
 | 12 | **Année de création** (11 ans → vers 2015 ?) et raison sociale | Données Organization / LocalBusiness |
 | 13 | **Mode de livraison** pour seo-autopilot : je prépare et vous validez avant publication, ou je publie directement les petites corrections ? | Ligne « Ship mode » ci-dessus |
 
@@ -146,3 +146,4 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 > **Réalisation fournie par le propriétaire le 22/12** : **MLA Convention 2026** à l'**Es Saadi Marrakech Resort** (Marrakech, 2026), avec gala ; 9 photos et vidéo. **Confirmé le 24/12 (propriétaire, « MLA tout fourni »)** : Master Key a fourni le **mur LED, la scène, le pupitre, le son et la lumière**. Visible sur les photos : plénières, dîner « The Golden Globe Awards », mur LED incurvé, groupe live, lyres et gobos. Le groupe live n'est pas présenté comme fourni par Master Key. Vidéo YouTube : https://youtu.be/9yDx_bcmp-M. Première référence de gala citable.
 
 > **Précisions de l'audit du 22/12** : « camp du désert » s'appuie sur une vraie réalisation, l'after party au **Scarabeo Camp, Agafay** (réalisation 2015 EN / 2016 FR). « 30 à 40 événements par an » et « à Marrakech depuis 2016 » sont deux faits confirmés séparément : ne pas écrire « 30 à 40 par an depuis 2016 ».
+> **Confirmé le 24/12 (propriétaire)** : **horaires lundi-vendredi 9 h-17 h, samedi 9 h-12 h**, identiques à la fiche Google. Affichés sur /fr/contact/ et /contact-us/ et dans les données `LocalBusiness`. Dimanche, jours fériés et Ramadan : non précisés.
