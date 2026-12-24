@@ -11,6 +11,13 @@ Langue de travail et des rapports : **français**. Propriétaire : Master Key Au
 - **Photos de réalisations (propriétaire, 20/12/2026)** : **logo original Master Key en blanc, en bas à gauche, sur un cartouche flouté** (script `migration/watermark_logo_master_key.py`, logo du site `masterkey_logo.png`), WebP 1600 px. Remplace le texte « MASTER KEY AV » centré (03/12, « j'aime pas comment tu le mets ») pour toutes les nouvelles photos. Le logo reste hors des zones des badges des cartes (« Vidéo » en haut à gauche, « N photos » en bas à droite).
 - Crawl limité : une requête toutes les 2 à 3 secondes, user-agent navigateur.
 
+## Où chercher (pour lire le moins possible)
+- Ce dépôt ne contient pas le site : www.masterkey.ma est sous WordPress. Rien n'est publié depuis ici, mais **le dépôt GitHub est public** : aucune donnée client ni note confidentielle.
+- `seo/context.md` : faits confirmés. `seo/backlog.md` : priorités. `seo/log.md` est long : lire seulement la fin (`tail -c 6000 seo/log.md`).
+- `seo/work/<date>-<sujet>/` : détail et preuves de chaque intervention. `seo/reports/` : rapports.
+- `content/` : contenus et journal des modifications. `theme/masterkey/` : code ajouté au thème WordPress. `migration/` : redirections, contrôles, filigrane des photos.
+- `raw/` (41 Mo), `seo/competitors/`, `action-plan/`, `post-launch/` : archives. Ne pas les parcourir en entier ; chercher un mot précis avec grep.
+
 ## Passage hebdomadaire (lundi)
 1. **Santé du site** : `python3 migration/verify_launch.py --mode live --report seo/reports/verif-AAAA-MM-JJ.md` (redirections, pages, canonicals, hreflang, sitemap, GTM `GTM-KH28W392`). Vérifier aussi : bannière Complianz présente, bouton WhatsApp `https://wa.me/212661343689`, lien `tel:+212661343689`, archives .zip absentes (404), devis en étapes présent (« Étape 1 sur 6 » sur /fr/contact/ et /contact-us/, code entre les marqueurs MK-DEVIS-ETAPES de main.js et main.min.css, source : theme/masterkey/mk-devis-etapes.js). Ne jamais envoyer le formulaire lors des contrôles.
 2. **Concurrents** : relire les sitemaps listés dans `seo/competitors/list.md`, comparer aux instantanés de `seo/competitors/`, noter les nouvelles pages.
