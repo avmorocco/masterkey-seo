@@ -113,4 +113,4 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [x] **Horaires** confirmés par le propriétaire et mis en ligne le 24/12/2026 (pages contact et `LocalBusiness`, détail : seo/work/2026-12-24-horaires/index.md).
 - [ ] **Propriétaire** : demander l'indexation des 10 pages listées dans l'audit (bouton Contact réparé).
 - [ ] Après accord sur l'adresse (« Rue » ou « Avenue ») : ajouter la position GPS à `LocalBusiness`.
-- [ ] À proposer : /fr/mariages/ dit « les services… les plus complets », formule non prouvée.
+- [x] /fr/mariages/ : « les services… les plus complets », formule non prouvée, retirée le 25/12/2026 (accord « Corriger page mariages »).

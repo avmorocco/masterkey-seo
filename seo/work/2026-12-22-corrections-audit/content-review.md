@@ -48,4 +48,7 @@ Les nouveaux H2 reprennent des mots déjà présents dans le paragraphe qui les 
 245 descriptions anglaises traduites une par une du français existant, sans ajout de lieu, client ou matériel. Cinq photos au vocabulaire ambigu ont été regardées (2569, 2530, 2521, 2693, 2667). Liste : [photos-descriptions.tsv](photos-descriptions.tsv).
 
 ## À décider plus tard
-- /fr/mariages/ dit encore « les services de production technique pour mariages les plus complets » : formule non prouvée, absente de l'audit, laissée en place.
+- Rien en attente. La dernière formule non prouvée a été corrigée le 25/12/2026 (accord « Corriger page mariages »), sur /fr/mariages/ (1535) :
+  - Avant : « Depuis 2016, Master Key Audiovisual offre les services de production technique pour mariages les plus complets à Marrakech, Agadir et dans tout le Maroc. »
+  - Après : « Depuis 2016, Master Key Audiovisual assure la production technique de mariages à Marrakech, Agadir et dans tout le Maroc. »
+  - Contrôle : seule cette phrase a changé (titre, méta, H1, H2, liens, images et hreflang identiques). La formule n'existait sur aucune autre des 66 pages. Retour arrière : révision WordPress précédente de la page 1535.
