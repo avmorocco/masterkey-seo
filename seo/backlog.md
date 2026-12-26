@@ -42,7 +42,7 @@
 |---|---|---|---|---|
 | 4 | ✅ FAIT 27/11 : Retirer et rediriger les 6 articles de 2020 repris de tiers (C1) | DMC / incentives | 20 min | Votre accord + coup d'œil à Search Console |
 | 5 | Page **Traduction simultanée** (EN/FR) | « traduction simultanée Marrakech » (gap) | 1 h | Confirmation de la prestation (§8 Q3) |
-| 6 | « Our Work » : grille et 23 fiches projet FR/EN, **accord de mise en ligne donné le 26/12**, extension 1.1.0 prête (seo/work/2026-12-26-our-work/index.md) | Toutes (preuve avant devis) | Fait, sauf l'envoi du ZIP | Envoi et activation de l'extension dans WordPress par le propriétaire |
+| 6 | « Our Work » : grille et 23 fiches projet FR/EN, **en ligne depuis le 26/12** (seo/work/2026-12-26-our-work/index.md) | Toutes (preuve avant devis) | Fait | Relecture des textes par le propriétaire pour ouvrir les fiches à Google |
 | 7 | Retitrer les articles « production technique » pour lever le conflit avec `/technical-event-production/` et `/fr/production-technique/` | « technical event production Morocco » | 15 min | — |
 | 8 | Page comparative « Écran LED ou vidéoprojecteur ? » (étape 18) | « écran LED ou vidéoprojecteur conférence » | 1 h | Caractéristiques confirmées |
 | 9 | Générateur de brief AV (étape 19) | Outil, aimant à devis | 2–3 h | Votre validation |
@@ -116,8 +116,12 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [x] /fr/mariages/ : « les services… les plus complets », formule non prouvée, retirée le 25/12/2026 (accord « Corriger page mariages »).
 - [x] **Délai de réponse** : « sous un jour » devient « sous un jour ouvré » le 26/12/2026 (« Pas le dimanche ») sur 46 pages, le formulaire de devis et 2 descriptions Google. Détail : seo/work/2026-12-26-jour-ouvre/index.md.
 
-## Nouvelle page « Our Work » (accord du 26/12/2026, en attente de l'envoi du ZIP)
-- [ ] **Propriétaire** : envoyer et activer `masterkey-our-work.zip` (version 1.1.0) dans WordPress. L'activation met tout en ligne.
+## Nouvelle page « Our Work » (en ligne depuis le 26/12/2026)
+- [x] Mise en ligne de la grille et des 46 fiches (extension `masterkey-our-work` 1.1.0), contrôlées en ligne sans problème.
+- [ ] **Propriétaire** : dire quelles fiches ouvrir à Google (case « Texte relu »).
+- [ ] **Propriétaire** : liste de ses modifications (photos, textes, projets, présentation).
 - [ ] **Propriétaire** : années et ville manquantes, prestations de Balderton (liste : seo/work/2026-12-26-our-work/content-review.md).
-- [ ] Après mise en ligne : relire les 48 pages, ouvrir à Google les fiches relues, mesurer après 4 à 6 semaines.
-- [ ] En-tête du site : de 1200 à 1249 px de large, le menu français passe sur le logo ; de 1250 à 1273 px, la page défile de côté. Correction incluse dans l'extension 1.1.0, à contrôler en ligne après l'activation.
+- [ ] **Mesure** : vers le 25/01-8/02/2027, impressions de /our-work/ et des fiches ouvertes, et position des pages de services (elles ne doivent pas baisser).
+- [x] En-tête du site : de 1200 à 1249 px de large, le menu français passait sur le logo ; de 1250 à 1273 px, la page défilait de côté. Corrigé le 26/12 par l'extension 1.1.0.
+- [x] Pages d'accueil : défilement de côté de 994 à 1200 px (carrousel d'articles). Corrigé le 26/12 dans le style du thème.
+- [x] /corporate-event/ : article en double devant « The Golden Globe Awards ». Corrigé le 26/12.

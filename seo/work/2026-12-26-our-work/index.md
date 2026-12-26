@@ -1,6 +1,6 @@
 # Nouvelle page « Our Work » : grille et fiches projet (26/12/2026)
 
-**État (26/12) : accord de mise en ligne donné par le propriétaire (« METTEZ TOUT EN LIGNE »). La version 1.1.0 est prête et testée, le site n'est pas encore modifié.** Reste l'envoi du ZIP dans WordPress, que seul le propriétaire peut faire (voir Installation).
+**État : EN LIGNE depuis le 26/12/2026 (vers 13 h 50 UTC), version 1.1.0.** Accord du propriétaire : « METTEZ TOUT EN LIGNE », puis « réglez les défauts ». Les fiches restent cachées de Google tant que le propriétaire n'a pas approuvé leur texte.
 
 **Demande :** « Tout préparer ensemble » (grille et fiches projet) à partir de la maquette validée, puis « METTEZ TOUT EN LIGNE ».
 
@@ -32,9 +32,9 @@ Adresses des fiches : `/our-work/<projet>/` et `/fr/nos-realisations/<projet>/`.
 - Menu du haut corrigé entre 1200 et 1299 px de large, sur toutes les pages (voir plus bas).
 - Arrivée par un ancien lien (`/our-work/#weddings`) : la grille reste juste sous l'en-tête, même si sa hauteur change pendant le chargement.
 
-## Installation (par le propriétaire)
+## Installation
 
-L'accès WordPress de Claude ne fonctionne pas (erreur 401), et l'envoi d'un ZIP n'est possible que depuis l'administration.
+Faite le 26/12 depuis l'administration WordPress. Pour installer une prochaine version :
 
 1. Extensions → Ajouter → Téléverser une extension → `masterkey-our-work.zip` → Installer maintenant.
 2. « Activer l'extension » : la nouvelle page est en ligne en français et en anglais. Le cache LiteSpeed est vidé automatiquement et les réglages s'ouvrent.
@@ -51,7 +51,18 @@ zip -qrX masterkey-our-work.zip masterkey-our-work
 - Bouton « Remettre l'ancienne page » au même endroit, ou désactiver l'extension. Effet immédiat, l'ancienne page n'a jamais été touchée.
 - Les fiches redeviennent alors introuvables (404), comme avant. Si Google en a déjà indexé, elles sortiront de l'index d'elles-mêmes.
 
-## Contrôles (copie locale du site, 26/12)
+## Contrôles en ligne (26/12, après l'activation)
+
+| Contrôle | Résultat |
+|---|---|
+| 2 grilles et 46 fiches : ouverture, photos (528), un seul H1, langue, liens FR-EN, fiches en noindex et hors sitemap | 0 problème |
+| Titres, descriptions Google et H1 des deux grilles | inchangés |
+| Navigateur, ordinateur 1440 px et téléphone 390 px, FR et EN : filtres, photos, photo agrandie, anciens liens, erreurs de script, fichiers manquants | 40 contrôles, 0 échec |
+| Menu du haut sur /, /fr/ et /fr/contact/, 8 largeurs de 1200 à 1440 px | jamais sur le logo |
+| Bouton vidéo de deux fiches (MLA, Dell Innovate), ordinateur et téléphone : le bon lecteur s'ouvre, rien n'est chargé depuis YouTube avant le clic | conforme |
+| 66 pages du site, 7 largeurs de 320 à 1440 px : défilement de côté, scripts, fichiers manquants | un défaut sur / et /fr/, corrigé (voir plus bas) |
+
+## Contrôles avant la mise en ligne (copie locale)
 
 | Contrôle | Résultat |
 |---|---|
@@ -69,7 +80,7 @@ zip -qrX masterkey-our-work.zip masterkey-our-work
 
 Poids des photos : 1 174 Ko au premier écran sur téléphone, 1 908 Ko pour toute la grille. L'ancienne page n'en charge que 463 Ko au premier écran : la nouvelle page **n'est pas plus légère** au départ. Son code HTML l'est (70 Ko contre 366 Ko).
 
-**Limite :** la copie locale utilise ACF gratuit au lieu d'ACF Pro, LiteSpeed Cache 7.9.4 au lieu de 7.9.3, un thème reconstitué à partir des pages publiques, et n'a pas Complianz. Le vrai site doit donc être contrôlé juste après l'activation.
+**Limite :** la copie locale utilise ACF gratuit au lieu d'ACF Pro, LiteSpeed Cache 7.9.4 au lieu de 7.9.3, un thème reconstitué à partir des pages publiques, et n'a pas Complianz. Le vrai site a donc été contrôlé juste après l'activation.
 
 ## Défaut du menu trouvé sur le site actuel (corrigé dans la version 1.1.0)
 Sur toutes les pages, l'en-tête a deux défauts à certaines largeurs d'écran, mesurés le 26/12 sur /fr/nos-realisations/ :
@@ -78,6 +89,13 @@ Sur toutes les pages, l'en-tête a deux défauts à certaines largeurs d'écran,
 
 La correction est un petit style ajouté par l'extension quand la nouvelle page est en ligne. Elle disparaît si l'ancienne page est remise.
 
-## À faire après la mise en ligne
-- Relire en ligne les 2 grilles et les 46 fiches : `controle-en-ligne.py` (titres, photos, Google, menu) et `controle-navigateur.js` (filtres, photos agrandies, téléphone et ordinateur), puis `migration/verify_launch.py`.
+## Autres défauts corrigés le 26/12 (« réglez les défauts »)
+| Page | Défaut | Correction | Retour arrière |
+|---|---|---|---|
+| / et /fr/ | De 994 à 1200 px de large, le carrousel d'articles dépassait de 5 à 20 px et la page défilait de côté | Règle ajoutée à la fin de `assets/css/main.min.css` du thème, entre les repères MK-CARROUSEL-ARTICLES (source : `theme/masterkey/mk-carrousel-articles.css`) | Supprimer le bloc, vider le cache LiteSpeed |
+| /corporate-event/ (1531) | « the “The Golden Globe Awards” gala dinner » (article en double) | « “The Golden Globe Awards”, the gala dinner » | Remettre l'ancienne phrase |
+
+## À faire ensuite
+- Ouvrir à Google les fiches dont le propriétaire a approuvé le texte (case « Texte relu »). À proposer d'abord : Dell Innovate with Data, MLA Convention, Big Dogs, Oil & Gas Summit, Rhea & Guntash.
+- Pour refaire les contrôles : `controle-en-ligne.py` (titres, photos, Google, menu) et `controle-navigateur.js` (filtres, photos agrandies, téléphone et ordinateur).
 - Mesurer après 4 à 6 semaines : impressions de /our-work/ et des fiches approuvées, et position des pages de services (elles ne doivent pas baisser).

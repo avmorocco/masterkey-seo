@@ -1,0 +1,5 @@
+/* Correction du carrousel d'articles des pages d'accueil (/ et /fr/), en ligne depuis le 26/12/2026.
+   Ajoutee a la fin de assets/css/main.min.css du theme, entre les reperes MK-CARROUSEL-ARTICLES.
+   Avant : marge de -35 px entre 994 et 1200 px de large, la page defilait de cote de 5 a 20 px.
+   Retour arriere : supprimer ce bloc, puis vider le cache LiteSpeed. */
+@media(min-width:994px) and (max-width:1200px){.bloc-latest-posts .slider-blogs{margin:0 -15px;padding:0 15px}}
