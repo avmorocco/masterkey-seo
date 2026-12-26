@@ -42,7 +42,7 @@
 |---|---|---|---|---|
 | 4 | ✅ FAIT 27/11 : Retirer et rediriger les 6 articles de 2020 repris de tiers (C1) | DMC / incentives | 20 min | Votre accord + coup d'œil à Search Console |
 | 5 | Page **Traduction simultanée** (EN/FR) | « traduction simultanée Marrakech » (gap) | 1 h | Confirmation de la prestation (§8 Q3) |
-| 6 | « Our Work » : 3 à 6 études de cas | Toutes (preuve avant devis) | 1–2 h | Vos projets et autorisations (§8 Q7) |
+| 6 | « Our Work » : grille et 23 fiches projet FR/EN, **prêtes et testées hors ligne le 26/12** (seo/work/2026-12-26-our-work/index.md) | Toutes (preuve avant devis) | Fait, sauf mise en ligne | Votre accord et l'installation de l'extension |
 | 7 | Retitrer les articles « production technique » pour lever le conflit avec `/technical-event-production/` et `/fr/production-technique/` | « technical event production Morocco » | 15 min | — |
 | 8 | Page comparative « Écran LED ou vidéoprojecteur ? » (étape 18) | « écran LED ou vidéoprojecteur conférence » | 1 h | Caractéristiques confirmées |
 | 9 | Générateur de brief AV (étape 19) | Outil, aimant à devis | 2–3 h | Votre validation |
@@ -115,3 +115,9 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [ ] Après accord sur l'adresse (« Rue » ou « Avenue ») : ajouter la position GPS à `LocalBusiness`.
 - [x] /fr/mariages/ : « les services… les plus complets », formule non prouvée, retirée le 25/12/2026 (accord « Corriger page mariages »).
 - [x] **Délai de réponse** : « sous un jour » devient « sous un jour ouvré » le 26/12/2026 (« Pas le dimanche ») sur 46 pages, le formulaire de devis et 2 descriptions Google. Détail : seo/work/2026-12-26-jour-ouvre/index.md.
+
+## Nouvelle page « Our Work » (préparée le 26/12/2026, pas en ligne)
+- [ ] **Propriétaire** : regarder l'aperçu, puis installer l'extension en mode essai et décider de la mise en ligne.
+- [ ] **Propriétaire** : années et ville manquantes, prestations de Balderton (liste : seo/work/2026-12-26-our-work/content-review.md).
+- [ ] Après mise en ligne : relire les 48 pages, ouvrir à Google les fiches relues, mesurer après 4 à 6 semaines.
+- [ ] **P2** En-tête du site : de 1200 à 1249 px de large, le menu français passe sur le logo ; de 1250 à 1273 px, la page défile de côté. Défaut présent sur toutes les pages, correction CSS à proposer.
