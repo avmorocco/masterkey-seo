@@ -16,8 +16,13 @@
 
   // Les filtres se placent juste sous l'en-tête du site, quelle que soit sa hauteur.
   var header = document.querySelector('.main-wrapper > header') || document.querySelector('header');
+  var under = 0;
   function measure() {
-    root.style.setProperty('--mkow-top', (header && getComputedStyle(header).position === 'sticky' ? header.offsetHeight : 0) + 'px');
+    var before = under;
+    under = header && getComputedStyle(header).position === 'sticky' ? header.offsetHeight : 0;
+    root.style.setProperty('--mkow-top', under + 'px');
+    // L'en-tête change de hauteur pendant le chargement (logo, polices) : la grille reste juste dessous.
+    if (before && before !== under && Math.abs(work.getBoundingClientRect().top - before) < 2) jump();
   }
   measure();
   if (header && 'ResizeObserver' in window) new ResizeObserver(measure).observe(header);

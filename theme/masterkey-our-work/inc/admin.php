@@ -1,12 +1,24 @@
 <?php
 /**
- * Réglages : mode essai / mise en ligne, et champs facultatifs de la fiche projet.
+ * Réglages : en ligne ou mode essai, noms de clients, textes relus, et champs facultatifs de la fiche projet.
  */
 
 defined('ABSPATH') || exit;
 
 add_action('admin_menu', function () {
     add_submenu_page('edit.php?post_type=realisation', 'Nouvelle page Our Work', 'Nouvelle page', 'manage_options', 'mkow', 'mkow_admin_page');
+});
+
+// Après l'activation (ou le remplacement de la version 1.0), ouvre directement la page de réglages.
+add_action('admin_init', function () {
+    if (wp_doing_ajax() || $_SERVER['REQUEST_METHOD'] !== 'GET' || !current_user_can('manage_options')) return;
+    $first = get_option('mkow_version') === false;
+    if ($first) mkow_start();
+    if (!$first && !get_transient('mkow_bienvenue')) return;
+    delete_transient('mkow_bienvenue');
+    if (isset($_GET['activate-multi'])) return;
+    wp_safe_redirect(admin_url('edit.php?post_type=realisation&page=mkow'));
+    exit;
 });
 
 add_action('admin_post_mkow_switch', function () {
@@ -31,6 +43,7 @@ function mkow_admin_page() {
     $pages = mkow_data()['pages'];
     echo '<div class="wrap"><h1>Nouvelle page « Our Work / Nos réalisations »</h1>';
     if (isset($_GET['fait'])) echo '<div class="notice notice-success"><p>C’est enregistré.</p></div>';
+    if (!$live && mkow_missing()) echo '<div class="notice notice-warning"><p>La nouvelle page n’est pas passée en ligne toute seule. Il manque : ' . esc_html(implode(', ', mkow_missing())) . '.</p></div>';
     echo '<p style="font-size:15px"><strong>' . ($live ? 'En ligne : tous les visiteurs voient la nouvelle page.' : 'Mode essai : vous seul (administrateur ou éditeur connecté) voyez la nouvelle page. Les visiteurs voient toujours l’ancienne.') . '</strong></p>';
     echo '<p><a class="button" href="' . esc_url(get_permalink($pages['fr'])) . '">Voir la page en français</a> <a class="button" href="' . esc_url(get_permalink($pages['en'])) . '">Voir la page en anglais</a> <a class="button" href="' . esc_url(add_query_arg('ancienne', '1', get_permalink($pages['fr']))) . '">Revoir l’ancienne page</a></p>';
     echo '<form method="post" action="' . esc_url(admin_url('admin-post.php')) . '"><input type="hidden" name="action" value="mkow_switch"><input type="hidden" name="live" value="' . ($live ? '0' : '1') . '">';
