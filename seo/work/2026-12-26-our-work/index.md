@@ -60,6 +60,9 @@ zip -qrX masterkey-our-work.zip masterkey-our-work
 | Navigateur, ordinateur 1440 px et téléphone 390 px, FR et EN : filtres, photos, photo agrandie, anciens liens, erreurs de script, fichiers manquants | 40 contrôles, 0 échec |
 | Menu du haut sur /, /fr/ et /fr/contact/, 8 largeurs de 1200 à 1440 px | jamais sur le logo |
 | Bouton vidéo de deux fiches (MLA, Dell Innovate), ordinateur et téléphone : le bon lecteur s'ouvre, rien n'est chargé depuis YouTube avant le clic | conforme |
+| Stabilité de la mise en page (CLS) sur le vrai site, page défilée en entier | 0 sur téléphone, 0,0008 sur ordinateur |
+| Contrôle général du site (`migration/verify_launch.py`, rapport `seo/reports/verif-2026-12-26.md`) | 0 échec |
+| Devis en étapes, WhatsApp, téléphone et bannière cookies | présents |
 | 66 pages du site, 7 largeurs de 320 à 1440 px : défilement de côté, scripts, fichiers manquants | un défaut sur / et /fr/, corrigé (voir plus bas) |
 
 ## Contrôles avant la mise en ligne (copie locale)
