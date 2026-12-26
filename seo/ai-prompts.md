@@ -31,7 +31,7 @@
 | 25 | EN | LED screen or projector for a conference in Marrakech? | | | | | |
 
 ## Déjà relevé sans assistant IA (sources que ces assistants peuvent citer)
-- **Profil GigHeaven** (https://www.gigheaven.com/members/masterkey.html, vu via la recherche web du 26/11) : Master Key y est décrit comme orienté **mariages et événements privés**, avec des déplacements **dans le monde entier** et un délai de réponse moyen de **15 h**. C'est en décalage avec le site (B2B : agences, DMC, hôtels ; réponse sous un jour ; zone Maroc). **Page à clarifier :** le profil GigHeaven (par vous), et `/about-us/` côté site, qui doit dire clairement « prestataire technique B2B pour agences, DMC et hôtels au Maroc ».
+- **Profil GigHeaven** (https://www.gigheaven.com/members/masterkey.html, vu via la recherche web du 26/11) : Master Key y est décrit comme orienté **mariages et événements privés**, avec des déplacements **dans le monde entier** et un délai de réponse moyen de **15 h**. C'est en décalage avec le site (B2B : agences, DMC, hôtels ; réponse sous un jour ouvré ; zone Maroc). **Page à clarifier :** le profil GigHeaven (par vous), et `/about-us/` côté site, qui doit dire clairement « prestataire technique B2B pour agences, DMC et hôtels au Maroc ».
 - **Annuaires** (Kerix, Telecontact, annuaire-gratuit.ma) : ils dominent les résultats des requêtes du guide et nourrissent souvent les assistants. Une fiche Master Key cohérente (adresse unique, prestations) y est à créer ou à vérifier (étape 20).
 
 ## Comment tester vite (par vous)

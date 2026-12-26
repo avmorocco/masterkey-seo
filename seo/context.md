@@ -22,7 +22,7 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 | Adresse (pied de page) : **35, Avenue Mly Abdellah, 40000 Marrakech** | Pied de page de toutes les pages |
 | ~~Adresse « 2 arset bata »~~ → corrigée le 26/11 : **une seule adresse, 35, Avenue Mly Abdellah** | Confirmation du propriétaire ; pages contact corrigées |
 | Réseaux sociaux : facebook.com/masterkeyevent, instagram.com/masterkey_av, linkedin.com/company/master-key-audiovisual | Site Options (pied de page) ; schéma Organization `sameAs` |
-| **Délai de réponse : sous un jour** | Confirmation du propriétaire, 26/11/2026 ; affiché sur `/contact-us/` et `/fr/contact/` |
+| **Délai de réponse : sous un jour ouvré** (EN : « within one working day »). Pas de réponse le dimanche : ne plus écrire « sous un jour » ni « sous 24 h » pour une réponse ou un devis | Propriétaire : « sous un jour » le 26/11/2026, précisé le 26/12/2026 (« Pas le dimanche ») ; affiché sur 46 pages et dans le formulaire de devis |
 
 ## 2. Prestations (pages qui les portent)
 
@@ -112,7 +112,7 @@ Ship mode:     Pas de dépôt : modifications préparées dans l'administration 
 ## Sources
 - Site en ligne, relu le 26/11/2026 vers 21 h UTC : accueil, `/about-us/`, `/fr/a-propos/`, `/contact-us/`, `/our-work/` et les 13 pages de services EN.
 - Captures : `raw/postlaunch-2026-11-26/` (58 URL), `raw/crawl.json` (ancien site, matin du 26/11).
-- Confirmations du propriétaire dans la conversation du 26/11/2026 : lieux citables, 11 ans, pas de Crestron, réponse sous un jour.
+- Confirmations du propriétaire dans la conversation du 26/11/2026 : lieux citables, 11 ans, pas de Crestron, réponse sous un jour (précisé le 26/12/2026 : sous un jour ouvré).
 
 
 > **Confirmé le 27/11 :** **mobilier** : PAS de mobilier événementiel (mange-debout, chaises, salons) ; SEULEMENT **pupitres, podiums et fauteuils de conférence**. **DMC** : non proposé (option retirée des formulaires). **Traduction simultanée** : matériel en propre, pages /simultaneous-translation-equipment/ et /fr/traduction-simultanee/ en ligne. **Société** : Master Key Audiovisual SARL, capital 1 000 000 MAD, RC 133045, ICE 003223999000021 ; pas de déclaration CNDP à ce jour.

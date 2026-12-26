@@ -114,3 +114,4 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [ ] **Propriétaire** : demander l'indexation des 10 pages listées dans l'audit (bouton Contact réparé).
 - [ ] Après accord sur l'adresse (« Rue » ou « Avenue ») : ajouter la position GPS à `LocalBusiness`.
 - [x] /fr/mariages/ : « les services… les plus complets », formule non prouvée, retirée le 25/12/2026 (accord « Corriger page mariages »).
+- [x] **Délai de réponse** : « sous un jour » devient « sous un jour ouvré » le 26/12/2026 (« Pas le dimanche ») sur 46 pages, le formulaire de devis et 2 descriptions Google. Détail : seo/work/2026-12-26-jour-ouvre/index.md.

@@ -30,11 +30,11 @@
       ],
       labels: { besoin: 'Besoin', type: 'Événement', quand: 'Quand', invites: 'Invités', lieu: 'Lieu' },
       last: 'Dernière étape : où vous envoyer le devis ?',
-      lastHint: 'Nous répondons sous un jour, par téléphone ou WhatsApp.',
+      lastHint: 'Nous répondons sous un jour ouvré, par téléphone ou WhatsApp.',
       message: 'Votre demande (vous pouvez ajouter la date exacte, le lieu, des précisions)',
       back: '← Retour', step: 'Étape', of: 'sur', restart: 'Recommencer',
       head: 'Demande de devis :', sep: ' : ', wa: 'Envoyer aussi ma demande sur WhatsApp',
-      thanks: 'Merci, votre demande est envoyée. Nous vous répondons sous un jour.'
+      thanks: 'Merci, votre demande est envoyée. Nous vous répondons sous un jour ouvré.'
     },
     en: {
       steps: [
@@ -55,11 +55,11 @@
       ],
       labels: { besoin: 'Need', type: 'Event', quand: 'When', invites: 'Guests', lieu: 'Location' },
       last: 'Last step: where should we send your quote?',
-      lastHint: 'We reply within one day, by phone or WhatsApp.',
+      lastHint: 'We reply within one working day, by phone or WhatsApp.',
       message: 'Your request (add the exact date, venue or any detail)',
       back: '← Back', step: 'Step', of: 'of', restart: 'Start again',
       head: 'Quote request:', sep: ': ', wa: 'Also send my request on WhatsApp',
-      thanks: 'Thank you, your request has been sent. We reply within one day.'
+      thanks: 'Thank you, your request has been sent. We reply within one working day.'
     }
   };
   var WHATSAPP = '212661343689';

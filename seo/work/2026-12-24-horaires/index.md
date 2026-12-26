@@ -7,7 +7,8 @@
 |---|---|---|
 | Horaires | Lundi-vendredi 9 h-17 h, samedi 9 h-12 h | propriétaire, 24/12/2026 ; identiques à la fiche Google lue le 22/12 |
 | Adresse, téléphone, e-mail | inchangés | [context.md](../../context.md) |
-| Dimanche, jours fériés, Ramadan | non précisés, donc rien d'affiché | à demander si besoin |
+| Dimanche | pas de réponse aux demandes (26/12/2026), rien d'affiché dans les horaires | propriétaire |
+| Jours fériés, Ramadan | non précisés, donc rien d'affiché | à demander si besoin |
 
 ## Avant et après
 | Endroit | Avant | Après |
@@ -29,7 +30,7 @@ Modifier les trois endroits du tableau **et** la fiche Google, pour qu'ils reste
 
 ## Limites
 - La position GPS n'est pas ajoutée : l'adresse de la fiche Google (« Rue ») et celle du site (« Avenue ») sont à accorder d'abord.
-- Le site promet une réponse « sous un jour ». Une demande envoyée le samedi après-midi peut attendre le lundi : à vérifier avec le propriétaire.
+- Le site promet une réponse « sous un jour ». Une demande envoyée le samedi après-midi peut attendre le lundi : vérifié le 26/12/2026 (« Pas le dimanche »), la promesse est devenue « sous un jour ouvré » (seo/work/2026-12-26-jour-ouvre/index.md).
 - Google choisit seul d'afficher ou non ces horaires.
 
 ## Retour arrière
