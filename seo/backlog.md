@@ -125,3 +125,8 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [x] En-tête du site : de 1200 à 1249 px de large, le menu français passait sur le logo ; de 1250 à 1273 px, la page défilait de côté. Corrigé le 26/12 par l'extension 1.1.0.
 - [x] Pages d'accueil : défilement de côté de 994 à 1200 px (carrousel d'articles). Corrigé le 26/12 dans le style du thème.
 - [x] /corporate-event/ : article en double devant « The Golden Globe Awards ». Corrigé le 26/12.
+
+## Mise à jour du 28/12/2026 (passage autopilot)
+- Site sain (124/124), devis en étapes présent, aucun problème retenu. Pages Location AV relues par Google le 24/12 (demande d'indexation réussie).
+- Concurrent : Asimetrica publie « av-rental-cost-marrakech » (24/12). Piste : guide « ce qui fait le prix d'une location AV » **sans prix** (devis uniquement), vers le devis en étapes. Accord à obtenir.
+- À demander à l'indexation : /our-work/, /fr/nos-realisations/, /fr/contact/.
