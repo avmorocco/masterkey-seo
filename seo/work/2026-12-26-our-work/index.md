@@ -1,6 +1,6 @@
 # Nouvelle page « Our Work » : grille et fiches projet (26/12/2026)
 
-**État : EN LIGNE depuis le 26/12/2026 (vers 13 h 50 UTC), version 1.1.0.** Accord du propriétaire : « METTEZ TOUT EN LIGNE », puis « réglez les défauts ». Les fiches restent cachées de Google tant que le propriétaire n'a pas approuvé leur texte.
+**État : EN LIGNE depuis le 26/12/2026 (vers 13 h 50 UTC), version 1.1.0.** Version 1.2.0 prête le 29/12, à installer par le propriétaire. Accord du propriétaire : « METTEZ TOUT EN LIGNE », puis « réglez les défauts ». Les fiches restent cachées de Google tant que le propriétaire n'a pas approuvé leur texte.
 
 **Demande :** « Tout préparer ensemble » (grille et fiches projet) à partir de la maquette validée, puis « METTEZ TOUT EN LIGNE ».
 
@@ -32,13 +32,43 @@ Adresses des fiches : `/our-work/<projet>/` et `/fr/nos-realisations/<projet>/`.
 - Menu du haut corrigé entre 1200 et 1299 px de large, sur toutes les pages (voir plus bas).
 - Arrivée par un ancien lien (`/our-work/#weddings`) : la grille reste juste sous l'en-tête, même si sa hauteur change pendant le chargement.
 
+### Version 1.2.0 (29/12, « Oui » à « Voulez-vous que je prépare la mise à jour qui allège ces 66 pages ? »)
+- **Photo chargée pour rien retirée** : le thème demande la photo de bandeau (`mk-bg`) en priorité sur toute page qui a une photo mise en avant. Les 20 guides et les 46 fiches projet ne l'affichent pas : la demande y est retirée. Les pages de services l'affichent et la gardent.
+- **Photo de partage durable** pour l'accueil, Nos réalisations et Actualités (FR et EN) : rangée une seule fois dans le champ de Yoast, sauf si une photo y est déjà choisie. Elle résiste aux modifications de la page et reste modifiable : Yoast SEO → Apparence sur les réseaux sociaux.
+- Champ `mk_partage` (pages et guides) pour changer cette photo à la demande du propriétaire, sans nouvelle version. Invisible du public, réservé aux comptes qui peuvent modifier la page.
+- **Menu du haut** : il passait sous le logo pour une fenêtre de 1200 à 1203 px avec la barre de défilement visible.
+
+Code : `inc/site.php`, une ligne dans `inc/data.php`, une règle dans `masterkey-our-work.php`.
+
+| Essai sur la copie locale | Résultat |
+|---|---|
+| Remplacement de la 1.1.0 par l'écran de WordPress | mode en ligne, noms de clients et cases « Texte relu » conservés, aucune erreur PHP |
+| 71 pages comparées avant et après, ligne par ligne | photo en trop retirée des 5 guides et 46 fiches ; règle du menu ajoutée ; rien d'autre ne change |
+| Photo de partage après modification du texte, du titre, ou à la main dans l'éditeur | toujours la bonne, sur les 6 pages |
+| Photo déjà choisie dans Yoast, désactivation, installation neuve, Yoast désactivé | conforme |
+| Champ `mk_partage` sans code, ou avec un mauvais numéro | refusé (401, 400) |
+| Menu de 1185 à 1330 px, barre visible ou non, sur /fr/ et /fr/contact/ (vrai site, règle ajoutée dans le navigateur) | 4 largeurs en défaut avant, 0 après |
+| Filtres, photos agrandies, anciens liens, ordinateur et téléphone | 40 contrôles, 0 échec |
+
+Gain mesuré sur le vrai site, téléphone en 4G lente, 3 lectures par cas (valeur du milieu) :
+
+| Page | Photo en trop | Photo principale affichée, avant | après |
+|---|---|---|---|
+| Fiche MLA Convention (FR) | 32 Ko | 1,57 s | 1,39 s |
+| Guide des prix (EN) | 67 Ko | 2,74 s | 1,91 s |
+| Guide conférence (FR) | 58 Ko | 3,60 s | 3,24 s |
+
+**Après l'installation :** `python3 -I controle-1-2.py` (1 minute), puis `controle-1-2.py complet` (6 minutes). Le 29/12, avant l'installation, le contrôle court trouve bien 10 pages en trop sur 10 guides et fiches lus. Mettre ensuite à jour la ligne « Image de partage » de CLAUDE.md : relancer `partage.py` ne sera plus nécessaire.
+
+**Retour arrière :** réinstaller la 1.1.0 (`git archive 837638f theme/masterkey-our-work`). Les photos de partage restent dans Yoast.
+
 ## Installation
 
 Faite le 26/12 depuis l'administration WordPress. Pour installer une prochaine version :
 
 1. Extensions → Ajouter → Téléverser une extension → `masterkey-our-work.zip` → Installer maintenant.
 2. « Activer l'extension » : la nouvelle page est en ligne en français et en anglais. Le cache LiteSpeed est vidé automatiquement et les réglages s'ouvrent.
-3. Si la version 1.0.0 est déjà installée : « Remplacer l'actuelle par celle téléversée ». Elle passe en ligne à l'ouverture suivante de l'administration.
+3. Si une version est déjà installée : cliquer sur le bouton « Remplacer… ». Ne pas désactiver ni supprimer l'ancienne : la désactivation remet l'ancienne page.
 4. Cocher « Texte relu » pour les fiches à montrer à Google. Sans cette case, une fiche est visible par les visiteurs mais pas par Google.
 
 Refaire le ZIP depuis le dossier `theme/` :

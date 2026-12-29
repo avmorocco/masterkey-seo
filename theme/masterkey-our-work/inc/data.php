@@ -19,6 +19,8 @@ return [
     'hero'  => ['photo' => 2642, 'project' => ['en' => 2661, 'fr' => 2662]],
     'band'  => ['en' => 2373, 'fr' => 2374, 'photo' => 2580, 'link' => 'https://www.vogue.in/gallery/a-wedding-in-marrakech-shaped-by-fashion-music-and-a-lot-of-happy-accidents'],
     'phone' => ['tel:+212661343689', '+212 661 343 689'],
+    // Photo montrée quand on partage le lien : page => photo (accueil, Nos réalisations, Actualités)
+    'share' => [541 => 2833, 923 => 2833, 1302 => 2832, 1495 => 2832, 861 => 2831, 1052 => 2831],
 
     'filters' => [
         ['en' => 'mice', 'fr' => 'mice-fr', 'label' => ['en' => 'Conferences and corporate', 'fr' => 'Conférences et entreprises']],

@@ -5,7 +5,10 @@ python3 -I partage.py <dossier de sauvegarde> <numéro de page> [...]          m
 python3 -I partage.py <dossier de sauvegarde> --retirer <numéro de page> [...] revient à la situation d'avant
 Le code d'accès est ajouté par le réseau de la session. Peut être relancé.
 
-Pourquoi trois enregistrements dans une seule demande : Yoast note l'image de partage au moment où la page est enregistrée,
+Avec l'extension masterkey-our-work 1.2 ou plus : la photo est rangée dans le champ de Yoast (`mk_partage`) et résiste aux
+modifications de la page. Ce script ne sert alors qu'à changer une photo.
+
+Sans elle, trois enregistrements dans une seule demande : Yoast note l'image de partage au moment où la page est enregistrée,
 à partir de la photo mise en avant. Si cette photo reste sur la page, le thème la précharge pour chaque visiteur (120 à 144 Ko)
 sans l'afficher. Le lot la pose, fait relire la page par Yoast, puis la retire : seule l'image de partage change.
 Limite : une modification ultérieure de la page fait relire Yoast et remet l'image par défaut. Relancer alors ce script.
@@ -75,15 +78,18 @@ for i in ids:
     photo = 0 if remove else photos[PAGES[i]]
     if before['featured_media'] not in (0, photo) and not remove:
         sys.exit(f"ARRÊT : la page {i} a déjà une autre photo ({before['featured_media']})")
-    steps = [0] if remove else [photo, photo, 0]
-    batch = api('/batch/v1', {'validation': 'require-all-validate', 'requests': [
-        {'method': 'POST', 'path': f'/wp/v2/pages/{i}', 'body': {'featured_media': x}} for x in steps]})
-    if [x['status'] for x in batch['responses']] != [200] * len(steps):
-        sys.exit(f"ARRÊT page {i} : {json.dumps(batch)[:400]}")
+    if 'mk_partage' in before:
+        api(f'/wp/v2/pages/{i}', {'mk_partage': photo})
+    else:
+        steps = [0] if remove else [photo, photo, 0]
+        batch = api('/batch/v1', {'validation': 'require-all-validate', 'requests': [
+            {'method': 'POST', 'path': f'/wp/v2/pages/{i}', 'body': {'featured_media': x}} for x in steps]})
+        if [x['status'] for x in batch['responses']] != [200] * len(steps):
+            sys.exit(f"ARRÊT page {i} : {json.dumps(batch)[:400]}")
     after = api(f'/wp/v2/pages/{i}?context=edit&x={time.time()}')
     same = all(before[k] == after[k] for k in ('content', 'title', 'excerpt', 'slug', 'status', 'template', 'parent', 'menu_order', 'mk_langue', 'meta', 'author'))
     now = curl([], after['link'])
-    print('\n==', i, after['link'], '| photo', after['featured_media'], '| texte et réglages de la page identiques :', same, '| image de partage :', re.search(r'og:image" content="([^"]+)', now)[1].rsplit('/', 1)[1])
+    print('\n==', i, after['link'], '| photo rangée dans Yoast', after.get('mk_partage', 'non (extension avant 1.2)'), '| texte et réglages de la page identiques :', same, '| image de partage :', re.search(r'og:image" content="([^"]+)', now)[1].rsplit('/', 1)[1])
     for x in difflib.unified_diff(lines(public), lines(now), lineterm='', n=0):
         if x[:1] in '+-' and x[:3] not in ('+++', '---'):
             print('   ', x[:200])

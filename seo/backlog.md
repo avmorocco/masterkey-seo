@@ -137,7 +137,6 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [x] « Depuis 2016, nous équipons 30 à 40 événements par an » corrigé sur /fr/location-av/ et /av-hire/.
 - [ ] **Propriétaire** : demander à Google l'indexation de /fr/prix-location-audiovisuelle-marrakech/ et /av-hire-cost-marrakech/.
 - [ ] **Propriétaire (facultatif)** : l'acompte qui bloque la date vaut-il pour tous les services ? Le déplacement hors de Marrakech est-il compté en plus ?
-- [ ] Prochaine mise à jour de l'extension `masterkey-our-work` : ajouter `flex-wrap:nowrap` à la règle `mkow-entete` (menu français sous le logo pour une fenêtre de 1200 à 1203 px avec barre de défilement visible).
 - [ ] **Mesure** : du 26/01 au 23/02/2027 (impressions, clics, requêtes prix / coût / devis, arrivées sur le formulaire).
 - [x] Image de partage (WhatsApp, LinkedIn) de l'accueil, de Nos réalisations et d'Actualités, FR et EN : en ligne le 29/12/2026. À relancer après toute modification de ces six pages : seo/work/2026-12-29-video-9-points/partage.py
-- [ ] **Accord du propriétaire** : mise à jour de `masterkey-our-work` (photo préchargée pour rien sur 66 pages, image de partage durable, `flex-wrap`). Détail : seo/work/2026-12-29-video-9-points/index.md
+- [ ] **Installation par le propriétaire** : `masterkey-our-work` 1.2.0 (photo préchargée pour rien sur 66 pages, image de partage durable, menu sous le logo de 1200 à 1203 px). Prête et essayée le 29/12. Ensuite : seo/work/2026-12-26-our-work/controle-1-2.py, puis la ligne « Image de partage » de CLAUDE.md

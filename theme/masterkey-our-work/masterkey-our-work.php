@@ -2,24 +2,25 @@
 /**
  * Plugin Name:       Master Key : Our Work
  * Description:       Nouvelle page « Our Work / Nos réalisations » et une page par projet. L'activation la met en ligne, la désactivation remet l'ancienne page. Réglages dans le menu Réalisations → Nouvelle page.
- * Version:           1.1.0
+ * Version:           1.2.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Master Key Audiovisual
  *
- * Rien n'est modifié dans les pages, les photos ou le thème : l'ancienne page reste intacte et revient dès que
- * l'extension est repassée en mode essai ou désactivée.
+ * Rien n'est modifié dans les textes, les photos ou le thème : l'ancienne page reste intacte et revient dès que
+ * l'extension est repassée en mode essai ou désactivée. Seule écriture dans les pages : la photo de partage (inc/site.php).
  */
 
 defined('ABSPATH') || exit;
 
-define('MKOW_VERSION', '1.1.0');
+define('MKOW_VERSION', '1.2.0');
 define('MKOW_DIR', plugin_dir_path(__FILE__));
 define('MKOW_URL', plugin_dir_url(__FILE__));
 
 require MKOW_DIR . 'inc/project.php';
 require MKOW_DIR . 'inc/routes.php';
 require MKOW_DIR . 'inc/seo.php';
+require MKOW_DIR . 'inc/site.php';
 require MKOW_DIR . 'inc/admin.php';
 
 /** La nouvelle page est-elle en ligne ? Sinon elle est en mode essai. */
@@ -68,6 +69,7 @@ add_action('wp_head', function () {
     if (!mkow_is_live()) return;
     echo '<style id="mkow-entete">@media (min-width:1200px) and (max-width:1299px){'
         . '.main-wrapper>header .container{max-width:none;padding:0 24px}'
+        . '.main-wrapper>header .container>.row{flex-wrap:nowrap}'
         . '.main-wrapper>header .logo-header{flex:0 0 auto;width:auto}'
         . '.main-wrapper>header .logo-header+div{flex:1 1 0;width:auto}'
         . '.main-wrapper>header .content-header{gap:14px}'

@@ -38,7 +38,7 @@ Avant : / et /fr/ partageaient une photo en hauteur, coupée sur les logos des p
 ## Trouvé au passage : une photo chargée pour rien sur 66 pages
 Le thème précharge la photo de bandeau `mk-bg` en priorité haute sur toutes les pages qui ont une photo mise en avant. Sur 36 pages elle est affichée. Sur les 20 guides et les 46 fiches projet, elle est téléchargée sans être affichée : 39 à 114 Ko sur téléphone (74 Ko en médiane sur 6 photos mesurées), 144 Ko sur ordinateur pour le guide des prix. Ce code n'est pas dans ce dépôt.
 
-**Mise à jour proposée (extension `masterkey-our-work`, à installer par le propriétaire) :**
+**Mise à jour prête le 29/12 :** extension `masterkey-our-work` 1.2.0, à installer par le propriétaire. Essais et gain mesuré : [notes de l'extension](../2026-12-26-our-work/index.md). Contenu :
 1. ne plus précharger cette photo quand la page ne l'affiche pas ;
 2. enregistrer l'image de partage de façon durable, sans relancer le script ;
 3. `flex-wrap:nowrap` sur `mkow-entete` (déjà prévu).
