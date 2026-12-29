@@ -1,6 +1,6 @@
 # Guide « Prix d'une location audiovisuelle à Marrakech » (29/12/2026)
 
-**Statut : accord de mise en ligne reçu le 29/12 (« Tout mettre en ligne »). Extension prête et testée, à activer par le propriétaire.** L'accès à distance à WordPress est refusé, même problème que le 26/11 (migration/plan-migration.md, section 7) : la mise en ligne passe donc par une extension.
+**Statut : accord de mise en ligne reçu le 29/12 (« Tout mettre en ligne »).** Mise en ligne prévue par l'accès de Claude ([seo/work/2026-12-29-acces-claude/](../2026-12-29-acces-claude/index.md)) avec `publier.py`. Solution de secours si l'accès ne marche pas : l'extension ci-dessous.
 
 - Textes FR et EN (source unique) : [content/articles-2026-12-29-prix.js](../../../content/articles-2026-12-29-prix.js)
 - Aperçu privé (style réel du site, français et anglais) : lien donné au propriétaire dans la conversation
@@ -18,7 +18,10 @@
 
 Aucun prix n'est affiché : la règle « sur devis uniquement » ne change pas.
 
-## Mise en ligne par l'extension `masterkey-guide-prix` 1.0.0
+## Mise en ligne par l'accès de Claude
+`python3 -I publier.py https://www.masterkey.ma <dossier de sauvegarde> <copie locale de WordPress>` : photo, deux articles reliés, titres et descriptions Google, six liens, deux phrases. Les six pages sont sauvegardées avant. Le script peut être relancé, ce qui est fait n'est pas refait. Essayé en entier sur la copie locale.
+
+## Solution de secours : l'extension `masterkey-guide-prix` 1.0.0
 Code : [theme/masterkey-guide-prix/](../../../theme/masterkey-guide-prix/). ZIP : `node seo/work/2026-12-29-guide-prix/construire-extension.js <dossier>` (refait aussi `articles.json` depuis la source unique).
 
 À l'activation, une seule fois :
