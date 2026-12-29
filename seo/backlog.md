@@ -128,5 +128,13 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 
 ## Mise à jour du 28/12/2026 (passage autopilot)
 - Site sain (124/124), devis en étapes présent, aucun problème retenu. Pages Location AV relues par Google le 24/12 (demande d'indexation réussie).
-- Concurrent : Asimetrica publie « av-rental-cost-marrakech » (24/12). Piste : guide « ce qui fait le prix d'une location AV » **sans prix** (devis uniquement), vers le devis en étapes. Accord à obtenir.
+- Concurrent : Asimetrica publie « av-rental-cost-marrakech » (24/12). Réponse : guide « ce qui fait le prix d'une location AV » **sans prix** (devis uniquement), vers le devis en étapes. Préparé le 29/12, voir ci-dessous.
 - À demander à l'indexation : /our-work/, /fr/nos-realisations/, /fr/contact/.
+
+## Guide « Prix d'une location audiovisuelle à Marrakech » (préparé le 29/12/2026, pas en ligne)
+- [x] Recherche, textes FR et EN, image à la une et aperçu privé (accord « Préparer le guide »). Détail : seo/work/2026-12-29-guide-prix/index.md.
+- [ ] **Accord du propriétaire** : mettre en ligne les deux articles et les 6 liens vers eux (pages Location, Contact et guides « Choisir son prestataire »).
+- [ ] **Accord du propriétaire** : corriger « Depuis 2016, nous équipons 30 à 40 événements par an » sur /fr/location-av/ et /av-hire/ (deux faits confirmés séparément, à ne pas réunir).
+- [ ] **Propriétaire (facultatif)** : l'acompte qui bloque la date vaut-il pour tous les services ? Le déplacement hors de Marrakech est-il compté en plus ?
+- [ ] Prochaine mise à jour de l'extension `masterkey-our-work` : ajouter `flex-wrap:nowrap` à la règle `mkow-entete` (menu français sous le logo pour une fenêtre de 1200 à 1203 px avec barre de défilement visible).
+- [ ] **Mesure** : 4 à 8 semaines après la mise en ligne (impressions, clics, requêtes prix / coût / devis, arrivées sur le formulaire).
