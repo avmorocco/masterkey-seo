@@ -131,7 +131,7 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - Concurrent : Asimetrica publie « av-rental-cost-marrakech » (24/12). Réponse : guide « ce qui fait le prix d'une location AV » **sans prix** (devis uniquement), vers le devis en étapes. Préparé le 29/12, voir ci-dessous.
 - À demander à l'indexation : /our-work/, /fr/nos-realisations/, /fr/contact/.
 
-## Guide « Prix d'une location audiovisuelle à Marrakech » (préparé le 29/12/2026, pas en ligne)
+## Guide « Prix d'une location audiovisuelle à Marrakech » (accord du 29/12/2026, extension à activer)
 - [x] Recherche, textes FR et EN, image à la une et aperçu privé (accord « Préparer le guide »). Détail : seo/work/2026-12-29-guide-prix/index.md.
 - [ ] **Accord du propriétaire** : mettre en ligne les deux articles et les 6 liens vers eux (pages Location, Contact et guides « Choisir son prestataire »).
 - [ ] **Accord du propriétaire** : corriger « Depuis 2016, nous équipons 30 à 40 événements par an » sur /fr/location-av/ et /av-hire/ (deux faits confirmés séparément, à ne pas réunir).

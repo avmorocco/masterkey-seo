@@ -1,6 +1,6 @@
 # Guide « Prix d'une location audiovisuelle à Marrakech » (29/12/2026)
 
-**Statut : prêt à relire, rien n'est en ligne.** Accord reçu : « Préparer le guide ». La mise en ligne demande un nouvel accord écrit du propriétaire.
+**Statut : accord de mise en ligne reçu le 29/12 (« Tout mettre en ligne »). Extension prête et testée, à activer par le propriétaire.** L'accès à distance à WordPress est refusé, même problème que le 26/11 (migration/plan-migration.md, section 7) : la mise en ligne passe donc par une extension.
 
 - Textes FR et EN (source unique) : [content/articles-2026-12-29-prix.js](../../../content/articles-2026-12-29-prix.js)
 - Aperçu privé (style réel du site, français et anglais) : lien donné au propriétaire dans la conversation
@@ -18,19 +18,23 @@
 
 Aucun prix n'est affiché : la règle « sur devis uniquement » ne change pas.
 
-## Mise en ligne (après accord écrit)
-1. Accès WordPress par le formulaire sécurisé, jamais dans la discussion.
-2. Sauvegarder le contenu actuel des pages qui recevront un lien ou une correction.
-3. Envoyer l'image à la une avec son texte alternatif (FR et EN dans le fichier source).
-4. Créer l'article EN puis l'article FR avec `blocks()` du fichier source, rubrique « Guides », même auteur que les autres guides ; les relier dans Polylang.
-5. Remplir le titre et la description Yoast des deux articles.
-6. Ajouter les 6 liens entrants (liste dans content-review.md).
-7. Si accordé : corriger la phrase « Depuis 2016… » des deux pages Location.
-8. Vider LiteSpeed Cache, puis contrôler : réponse 200, `index`, canonical, hreflang, plan du site, photos, tableau et bouton, 390 et 1440 px. Ne pas envoyer le formulaire.
-9. Retirer l'accès. Donner les liens au propriétaire et lui proposer de demander l'indexation des deux adresses.
+## Mise en ligne par l'extension `masterkey-guide-prix` 1.0.0
+Code : [theme/masterkey-guide-prix/](../../../theme/masterkey-guide-prix/). ZIP : `node seo/work/2026-12-29-guide-prix/construire-extension.js <dossier>` (refait aussi `articles.json` depuis la source unique).
+
+À l'activation, une seule fois :
+1. photo à la une dans la médiathèque, avec ses textes alternatifs FR et EN ;
+2. article EN et article FR : rubrique « Guides », même auteur que les autres guides, titre et description Yoast, reliés dans Polylang ;
+3. six liens entrants et deux phrases corrigées (`inc/textes.php`). Une phrase n'est changée que si elle est présente une seule fois et si tout le reste de la page reste identique ;
+4. cache LiteSpeed vidé, résultat affiché dans Outils → Guide des prix.
+
+L'extension peut ensuite être supprimée : le guide, les liens et la photo restent.
+
+Essais sur la copie locale (WordPress 7.2, Polylang, Yoast, textes réels des six pages) : 15 cas de remplacement, 12 situations (seconde activation, retour arrière, réinstallation, page modifiée entre-temps, adresse déjà prise, photo refusée), parcours complet dans un navigateur, suppression. Tout est passé.
+
+À contrôler après l'activation : état public `/wp-json/mkgp/v1/etat`, réponse 200, `index`, canonical, hreflang, plan du site, photos, tableau et bouton, 390 et 1440 px, six liens, deux phrases. Ne pas envoyer le formulaire. Donner les liens au propriétaire et lui proposer de demander l'indexation des deux adresses.
 
 ## Retour arrière
-Passer les deux articles en brouillon et remettre les paragraphes sauvegardés à l'étape 2. Aucune autre partie du site n'est touchée.
+Outils → Guide des prix → « Retirer le guide et remettre les pages comme avant » (il faut l'extension ; elle reconnaît le guide si elle est réinstallée). Sans elle : passer les deux articles en brouillon et reprendre les révisions des six pages.
 
 ## Mesure
 4 à 8 semaines après la mise en ligne : impressions et clics des deux adresses, requêtes prix / coût / tarif / devis, arrivées sur le formulaire depuis le guide. Vérifier aussi que /fr/location-av/ et /av-hire/ ne reculent pas.
