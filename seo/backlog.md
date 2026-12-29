@@ -104,7 +104,7 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 
 ## Audit complet du 22/12/2026 (corrigé le 22/12, accord « Oui corrige tout sur le site », détail : seo/work/2026-12-22-corrections-audit/index.md)
 - [x] **P1** Les 3 liens vides des pages FR, et la cause (Site Options n'affichait pas les pages FR).
-- [ ] **P1 (propriétaire)** Demander à l'hébergeur d'activer le module LSCache.
+- [ ] **P1 (propriétaire)** Demander à l'hébergeur d'activer le module LSCache. Juste après : vérifier que les lectures protégées de l'accès de Claude (`context=edit`) ne sont pas mises en cache.
 - [x] **P1** Bloc « espace » : identifiant stable, le fichier CSS ne change plus à chaque visite.
 - [x] **P1** Bandeau cookies en anglais sur les pages EN.
 - [x] **P2** Nom et slogan envoyés à Google ; lien Contact des 4 guides ; `tel:` des pages contact ; liens vers la politique de cookies ; textes de l'accueil ; première image non différée ; 245 descriptions de photos EN de /our-work/.

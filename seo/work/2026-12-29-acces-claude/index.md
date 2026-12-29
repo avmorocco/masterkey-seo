@@ -19,6 +19,7 @@ Règle inchangée : **rien n'est modifié en ligne sans accord écrit du propri�
 - Les pages de services rangent leurs textes dans les données des blocs ACF (JSON) : `<` s'y écrit `\u003c`. Voir `mkgp_replace` dans `theme/masterkey-guide-prix/inc/publier.php`.
 - Titre et description Google, tous contenus : `POST /wp-abilities/v1/abilities/yoast-seo/update-post-seo-data/run`.
 - Exemple complet : `seo/work/2026-12-29-guide-prix/publier.py`.
+- Lectures protégées contrôlées le 29/12 : réponse `no-store, private`, jamais gardée en cache. **À recontrôler si l'hébergeur active LSCache** (LiteSpeed Cache → Cache → « Cache REST API »).
 
 ## Couper l'accès
 Comptes → Accès Claude → « Fermer l'accès », ou désactiver l'extension. La supprimer enlève aussi le compte ; les contenus restent.

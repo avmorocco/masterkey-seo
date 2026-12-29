@@ -30,7 +30,7 @@ Accord : « Tout mettre en ligne ». Faite avec l'accès de Claude ([seo/work/20
 | Liens entrants | 6 sur 6 |
 | Phrases « Depuis 2016… » | corrigées sur /fr/location-av/ et /av-hire/ |
 
-**Contrôles sur le vrai site :** 200, `index, follow`, canonical, hreflang FR/EN, titre et description Google, un seul H1, plan du site, première place dans /fr/actualites/ et /blog/, 4 photos et tableau affichés, bouton vers le devis, 390 et 1440 px sans débordement ni erreur. Les six pages comparées à leur version du matin : aucune autre différence. Aucun formulaire envoyé.
+**Contrôles sur le vrai site :** 200, `index, follow`, canonical, hreflang FR/EN, titre et description Google, un seul H1, plan du site, première place dans /fr/actualites/ et /blog/, 4 photos et tableau affichés, bouton vers le devis, 390 et 1440 px sans débordement ni erreur. Les six pages comparées à leur version du matin : aucune autre différence. Devis en étapes intact en français et en anglais, sur ordinateur et téléphone. Aucun formulaire envoyé.
 
 L'extension `theme/masterkey-guide-prix/` était la solution de secours : **jamais installée sur le site**. Son code sert au script (`remplacer.php`) et au retour arrière.
 
