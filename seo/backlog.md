@@ -139,3 +139,4 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - [ ] **Propriétaire (facultatif)** : l'acompte qui bloque la date vaut-il pour tous les services ? Le déplacement hors de Marrakech est-il compté en plus ?
 - [ ] Prochaine mise à jour de l'extension `masterkey-our-work` : ajouter `flex-wrap:nowrap` à la règle `mkow-entete` (menu français sous le logo pour une fenêtre de 1200 à 1203 px avec barre de défilement visible).
 - [ ] **Mesure** : du 26/01 au 23/02/2027 (impressions, clics, requêtes prix / coût / devis, arrivées sur le formulaire).
+- [ ] **Accord du propriétaire** : image de partage (WhatsApp, LinkedIn) de l'accueil, de Nos réalisations et d'Actualités, FR et EN. Trois images prêtes : seo/work/2026-12-29-video-9-points/index.md
