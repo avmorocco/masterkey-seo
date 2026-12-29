@@ -131,10 +131,11 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 - Concurrent : Asimetrica publie « av-rental-cost-marrakech » (24/12). Réponse : guide « ce qui fait le prix d'une location AV » **sans prix** (devis uniquement), vers le devis en étapes. Préparé le 29/12, voir ci-dessous.
 - À demander à l'indexation : /our-work/, /fr/nos-realisations/, /fr/contact/.
 
-## Guide « Prix d'une location audiovisuelle à Marrakech » (accord du 29/12/2026, extension à activer)
+## Guide « Prix d'une location audiovisuelle à Marrakech » (en ligne depuis le 29/12/2026)
 - [x] Recherche, textes FR et EN, image à la une et aperçu privé (accord « Préparer le guide »). Détail : seo/work/2026-12-29-guide-prix/index.md.
-- [ ] **Accord du propriétaire** : mettre en ligne les deux articles et les 6 liens vers eux (pages Location, Contact et guides « Choisir son prestataire »).
-- [ ] **Accord du propriétaire** : corriger « Depuis 2016, nous équipons 30 à 40 événements par an » sur /fr/location-av/ et /av-hire/ (deux faits confirmés séparément, à ne pas réunir).
+- [x] Deux articles et 6 liens vers eux mis en ligne (pages Location, Contact et guides « Choisir son prestataire »).
+- [x] « Depuis 2016, nous équipons 30 à 40 événements par an » corrigé sur /fr/location-av/ et /av-hire/.
+- [ ] **Propriétaire** : demander à Google l'indexation de /fr/prix-location-audiovisuelle-marrakech/ et /av-hire-cost-marrakech/.
 - [ ] **Propriétaire (facultatif)** : l'acompte qui bloque la date vaut-il pour tous les services ? Le déplacement hors de Marrakech est-il compté en plus ?
 - [ ] Prochaine mise à jour de l'extension `masterkey-our-work` : ajouter `flex-wrap:nowrap` à la règle `mkow-entete` (menu français sous le logo pour une fenêtre de 1200 à 1203 px avec barre de défilement visible).
-- [ ] **Mesure** : 4 à 8 semaines après la mise en ligne (impressions, clics, requêtes prix / coût / devis, arrivées sur le formulaire).
+- [ ] **Mesure** : du 26/01 au 23/02/2027 (impressions, clics, requêtes prix / coût / devis, arrivées sur le formulaire).

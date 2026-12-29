@@ -16,6 +16,7 @@ Langue de travail et des rapports : **français**. Propriétaire : Master Key Au
 - `seo/context.md` : faits confirmés. `seo/backlog.md` : priorités. `seo/log.md` est long : lire seulement la fin (`tail -c 6000 seo/log.md`).
 - `seo/work/<date>-<sujet>/` : détail et preuves de chaque intervention. `seo/reports/` : rapports.
 - `content/` : contenus et journal des modifications. `theme/masterkey/` : code ajouté au thème WordPress. `migration/` : redirections, contrôles, filigrane des photos.
+- Accès WordPress (29/12/2026) : compte Éditeur séparé, dans l'environnement « masterkey-seo ». Mode d'emploi : `seo/work/2026-12-29-acces-claude/index.md`. L'accord écrit reste obligatoire avant toute modification.
 - `raw/` (41 Mo), `seo/competitors/`, `action-plan/`, `post-launch/` : archives. Ne pas les parcourir en entier ; chercher un mot précis avec grep.
 
 ## Passage hebdomadaire (lundi)

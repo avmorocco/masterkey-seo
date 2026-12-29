@@ -32,7 +32,7 @@
 - Aperçu : 12 largeurs de 320 à 1920 px, aucun débordement, aucune erreur de script.
 - Aucune suite de 6 mots commune avec l'article d'Asimetrica. Les phrases communes avec nos pages sont des faits courts (offre, horaires, noms d'événements).
 
-## Liens entrants à ajouter à la mise en ligne
+## Liens entrants (ajoutés le 29/12/2026)
 | Page | Où | Texte du lien |
 |---|---|---|
 | /fr/location-av/ | FAQ « Combien coûte la location ? » | Voir les 8 facteurs qui font varier le prix |
@@ -43,7 +43,7 @@
 | /how-to-choose-av-company-marrakech/ | point 10 | what changes the price |
 
 ## Trouvé en relisant le site
-1. **Phrase à corriger (accord à obtenir).** Les pages Location réunissent deux faits confirmés séparément (audit du 22/12) :
+1. **Phrase corrigée le 29/12/2026.** Les pages Location réunissent deux faits confirmés séparément (audit du 22/12) :
    - /fr/location-av/ : « Depuis 2016, nous équipons 30 à 40 événements par an, de l'Es Saadi Palace… » → « À Marrakech depuis 2016, Master Key équipe aujourd'hui 30 à 40 événements par an, de l'Es Saadi Palace… »
    - /av-hire/ : "Since 2016 we have equipped 30 to 40 events a year, from…" → "In Marrakech since 2016, Master Key now equips 30 to 40 events a year, from…"
 2. **Acompte.** /fr/eclairage-evenementiel/ et /lighting-rental/ disent qu'un acompte bloque la date. Non confirmé dans context.md : le guide n'en parle pas.

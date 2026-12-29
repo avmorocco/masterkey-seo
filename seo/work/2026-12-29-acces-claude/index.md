@@ -1,6 +1,6 @@
 # Accès de Claude à WordPress (demande du propriétaire, 29/12/2026)
 
-**Statut : extension prête et testée, à installer par le propriétaire.** Demande : « donne-moi les instructions pour faire une session Claude dans WordPress pour que tu puisses avoir accès ».
+**Statut : ouvert et vérifié le 29/12/2026.** Installé par le propriétaire, code enregistré dans l'environnement « masterkey-seo » : une autre session doit utiliser cet environnement pour avoir l'accès. L'extension doit rester active. Demande : « donne-moi les instructions pour faire une session Claude dans WordPress pour que tu puisses avoir accès ».
 
 ## Ce que c'est
 Extension [theme/masterkey-acces-claude/](../../../theme/masterkey-acces-claude/) 1.0.0. Un bouton (Comptes → Accès Claude) crée un compte séparé, rôle **Éditeur**, et un code d'accès (mot de passe d'application de WordPress). Le propriétaire colle ce code dans le formulaire sécurisé de la session : il n'est jamais écrit dans la discussion ni dans ce dépôt.
@@ -13,6 +13,13 @@ Extension [theme/masterkey-acces-claude/](../../../theme/masterkey-acces-claude/
 
 Règle inchangée : **rien n'est modifié en ligne sans accord écrit du propriétaire.**
 
+## Utiliser l'accès
+- Aucune clé à fournir : le réseau de la session l'ajoute aux demandes vers `https://www.masterkey.ma/wp-json/`. Une demande toutes les 2 à 3 secondes.
+- Lire le texte exact d'une page : `GET /wp/v2/pages/<id>?context=edit`, champ `content.raw`. Le sauvegarder avant toute modification.
+- Les pages de services rangent leurs textes dans les données des blocs ACF (JSON) : `<` s'y écrit `\u003c`. Voir `mkgp_replace` dans `theme/masterkey-guide-prix/inc/publier.php`.
+- Titre et description Google, tous contenus : `POST /wp-abilities/v1/abilities/yoast-seo/update-post-seo-data/run`.
+- Exemple complet : `seo/work/2026-12-29-guide-prix/publier.py`.
+
 ## Couper l'accès
 Comptes → Accès Claude → « Fermer l'accès », ou désactiver l'extension. La supprimer enlève aussi le compte ; les contenus restent.
 
@@ -23,4 +30,4 @@ Comptes → Accès Claude → « Fermer l'accès », ou désactiver l'extension.
 Le refus `rest_not_logged_in` était attribué à l'hébergeur (migration/plan-migration.md, section 7). Vérifié sur la copie locale (WordPress 7.2) : un code faux ou d'un autre type donne exactement la même réponse. La cause n'est donc pas établie. L'en-tête à part règle les deux cas.
 
 ## Essais (copie locale)
-Installation, création, copie du code, nouveau code (l'ancien ne marche plus), fermeture, désactivation, suppression ; 10 actions interdites refusées ; publication complète du guide des prix avec ce seul accès (`seo/work/2026-12-29-guide-prix/publier.py`).
+Installation, création, copie du code, nouveau code (l'ancien ne marche plus), fermeture, désactivation, suppression ; 10 actions interdites refusées ; publication complète du guide des prix avec ce seul accès. Puis publication réelle du guide sur www.masterkey.ma le même jour.
