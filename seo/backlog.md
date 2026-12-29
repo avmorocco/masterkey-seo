@@ -119,7 +119,7 @@ Objectif : dépasser masterkeyevent.com sur les recherches communes.
 ## Nouvelle page « Our Work » (en ligne depuis le 26/12/2026)
 - [x] Mise en ligne de la grille et des 46 fiches (extension `masterkey-our-work` 1.1.0), contrôlées en ligne sans problème.
 - [ ] **Propriétaire** : dire quelles fiches ouvrir à Google (case « Texte relu »).
-- [ ] **Propriétaire** : liste de ses modifications (photos, textes, projets, présentation).
+- [x] Photos, textes, projets et présentation : le propriétaire garde la page comme elle est (« Garder comme ça », 29/12).
 - [ ] **Propriétaire** : années et ville manquantes, prestations de Balderton (liste : seo/work/2026-12-26-our-work/content-review.md).
 - [ ] **Mesure** : vers le 25/01-8/02/2027, impressions de /our-work/ et des fiches ouvertes, et position des pages de services (elles ne doivent pas baisser).
 - [x] En-tête du site : de 1200 à 1249 px de large, le menu français passait sur le logo ; de 1250 à 1273 px, la page défilait de côté. Corrigé le 26/12 par l'extension 1.1.0.

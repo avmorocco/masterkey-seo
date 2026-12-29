@@ -98,6 +98,9 @@ La correction est un petit style ajouté par l'extension quand la nouvelle page 
 | / et /fr/ | De 994 à 1200 px de large, le carrousel d'articles dépassait de 5 à 20 px et la page défilait de côté | Règle ajoutée à la fin de `assets/css/main.min.css` du thème, entre les repères MK-CARROUSEL-ARTICLES (source : `theme/masterkey/mk-carrousel-articles.css`) | Supprimer le bloc, vider le cache LiteSpeed |
 | /corporate-event/ (1531) | « the “The Golden Globe Awards” gala dinner » (article en double) | « “The Golden Globe Awards”, the gala dinner » | Remettre l'ancienne phrase |
 
+## Contrôle trois jours après (29/12)
+Le propriétaire garde la page comme elle est (« Garder comme ça »). 14 pages relues (2 grilles, 10 fiches, /fr/, /corporate-event/) : toutes en 200, 23 projets par grille. Menu mesuré au navigateur sur /, /fr/ et /fr/contact/, 8 largeurs : jamais sur le logo, aucun défilement de côté. Réponse du serveur : 1,0 à 1,6 s sur 10 mesures, après une première réponse isolée à 10,8 s qui ne s'est pas reproduite. Les 10 fiches relues sont encore en noindex : « Texte relu » n'est pas coché.
+
 ## À faire ensuite
 - Ouvrir à Google les fiches dont le propriétaire a approuvé le texte (case « Texte relu »). À proposer d'abord : Dell Innovate with Data, MLA Convention, Big Dogs, Oil & Gas Summit, Rhea & Guntash.
 - Pour refaire les contrôles : `controle-en-ligne.py` (titres, photos, Google, menu) et `controle-navigateur.js` (filtres, photos agrandies, téléphone et ordinateur).
